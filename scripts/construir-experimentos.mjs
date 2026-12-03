@@ -17,6 +17,8 @@ import { fileURLToPath } from "node:url";
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://hardlypythonnmr.github.io/naos/";
 const D = JSON.parse(fs.readFileSync(path.join(V, "data/experimentos.json"), "utf8"));
+// N, 3-dic-2026: approved pieces show only after they go out ("After they go out"). Set estado to "live" when published, then rebuild.
+for (const c of D.capitulos) c.piezas = c.piezas.filter((p) => p.estado !== "approved");
 const ALM = JSON.parse(fs.readFileSync(path.join(V, "data/almanaque.json"), "utf8"));
 const AG = JSON.parse(fs.readFileSync(path.join(V, "data/agenda.json"), "utf8"));
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
