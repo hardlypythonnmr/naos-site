@@ -1,0 +1,37 @@
+{
+  "nota": "Almanac 2027 weekly cards (NAOS experiment, 3-dic-2026). Read by assets/js/agenda.js (each card sits in Upcoming beside its week's dates) and by scripts/construir-experimentos.mjs (the almanac page). Cards are pixel art drawn in code, 480x270 native, served at 960x540 nearest neighbour, silent, 10 s. Text on each card summarised in 'en' and 'es' from the card itself. Source renders: n-system content-production-enterprise/channels/naos/pieces/almanac-2027/prototypes/weekly-card/v2/. 'esta_semana' is empty on purpose: the strip for the Friday and Sunday shorts goes there later.",
+  "pagina": "experimentos/almanac-2027/",
+  "esta_semana": null,
+  "semanas": [
+    {
+      "semana": "2027-W01", "n": 1, "desde": "2027-01-01", "hasta": "2027-01-10", "grande": true,
+      "video": "assets/experimentos/almanaque/card-2027-W01.mp4", "poster": "assets/experimentos/almanaque/card-2027-W01.webp",
+      "en": { "titulo": "Week 1 · 1 to 10 January", "lead": "Quadrantids peak, Sunday 3", "resumen": "The opening week runs ten days. Sun in Capricorn. The lead is the Quadrantids meteor peak on Sunday 3. Also on the card: New Year's Day and Mother of God on Friday 1, the Carnival of Blacks and Whites under way in Pasto, Isra and Mi'raj on Tuesday 5, the new moon and Orthodox Christmas on Thursday 7, Mars turning retrograde and the Baptism of the Lord on Sunday 10." },
+      "es": { "titulo": "Semana 1 · 1 al 10 de enero", "lead": "Pico de las Cuadrántidas, domingo 3", "resumen": "La semana que abre el año tiene diez días. Sol en Capricornio. Lo principal es el pico de las Cuadrántidas, la lluvia de estrellas, el domingo 3. También en la tarjeta: Año Nuevo y Santa María Madre de Dios el viernes 1, el Carnaval de Negros y Blancos ya andando en Pasto, Isra y Mi'raj el martes 5, la luna nueva y la Navidad ortodoxa el jueves 7, Marte entrando en retrógrado y el Bautismo del Señor el domingo 10." }
+    },
+    {
+      "semana": "2027-W25", "n": 25, "desde": "2027-06-21", "hasta": "2027-06-27", "grande": true,
+      "video": "assets/experimentos/almanaque/card-2027-W25.mp4", "poster": "assets/experimentos/almanaque/card-2027-W25.webp",
+      "en": { "titulo": "Week 25 · 21 to 27 June", "lead": "June solstice", "resumen": "Sun in Cancer. The lead is the June solstice on Monday 21 at 09:10 Medellín time, with the Sun 73 degrees high at noon in Medellín. Also on the card: Litha and Willka Kuti on Monday 21, Inti Raymi on Thursday 24, the last quarter moon on Saturday 26." },
+      "es": { "titulo": "Semana 25 · 21 al 27 de junio", "lead": "Solsticio de junio", "resumen": "Sol en Cáncer. Lo principal es el solsticio de junio, el lunes 21 a las 09:10 hora de Medellín, con el Sol a 73 grados de altura al mediodía en Medellín. También en la tarjeta: Litha y Willka Kuti el lunes 21, Inti Raymi el jueves 24, el cuarto menguante el sábado 26." }
+    },
+    {
+      "semana": "2027-W31", "n": 31, "desde": "2027-08-02", "hasta": "2027-08-08", "grande": true,
+      "video": "assets/experimentos/almanaque/card-2027-W31.mp4", "poster": "assets/experimentos/almanaque/card-2027-W31.webp",
+      "en": { "titulo": "Week 31 · 2 to 8 August", "lead": "Total solar eclipse", "resumen": "Sun in Leo. The lead is the total solar eclipse on Monday 2 at 05:06 Medellín time, not seen from Medellín, where the Sun is still 33 degrees below the horizon. Also on the card: a new moon supermoon, the Battle of Boyacá on Saturday 7, the Qixi Festival on Sunday 8, the start of the Ghost Festival and Ghost Month, and the Feria de las Flores, its dates still to be announced." },
+      "es": { "titulo": "Semana 31 · 2 al 8 de agosto", "lead": "Eclipse total de sol", "resumen": "Sol en Leo. Lo principal es el eclipse total de sol, el lunes 2 a las 05:06 hora de Medellín, que no se ve desde Medellín: allá el Sol todavía está 33 grados por debajo del horizonte. También en la tarjeta: una superluna nueva, la Batalla de Boyacá el sábado 7, el festival Qixi el domingo 8, el comienzo del Festival y el Mes de los Fantasmas, y la Feria de las Flores, con fechas todavía por anunciar." }
+    },
+    {
+      "semana": "2027-W33", "n": 33, "desde": "2027-08-16", "hasta": "2027-08-22", "grande": true,
+      "video": "assets/experimentos/almanaque/card-2027-W33.mp4", "poster": "assets/experimentos/almanaque/card-2027-W33.webp",
+      "en": { "titulo": "Week 33 · 16 to 22 August", "lead": "Penumbral lunar eclipse", "resumen": "Sun in Leo. The lead is a penumbral lunar eclipse on Tuesday 17 at 02:13 Medellín time, seen from Medellín with the Moon 52 degrees up. Also on the card: the full moon and Raksha Bandhan on Tuesday 17, Mercury and Jupiter close on Thursday 19." },
+      "es": { "titulo": "Semana 33 · 16 al 22 de agosto", "lead": "Eclipse penumbral de luna", "resumen": "Sol en Leo. Lo principal es un eclipse penumbral de luna, el martes 17 a las 02:13 hora de Medellín, visible desde Medellín con la Luna a 52 grados de altura. También en la tarjeta: la luna llena y Raksha Bandhan el martes 17, Mercurio y Júpiter juntitos el jueves 19." }
+    },
+    {
+      "semana": "2027-W36", "n": 36, "desde": "2027-09-06", "hasta": "2027-09-12", "grande": false,
+      "video": "assets/experimentos/almanaque/card-2027-W36.mp4", "poster": "assets/experimentos/almanaque/card-2027-W36.webp",
+      "en": { "titulo": "Week 36 · 6 to 12 September", "lead": "Ethiopian New Year, Onam", "resumen": "A regular week. Sun in Virgo. The lead is Sunday 12: the Ethiopian New Year in Ethiopia and Eritrea, and Onam in Kerala. Also on the card: the first quarter moon on Tuesday 7, the month of Elul, Ganesh Chaturthi under way, and Vassa, the rains retreat." },
+      "es": { "titulo": "Semana 36 · 6 al 12 de septiembre", "lead": "Año Nuevo etíope, Onam", "resumen": "Una semana normal. Sol en Virgo. Lo principal es el domingo 12: el Año Nuevo etíope en Etiopía y Eritrea, y Onam en Kerala. También en la tarjeta: el cuarto creciente el martes 7, el mes de Elul, Ganesh Chaturthi en curso y Vassa, el retiro de las lluvias." }
+    }
+  ]
+}

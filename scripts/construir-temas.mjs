@@ -317,7 +317,7 @@ export const ED = {
     fase: (f) => f, signo: (s) => s, zodiaco: "Western tropical zodiac", lunaEn: (s) => `Moon in ${esc(s)}`, lunaDatos: "Moon data: U.S. Naval Observatory.", colLuna: "Moon",
     corto: "Short link", piezas: (n) => `${n} piece${n === 1 ? "" : "s"}`, lasPiezas: "The pieces", fuentes: "Sources",
     fuentesNota: "Sources carried over from our research notes. Each page gets its own source check before its full text is written.",
-    saltar: "Skip to the pieces", saltarHub: "Skip to the topics", migas: "Breadcrumb", temas: "Topics", inicio: "Home", agenda: "Upcoming", privacidad: "Privacy", terminos: "Terms",
+    saltar: "Skip to the pieces", saltarHub: "Skip to the topics", migas: "Breadcrumb", temas: "Topics", inicio: "Home", agenda: "Upcoming", experimentos: "Experiments", privacidad: "Privacy", terminos: "Terms",
     nav: "Sections", otra: { lang: "es", txt: "Español" },
     sello: "The voices in NAOS pieces are synthetic. Cella's replies to comments are written with AI; a person reads the hard ones. Times are New York (ET) and Medellín.",
     descTema: (p, n, P, r) => `${p.titulo}: ${n} NAOS pieces in ${p.seccion}${P ? ", " + P.titulo : ""}, ${r}. Dates, times in ET and Medellín, and sources.`,
@@ -342,7 +342,7 @@ export const ED = {
     lunaDatos: "Datos de la luna: Observatorio Naval de los Estados Unidos (USNO).", colLuna: "Luna",
     corto: "Enlace corto", piezas: (n) => `${n} pieza${n === 1 ? "" : "s"}`, lasPiezas: "Las piezas", fuentes: "Fuentes",
     fuentesNota: "Fuentes heredadas de nuestras notas de investigación. Cada página pasa por su propia verificación de fuentes antes de escribir su texto completo.",
-    saltar: "Ir a las piezas", saltarHub: "Ir a los temas", migas: "Ruta", temas: "Temas", inicio: "Inicio", agenda: "Agenda", privacidad: "Privacidad", terminos: "Términos",
+    saltar: "Ir a las piezas", saltarHub: "Ir a los temas", migas: "Ruta", temas: "Temas", inicio: "Inicio", agenda: "Agenda", experimentos: "Experimentos", privacidad: "Privacidad", terminos: "Términos",
     nav: "Secciones", otra: { lang: "en", txt: "English" },
     sello: "Las voces de las piezas de NAOS son sintéticas. Las respuestas de Cella a los comentarios se escriben con IA; una persona lee las difíciles. Las horas son de Nueva York (ET) y Medellín.",
     descTema: (p, n, P, r) => `${p.titulo_es}: ${n} piezas de NAOS en ${ED.es.seccion[p.seccion]}${P ? ", " + ED.es.pilar(P) : ""}, ${r}. Fechas, horas en ET y Medellín, y fuentes.`,
@@ -404,7 +404,7 @@ function barra(L, raiz, actual, ruta) {
   const P = raiz + L.pref, otra = L.otra.lang === "es" ? raiz + "es/" + ruta : raiz + ruta;
   return `<header class="t-barra">
   <p class="t-marca"><a class="t-naos" href="${P}">NAOS</a><span class="t-lema">${esc(L.lema)}</span></p>
-  <nav class="t-nav" aria-label="${L.nav}">${a(P + "temas/humanity/", L.seccion.Humanity, "humanity")}${a(P + "temas/", L.temas, "temas")}${a(raiz + "agenda.html", L.agenda, "agenda", L.lang === "en" ? "" : ' hreflang="en"')}<a class="t-idioma" href="${otra}" hreflang="${L.otra.lang}" lang="${L.otra.lang}">${L.otra.txt}</a></nav>
+  <nav class="t-nav" aria-label="${L.nav}">${a(P + "temas/humanity/", L.seccion.Humanity, "humanity")}${a(P + "temas/", L.temas, "temas")}${a(raiz + "agenda.html", L.agenda, "agenda", L.lang === "en" ? "" : ' hreflang="en"')}${a(P + "experimentos/", L.experimentos, "experimentos")}<a class="t-idioma" href="${otra}" hreflang="${L.otra.lang}" lang="${L.otra.lang}">${L.otra.txt}</a></nav>
 </header>`;
 }
 // texto (páginas con cuerpo): { cita, lineas } del pie del texto sellado. La línea de ayuda sigue siendo la verificada del
@@ -419,7 +419,7 @@ function pie(L, raiz, seccion, extra = "", texto = null) {
   return `<footer class="t-pie">
   <p class="ayuda-l" id="ayuda">${L.ayuda}${texto ? texto.cita : ""}</p>
 ${lineas}
-  <p class="sello"><a href="${P}">${L.inicio}</a> · <a href="${P}temas/">${L.temas}</a> · <a href="${raiz}agenda.html"${L.lang === "en" ? "" : ' hreflang="en"'}>${L.agenda}</a> · <a href="${raiz}privacidad.html"${L.lang === "es" ? "" : ' hreflang="es"'}>${L.privacidad}</a> · <a href="${raiz}terminos.html"${L.lang === "es" ? "" : ' hreflang="es"'}>${L.terminos}</a></p>
+  <p class="sello"><a href="${P}">${L.inicio}</a> · <a href="${P}temas/">${L.temas}</a> · <a href="${raiz}agenda.html"${L.lang === "en" ? "" : ' hreflang="en"'}>${L.agenda}</a> · <a href="${P}experimentos/">${L.experimentos}</a> · <a href="${raiz}privacidad.html"${L.lang === "es" ? "" : ' hreflang="es"'}>${L.privacidad}</a> · <a href="${raiz}terminos.html"${L.lang === "es" ? "" : ' hreflang="es"'}>${L.terminos}</a></p>
 </footer>`;
 }
 const pilarDe = (D, id) => D.pilares.find((p) => p.id === id);
@@ -689,8 +689,12 @@ export function construirTemas({ silencio = false } = {}) {
   // lo generado antes y que ya no existe se borra (solo dentro de temas/, es/ y s/, que son de este script)
   // es/index.html ya no se genera aquí (D-284): lo escribe taller/build.py --sitio de la misma fuente que index.html; se conserva tal cual
   const portadaEs = path.join(V, "es/index.html"), portadaEsTxt = fs.existsSync(portadaEs) ? fs.readFileSync(portadaEs, "utf8") : null;
-  for (const dir of ["temas", "es", "s"]) fs.rmSync(path.join(V, dir), { recursive: true, force: true });
-  const urls = ["", "agenda.html"];
+  // es/experimentos/ (la sección Experimentos, 3-dic-2026) es de scripts/construir-experimentos.mjs: se conserva
+  for (const dir of ["temas", "es", "s"]) {
+    if (dir !== "es" || !fs.existsSync(path.join(V, "es"))) { fs.rmSync(path.join(V, dir), { recursive: true, force: true }); continue; }
+    for (const n of fs.readdirSync(path.join(V, "es"))) if (n !== "experimentos") fs.rmSync(path.join(V, "es", n), { recursive: true, force: true });
+  }
+  const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/"];
   for (const L of [ED.en, ED.es]) {
     if (L.lang === "es") {
       if (portadaEsTxt == null) throw new Error("falta es/index.html: correr taller/build.py --sitio v3 (D-284)");

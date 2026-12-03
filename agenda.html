@@ -7,6 +7,7 @@
 <meta name="description" content="NAOS Upcoming: religious and cultural dates for the year ahead, each with its source. Add any of them to your calendar or subscribe.">
 <link rel="preload" href="assets/fuentes/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/agenda.json" as="fetch" crossorigin>
+<link rel="preload" href="data/almanaque.json" as="fetch" crossorigin>
 <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/marca/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/marca/avatar-800.png">
@@ -16,6 +17,7 @@
 <link rel="stylesheet" href="assets/css/sala.css">
 <link rel="stylesheet" href="assets/css/agenda.css">
 <script defer src="assets/js/agenda-comun.js"></script>
+<script defer src="assets/js/experimentos.js"></script>
 <script defer src="assets/js/agenda.js"></script>
 <script defer src="assets/comun/contador.js"></script>
 </head>
@@ -25,7 +27,7 @@
 <header class="barra">
   <div class="marca"><img class="iso" src="assets/marca/isotipo.svg" alt="" width="30" height="30"><a class="naos" href="index.html">NAOS</a><span class="cond lema">Closer to yourself.</span></div>
   <nav class="indice" aria-label="Sections">
-    <a href="index.html">Home</a><a href="temas/">Topics</a><a href="agenda.html" aria-current="page">Upcoming</a>
+    <a href="index.html">Home</a><a href="temas/">Topics</a><a href="agenda.html" aria-current="page">Upcoming</a><a href="experimentos/">Experiments</a>
   </nav>
 </header>
 
@@ -35,7 +37,7 @@
   <section class="ag-top" aria-labelledby="ag-t">
     <div class="ag-cab">
       <h1 class="ag-h" id="ag-t">Upcoming</h1>
-      <p class="sec-d">The year ahead in religious and cultural dates. Each one carries the source that states its date. Add any of them to your calendar, or subscribe.</p>
+      <p class="sec-d">The year ahead in religious and cultural dates. Each one carries the source that states its date. Add any of them to your calendar, or subscribe. The 2027 weeks that have a card from the <a href="experimentos/almanac-2027/">NAOS almanac</a> show it beside their dates.</p>
       <p class="sello" id="ag-sello">Loading the agenda</p>
     </div>
     <article class="ag-hero" id="ag-hero" aria-live="off" hidden></article>
@@ -80,7 +82,7 @@
     <div class="pie-fuentes">
       <p>Dates come from the publishers named on each event (official and religious calendars). NAOS reviews the agenda every Sunday and never invents a date.</p>
       <p>The voices in NAOS pieces are synthetic. Cella's replies to comments are written with AI; a person reads the hard ones.</p>
-      <p><a href="index.html">Home</a> · <a href="privacidad.html">Privacy</a> · <a href="terminos.html">Terms</a></p>
+      <p><a href="index.html">Home</a> · <a href="experimentos/">Experiments</a> · <a href="privacidad.html">Privacy</a> · <a href="terminos.html">Terms</a></p>
     </div>
   </div>
 </footer>
