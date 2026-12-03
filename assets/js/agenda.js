@@ -22,7 +22,16 @@
   const ICONO = '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 8h15M6.5 2v4M13.5 2v4" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10 10.2v5M7.5 12.7h5" stroke="currentColor" stroke-width="1.6"/></svg>';
   const anadir = (e, txt = "Add to calendar") => `<a class="ag-add" href="${A.rutaEvento(e)}" download="${esc(e.id)}.ics" aria-label="Add to calendar: ${esc(e.titulo)} (.ics)">${ICONO}<span>${txt}</span></a>`;
 
-  let eventos = [], filtro = "todo";
+  let eventos = [], filtro = "todo", semanas = [];
+  // Almanac 2027 (data/almanaque.json, 3-dic-2026): the 2027 weeks that have a card show it beside their dates, under "All" only.
+  // Silent 10 s loops; assets/js/experimentos.js plays them while on screen and never under prefers-reduced-motion.
+  function tarjeta(s) {
+    const d = f12(s.desde), h = f12(s.hasta);
+    return `<li class="ag-sem" id="sem-${esc(s.semana)}"><div class="ag-ev-f"><span class="ag-ev-d num">${d.getUTCDate()}</span><span class="ag-ev-w cond">to ${h.getUTCDate()} ${MES[h.getUTCMonth()].slice(0, 3)}</span></div>` +
+      `<div class="ag-sem-c"><p class="ag-ev-m"><span class="cond">Almanac 2027</span><span>Week ${s.n}</span></p><h3 class="ag-ev-t">${esc(s.en.titulo)}</h3>` +
+      `<div class="ag-sem-v"><video class="x-pixel" data-bucle muted loop playsinline controls preload="none" width="960" height="540" poster="${esc(s.poster)}" aria-describedby="sem-${esc(s.semana)}-d"><source src="${esc(s.video)}" type="video/mp4"></video></div>` +
+      `<p class="ag-ev-a" id="sem-${esc(s.semana)}-d">${esc(s.en.resumen)}</p><p class="ag-ev-s sello"><a href="experimentos/almanac-2027/">How the almanac is made</a></p></div></li>`;
+  }
   const visibles = () => A.proximos(eventos).filter((e) => filtro === "todo" || e.categoria === filtro);
 
   function hero() {
@@ -69,13 +78,19 @@
   }
   // la línea de tiempo: un bloque por mes, los eventos de un mismo día bajo una sola fecha
   function linea() {
-    const xs = visibles(), meses = new Map();
+    const xs = visibles(), meses = new Map(), hoy = new Date().toISOString().slice(0, 10);
     for (const e of xs) { const m = e.hora ? e.hora.slice(0, 7) : e.fecha.slice(0, 7); (meses.get(m) || meses.set(m, []).get(m)).push(e); }
+    const cartas = filtro === "todo" ? semanas.filter((s) => s.hasta >= hoy) : [];
+    for (const s of cartas) { const m = s.desde.slice(0, 7); if (!meses.has(m)) meses.set(m, []); }
     let h = "";
-    for (const [m, es] of meses) {
+    for (const [m, es] of [...meses].sort((a, b) => (a[0] < b[0] ? -1 : 1))) {
+      const suyas = cartas.filter((s) => s.desde.slice(0, 7) === m);
       const id = "mes-" + m; let prev = "";
-      h += `<section class="ag-mes" aria-labelledby="${id}"><h2 class="ag-mes-t" id="${id}">${MES[+m.slice(5) - 1]} <span>${m.slice(0, 4)}</span><span class="ag-mes-n sello">${es.length} event${es.length > 1 ? "s" : ""}</span></h2><ol class="ag-evs">`;
-      for (const e of es) { const c = A.cat(e.categoria), f = e.hora ? e.hora.slice(0, 10) : e.fecha, nuevo = f !== prev; prev = f;
+      h += `<section class="ag-mes" aria-labelledby="${id}"><h2 class="ag-mes-t" id="${id}">${MES[+m.slice(5) - 1]} <span>${m.slice(0, 4)}</span><span class="ag-mes-n sello">${es.length ? `${es.length} event${es.length > 1 ? "s" : ""}` : "Almanac card"}</span></h2><ol class="ag-evs">`;
+      let k = 0;
+      for (const e of es) { const f = e.hora ? e.hora.slice(0, 10) : e.fecha;
+        while (k < suyas.length && suyas[k].desde <= f) { h += tarjeta(suyas[k++]); prev = ""; }
+        const c = A.cat(e.categoria), nuevo = f !== prev; prev = f;
         const cu = A.cuenta(e);
         h += `<li class="ag-ev sec-${c.seccion}${nuevo ? " nuevo" : ""}" id="${esc(e.id)}">` +
           `<div class="ag-ev-f"${nuevo ? "" : ' aria-hidden="true"'}>${nuevo ? `<span class="ag-ev-d num">${f12(f).getUTCDate()}</span><span class="ag-ev-w cond">${DIA[f12(f).getUTCDay()]}</span>` : ""}</div>` +
@@ -84,9 +99,11 @@
           (e.fecha_fin ? `<span class="ag-ev-p" aria-hidden="true"><span style="width:${Math.min(100, A.dias(e) / 45 * 100).toFixed(1)}%"></span></span>` : "") +
           (e.angulo ? `<p class="ag-ev-a">${esc(e.angulo)}</p>` : "") + (e.url ? `<p class="ag-ev-s sello">Source: <a href="${esc(e.url)}" rel="noopener"${A.langDe(e.fuente) ? ` lang="${A.langDe(e.fuente)}"` : ""}>${esc(e.fuente)}</a></p>` : `<p class="ag-ev-s sello">Date and topic only. Official source pending.</p>`) + `</div>` +
           `<div class="ag-ev-x"><span class="ag-ev-cd num${cu.ya ? " ya" : ""}" data-cuenta="${esc(e.id)}">${cu.txt}</span>${anadir(e)}</div></li>`; }
+      while (k < suyas.length) h += tarjeta(suyas[k++]);
       h += `</ol></section>`;
     }
     $("#linea").innerHTML = h || `<p class="sello">Nothing scheduled in this category for now.</p>`;
+    if (window.NAOS_BUCLES) window.NAOS_BUCLES($("#linea"));
   }
   function pintar() {
     chips(); periodos(); linea();
@@ -99,7 +116,9 @@
   }
 
   async function iniciar() {
+    const alm = fetch("data/almanaque.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
     let ag; try { ag = await (await fetch("data/agenda.json")).json(); } catch (e) { $("#ag-sello").textContent = "The agenda could not be loaded."; return; }
+    semanas = ((await alm) || {}).semanas || [];
     // 19-oct: NAOS es Humanity; la página muestra solo las fechas religiosas y culturales (los ids salen de la lista entera, así los .ics no cambian)
     eventos = A.conIds(ag.eventos || []).filter((e) => e.categoria === "religioso/cultural").map(A.publico).sort((a, b) => A.inicio(a) - A.inicio(b));
     const q = new URLSearchParams(location.search).get("cat");

@@ -1,0 +1,155 @@
+/* experimentos.css · the Experiments section (experimentos/, es/experimentos/; 3-dic-2026).
+ * Sits on tokens.css, base.css and temas.css: the same paper, Newsreader titles, Plex text, header and footer as Topics
+ * and Upcoming. Media frames are night (#0E1116) because every piece here is dark. Phone gutters 16 px; no horizontal
+ * scroll; nothing moves on its own under prefers-reduced-motion (experimentos.js). */
+body.x { --page-gutter-390: 16px; --x-gap: var(--s-3); }
+.x main { max-width: 1120px; }
+
+/* ---------- head of the page ---------- */
+.x .t-umbral h1 { max-width: none; }
+.x-deck { font-family: var(--font-serif); font-weight: 300; font-size: clamp(19px, 2.3vw, 24px); line-height: 1.35; max-width: 40em; margin: 0 0 var(--s-2); text-wrap: pretty; }
+.x-sello { margin: 0; }
+
+/* chapter index */
+.x-indice { margin: var(--s-2) 0 var(--s-6); border-top: 1px solid var(--naos-ink); }
+.x-indice ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.x-indice li { border-bottom: 1px solid var(--naos-rule); }
+.x-indice a { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 8px; padding: 12px 12px 12px 0; text-decoration: none; min-height: 44px; }
+.x-indice a:hover .x-i-t, .x-indice a:focus-visible .x-i-t { text-decoration: underline; }
+.x-i-n { font-family: var(--font-serif); font-weight: 300; font-size: 28px; line-height: 1; color: var(--naos-grey); }
+.x-i-t { font-family: var(--font-serif); font-weight: 400; font-size: 19px; line-height: 1.2; }
+.x-i-m { grid-column: 2; font-size: 13px; color: var(--naos-grey); margin-top: 2px; }
+@media (min-width: 760px) { .x-indice li + li { border-left: 1px solid var(--naos-rule); padding-left: 12px; } }
+
+/* ---------- chapters ---------- */
+.x-cap { padding-top: var(--s-3); border-top: var(--rule-heavy) solid var(--naos-ink); margin-top: var(--s-6); scroll-margin-top: 16px; }
+.x-cap-cab { display: grid; gap: 4px 24px; margin-bottom: var(--s-4); }
+.x-cap-k { margin: 0; font-size: 12px; color: var(--naos-grey); letter-spacing: .06em; }
+.x-cap h2 { font-family: var(--font-serif); font-weight: 300; font-size: clamp(36px, 6vw, 64px); line-height: 1; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+.x-cap-l { margin: 4px 0 0; font-size: 16px; line-height: 1.5; color: var(--naos-sec); max-width: 44em; }
+
+
+/* ---------- cards ---------- */
+.x-lista { display: grid; gap: var(--s-6); }
+.x-t { display: grid; gap: var(--s-2) var(--s-4); scroll-margin-top: 16px; min-width: 0; }
+.x-t + .x-t { border-top: 1px solid var(--naos-rule); padding-top: var(--s-4); }
+@media (min-width: 900px) {
+  .x-grande { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+  .x-grande.x-vert { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+  .x-grande.x-vert .x-media { max-width: 400px; }
+  .x-grande.x-sin { grid-template-columns: minmax(0, 1fr); max-width: 52rem; }
+}
+.x-cuerpo { min-width: 0; }
+.x-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 6px; font-size: 13px; color: var(--naos-grey); }
+.x-estado { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-cond); font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--naos-ink); }
+.x-estado::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--naos-grey); flex: none; }
+.x-e-live::before { background: var(--naos-up); }
+.x-e-approved::before { background: var(--lab-accent); }
+.x-e-progress::before { background: var(--naos-down); }
+.x-e-planned::before { background: transparent; border: 1.5px solid var(--naos-ink); }
+.x-e-left::before, .x-e-pause::before { background: var(--naos-chart); }
+.x-t h3 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); line-height: 1.1; letter-spacing: -.01em; margin: 0 0 10px; text-wrap: balance; }
+.x-nota h3 { font-size: 24px; }
+.x-lead { font-size: 17px; line-height: 1.55; margin: 0 0 12px; max-width: 38em; }
+.x-enlaces { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 14px; }
+.x-enlaces a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--naos-ink); text-decoration: none; font-weight: 600; font-size: 15px; }
+.x-enlaces a:hover, .x-enlaces a:focus-visible { background: var(--naos-ink); color: var(--naos-paper); }
+.x-enlaces a::after { content: "\2192"; margin-left: 8px; }
+
+/* media: a night frame that keeps its shape before the file loads */
+.x-media { margin: 0; min-width: 0; }
+.x-marco { position: relative; background: var(--naos-night); aspect-ratio: var(--ar, 16 / 9); overflow: hidden; }
+.x-marco > video, .x-marco > img { display: block; width: 100%; height: 100%; object-fit: contain; background: var(--naos-night); }
+.x-pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
+.x-media figcaption { margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--naos-sec); overflow-wrap: anywhere; }
+.x-media figcaption a { color: var(--naos-ink); }
+.x-img .x-marco { background: var(--lab-paper); }
+video::cue { background: #000; color: #fff; font-family: var(--font-sans); font-size: 70%; line-height: 1.3; }
+
+/* the topography strip: eight covers that wrap, never scroll sideways */
+.x-tira { list-style: none; margin: 4px 0 16px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.x-tira img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: var(--naos-night); }
+.x-tira span { display: block; margin-top: 4px; font-size: 11px; line-height: 1.3; color: var(--naos-sec); }
+@media (min-width: 1100px) { .x-tira { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+
+/* ---------- the notebook ---------- */
+.x-libreta { margin: 0; }
+details.x-libreta { border-top: 1px solid var(--naos-ink); }
+details.x-libreta > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; font-weight: 600; font-size: 15px; list-style: none; }
+details.x-libreta > summary::-webkit-details-marker { display: none; }
+details.x-libreta > summary::before { content: "+"; font-family: var(--font-sans); font-weight: 400; font-size: 22px; line-height: 1; width: 16px; }
+details.x-libreta[open] > summary::before { content: "\2212"; }
+details.x-libreta[open] > summary { border-bottom: 1px dotted var(--naos-chart); margin-bottom: 12px; }
+.x-dl { margin: 0 0 12px; }
+.x-dl dt { font-family: var(--font-cond); font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--naos-grey); margin: 12px 0 2px; }
+.x-dl dt:first-child { margin-top: 0; }
+.x-dl dd { margin: 0; font-size: 15px; line-height: 1.55; max-width: 40em; color: var(--naos-ink); }
+.x-cita { margin: 14px 0 0; padding-left: 14px; border-left: 3px solid var(--naos-ink); max-width: 40em; }
+.x-cita blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-weight: 300; font-size: 19px; line-height: 1.35; overflow-wrap: anywhere; }
+.x-cita blockquote p { margin: 0; }
+.x-cita figcaption { margin-top: 6px; font-size: 13px; color: var(--naos-grey); }
+.x-cita .x-tr { display: block; margin-top: 2px; }
+
+/* October: short entries in two columns, the notebook open */
+.x-notas { display: grid; gap: var(--s-4) var(--s-5); }
+@media (min-width: 900px) { .x-notas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.x-notas .x-t + .x-t { border-top: 0; padding-top: 0; }
+.x-notas .x-t { border-top: 1px solid var(--naos-rule) !important; padding-top: var(--s-2) !important; align-content: start; }
+.x-nota .x-media { max-width: 360px; }
+.x-nota .x-marco { aspect-ratio: auto; background: var(--lab-paper); }
+.x-nota .x-marco > img { height: auto; }
+
+/* ---------- the almanac page ---------- */
+.x-banda { background: var(--naos-night); color: var(--naos-night-text); margin: 0 calc(50% - 50vw); padding: var(--s-4) 16px var(--s-3); }
+.x-banda > div { max-width: 1120px; margin: 0 auto; }
+.x-banda .x-marco { max-width: 960px; }
+.x-banda .x-media figcaption, .x-banda p { color: var(--naos-night-sec); }
+.x-banda p { max-width: 44em; font-size: 15px; line-height: 1.55; margin: 12px 0 0; }
+.x-banda a { color: var(--naos-night-text); }
+.x-sec { padding-top: var(--s-3); margin-top: var(--s-6); border-top: 1px solid var(--naos-ink); }
+.x-sec > h2 { font-family: var(--font-serif); font-weight: 300; font-size: clamp(30px, 4.4vw, 44px); line-height: 1.05; letter-spacing: -.015em; margin: 0 0 10px; }
+.x-sec > p, .x-sec li { font-size: 16px; line-height: 1.55; max-width: 42em; }
+.x-sec > ul { padding-left: 20px; margin: 0; }
+.x-sec > ul li + li { margin-top: 8px; }
+.x-sec .x-media { max-width: 960px; margin-top: var(--s-2); }
+.x-trans { margin-top: var(--s-2); max-width: 42em; }
+.x-trans > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.x-trans ol { margin: 8px 0 0; padding-left: 0; list-style: none; font-size: 15px; line-height: 1.55; }
+.x-trans li { display: inline; }
+.x-trans li::after { content: " "; }
+.x-tarjetas { list-style: none; margin: var(--s-3) 0 0; padding: 0; display: grid; gap: var(--s-5) var(--s-4); }
+@media (min-width: 900px) { .x-tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.x-tarjetas h3 { font-family: var(--font-serif); font-weight: 400; font-size: 24px; line-height: 1.15; margin: 12px 0 4px; }
+.x-tarjetas .x-lead { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+.x-tarjetas p { font-size: 15px; line-height: 1.55; margin: 0 0 8px; }
+.x-tarjetas a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.x-libro { list-style: none; margin: var(--s-2) 0 0; padding: 0; max-width: 46em; }
+.x-libro > li { padding: 14px 0; border-top: 1px solid var(--naos-rule); }
+.x-libro p { margin: 0 0 4px; font-size: 16px; line-height: 1.5; }
+.x-libro .x-r { color: var(--naos-sec); }
+.x-semana[hidden] { display: none; }
+.x-volver { margin: var(--s-6) 0 0; }
+.x-volver a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+
+/* hidden description of a video for screen readers stays in the flow of its figure */
+.x-desc { margin: 0; }
+
+@media (max-width: 599px) {
+  .x .t-umbral { padding: var(--s-4) 0 var(--s-3); }
+  .x-lista { gap: var(--s-5); }
+  .x-banda { padding: var(--s-3) 16px var(--s-2); }
+  .x-cita blockquote { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+.x-sub { font-family: var(--font-serif); font-weight: 400; font-size: 22px; line-height: 1.2; margin: var(--s-3) 0 6px; }
+.x-porque { font-size: 16px; line-height: 1.55; margin: 0 0 12px; max-width: 38em; }
+.x-porque-k { font-weight: 600; }
+.x-nota .x-media { margin-bottom: 12px; }
+.x-vert .x-media { max-width: 320px; }
+.x-sec > ul.x-tarjetas { padding-left: 0; }
+.x-sec .x-tarjetas li { max-width: none; }
+.x-tarjetas .x-media { margin-top: 0; }
+.x-sec > ol.x-libro { padding-left: 0; }
+
+/* the piece name inside each notebook summary, for screen readers only */
+.x-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }

@@ -148,3 +148,11 @@
   .ag-ev-c { padding-left: 10px; }
   .ag-sus-l li { grid-template-columns: minmax(0, 1fr) auto auto; }
 }
+
+/* Almanac 2027 cards (3-dic-2026): a week that has a card shows it beside its dates; same grid as an event, night frame for the pixel art */
+.ag-sem { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 20px; padding: 14px 0 18px; border-top: 1px solid var(--naos-rule); scroll-margin-top: 130px; }
+.ag-sem:target { box-shadow: inset 4px 0 0 var(--naos-ink); background: var(--lab-paper); }
+.ag-sem-c { min-width: 0; border-left: 3px solid var(--naos-ink); padding-left: 14px; }
+.ag-sem-v { background: var(--naos-night); aspect-ratio: 16 / 9; max-width: 640px; margin: 6px 0 10px; }
+.ag-sem-v video { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+@media (max-width: 640px) { .ag-sem { grid-template-columns: 44px minmax(0, 1fr); gap: 6px 12px; } .ag-sem-c { padding-left: 10px; } }

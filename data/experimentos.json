@@ -1,0 +1,1405 @@
+{
+ "nota": "The Experiments section (N, 3-dic-2026: 'organize the site as an experiment page and publish more of the experiments we've made everything naos has been'; what it is for: 'A and b', a portfolio and a lab notebook). Chapters in N's own order and words (3-dic-2026, late): 'October and the first cella the almanac / Now the stories were telling'. N's quotes are literal and dated from n-system content-production-enterprise/history/n-words/naos.md and history/como-llegamos.md (spelling as he wrote it); a translation is marked as one. Rendered by scripts/construir-experimentos.mjs into experimentos/, es/experimentos/ and preview-experimentos/. Routes are relative to the site root.",
+ "actualizado": "2026-12-03",
+ "textos": {
+  "en": {
+   "seccion": "Experiments",
+   "titulo_pagina": "Experiments · NAOS",
+   "descripcion": "Everything NAOS has tried since October 2026: the best finished piece of each experiment, and the notebook of what we tried, what we left and why, and what it taught.",
+   "deck": "NAOS is human rituals, and Cella is its figure. This page keeps everything we made to get here. Each experiment shows its best finished piece first. Under it is the notebook: what we tried, what we left and why, and what it taught. N's words are quoted as he said them, with the date.",
+   "capitulos": "Chapters",
+   "abrir": "Open the notebook",
+   "cita": "N's words",
+   "traduccion": "Translation",
+   "ver": "See it",
+   "estado": {
+    "live": "Live",
+    "approved": "Approved by N, out in December",
+    "progress": "In progress",
+    "planned": "Planned, nothing made yet",
+    "left": "Left behind",
+    "pause": "A pause"
+   },
+   "cuaderno": {
+    "tried": "What we tried",
+    "left": "What we left, and why",
+    "kept": "What stayed",
+    "taught": "What it taught",
+    "next": "What comes next",
+    "credits": "Credits"
+   },
+   "pie_ia": "The voices in NAOS pieces are synthetic. Pixel art and the drawn lines on this page are made in code written by an AI (Claude) at N's direction; the almanac's places start from stills made with Higgsfield.",
+   "saltar": "Skip to the experiments",
+   "idioma": "Español"
+  },
+  "es": {
+   "seccion": "Experimentos",
+   "titulo_pagina": "Experimentos · NAOS",
+   "descripcion": "Todo lo que NAOS ha probado desde octubre de 2026: lo mejor que salió de cada experimento, y el cuaderno con lo que probamos, lo que dejamos y por qué, y lo que aprendimos.",
+   "deck": "NAOS es rituales humanos, y Cella es su figura. Acá está todo lo que hicimos para llegar hasta aquí. Cada experimento muestra primero lo mejor que salió. Debajo va el cuaderno: lo que probamos, lo que dejamos y por qué, y lo que aprendimos. Las palabras de N van citadas como las dijo, con la fecha.",
+   "capitulos": "Capítulos",
+   "abrir": "Abrir el cuaderno",
+   "cita": "Palabras de N",
+   "traduccion": "Traducción",
+   "ver": "Verlo",
+   "estado": {
+    "live": "Al aire",
+    "approved": "Aprobado por N, sale en diciembre",
+    "progress": "En proceso",
+    "planned": "Planeado, todavía no hay nada hecho",
+    "left": "Se dejó",
+    "pause": "Una pausa"
+   },
+   "cuaderno": {
+    "tried": "Lo que probamos",
+    "left": "Lo que dejamos, y por qué",
+    "kept": "Lo que quedó",
+    "taught": "Lo que aprendimos",
+    "next": "Lo que sigue",
+    "credits": "Créditos"
+   },
+   "pie_ia": "Las voces de las piezas de NAOS son sintéticas. El pixel art y las líneas dibujadas de esta página se hacen con código que escribe una IA (Claude) bajo la dirección de N; los lugares del almanaque parten de imágenes hechas con Higgsfield.",
+   "saltar": "Ir a los experimentos",
+   "idioma": "English"
+  }
+ },
+ "capitulos": [
+  {
+   "id": "october",
+   "en": {
+    "titulo": "October",
+    "linea": "NAOS started on 1 October 2026 as a night of ideas and changed shape almost every week. None of this is live now, and each entry says why it was left."
+   },
+   "es": {
+    "titulo": "Octubre",
+    "linea": "NAOS arrancó el 1 de octubre de 2026 con una noche de ideas y cambió de forma casi cada semana. Nada de esto sigue al aire, y cada entrada dice por qué se dejó."
+   },
+   "piezas": [
+    {
+     "id": "soul-tamagotchi",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "1 to 4 Oct",
+      "es": "1 al 4 de oct."
+     },
+     "en": {
+      "titulo": "The soul tamagotchi",
+      "cuaderno": [
+       [
+        "tried",
+        "A first brainstorm about feeling seen and closer to God. The first format was shorts about a soul tamagotchi: a picture that gains resolution when you are present and loses it in the storm."
+       ],
+       [
+        "left",
+        "On 5 October N asked for pieces with words, and the shorts moved to line E."
+       ],
+       [
+        "taught",
+        "The want under everything: to feel closer to the divine through what you do. It is still one of the five pillars."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "El tamagotchi del alma",
+      "cuaderno": [
+       [
+        "tried",
+        "Una primera lluvia de ideas sobre sentirse visto y más cerca de Dios. El primer formato eran shorts del tamagotchi del alma: una imagen que gana resolución cuando estás presente y la pierde con la tormenta."
+       ],
+       [
+        "left",
+        "El 5 de octubre N pidió piezas con palabras, y los shorts pasaron a la línea E."
+       ],
+       [
+        "taught",
+        "Lo que hay debajo de todo: sentirse más cerca de lo divino por lo que uno hace. Sigue siendo uno de los cinco pilares."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "experimentarme es sentir a dios",
+       "lang": "es",
+       "fecha": "2026-10-01",
+       "tr": "experiencing myself is feeling God"
+      }
+     ]
+    },
+    {
+     "id": "line-e",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "5 to 15 Oct",
+      "es": "5 al 15 de oct."
+     },
+     "en": {
+      "titulo": "Line E and the name",
+      "cuaderno": [
+       [
+        "tried",
+        "Short educational videos in English with one voice, on three axes N named Divinity, Behavior, Experience. In the same batch he chose the name NAOS (the inner room of a temple) and the line \"Closer to yourself.\""
+       ],
+       [
+        "left",
+        "Ten days later N did not want NAOS to feel like a class. Lessons gave way to behaviors."
+       ],
+       [
+        "taught",
+        "Show one thing to try, said plainly. The name stayed."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "La línea E y el nombre",
+      "cuaderno": [
+       [
+        "tried",
+        "Videos educativos cortos en inglés, con una sola voz, sobre tres ejes que N llamó Divinity, Behavior, Experience. En esa misma tanda escogió el nombre NAOS (el cuarto de adentro de un templo) y la línea \"Closer to yourself.\""
+       ],
+       [
+        "left",
+        "Diez días después N no quería que NAOS se sintiera como una clase. Las lecciones le dieron paso a las conductas."
+       ],
+       [
+        "taught",
+        "Mostrar una sola cosa para probar, dicha claro. El nombre se quedó."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "E2 V5 IS AMAZING",
+       "lang": "en",
+       "fecha": "2026-10-05",
+       "tr": "E2 V5 ESTÁ INCREÍBLE"
+      },
+      {
+       "t": "I don't want shorts and the whole overall content to feel like it's education.",
+       "lang": "en",
+       "fecha": "2026-10-15",
+       "tr": "No quiero que los shorts ni todo el contenido se sientan como educación."
+      }
+     ]
+    },
+    {
+     "id": "logos",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "5 Oct to Nov",
+      "es": "5 de oct. a nov."
+     },
+     "media": {
+      "tipo": "imagen",
+      "src": "assets/experimentos/cuaderno/logo-v2.webp",
+      "ancho": 640,
+      "alto": 256,
+      "alt": {
+       "en": "Logo v2: NAOS in green carved capitals with a burgundy dot inside the O, and the line closer to yourself in italics between two thin rules.",
+       "es": "Logo v2: NAOS en mayúsculas romanas verdes con un punto vinotinto dentro de la O, y la línea closer to yourself en cursiva entre dos rayitas."
+      }
+     },
+     "en": {
+      "titulo": "Logos v2 to v7",
+      "cuaderno": [
+       [
+        "tried",
+        "Seven marks in five weeks: NAOS in carved capitals with a burgundy dot in the O (v2), three routes N turned down (v3), a door inside a door (v4), then Cella herself as the mark (v5 to v7)."
+       ],
+       [
+        "left",
+        "Letters alone said little. On 15 October Cella replaced the old mascot, and since then she is the mark."
+       ],
+       [
+        "taught",
+        "A figure carries more than a word."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Los logos, de la v2 a la v7",
+      "cuaderno": [
+       [
+        "tried",
+        "Siete marcas en cinco semanas: NAOS en mayúsculas romanas con un punto vinotinto en la O (v2), tres rutas que N rechazó (v3), una puerta dentro de otra puerta (v4) y después la misma Cella como marca (v5 a v7)."
+       ],
+       [
+        "left",
+        "Las letras solas decían poco. El 15 de octubre Cella reemplazó a la mascota de antes, y desde ahí ella es la marca."
+       ],
+       [
+        "taught",
+        "Una figura carga más que una palabra."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "start thinking of a new logo, this ones ugly plain and lame",
+       "lang": "en",
+       "fecha": "2026-10-05",
+       "tr": "empieza a pensar en un logo nuevo, este es feo, simple y flojo"
+      },
+      {
+       "t": "se ve muy plano, como que no dice nada sin caracter",
+       "lang": "es",
+       "fecha": "2026-10-11",
+       "tr": "it looks very flat, like it says nothing, without character"
+      }
+     ]
+    },
+    {
+     "id": "longs-micros-voices",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "6 to 20 Oct",
+      "es": "6 al 20 de oct."
+     },
+     "en": {
+      "titulo": "Longs, micros and voices",
+      "cuaderno": [
+       [
+        "tried",
+        "Long videos that guide a breathing exercise in real time, micros (short snippets with one living image), a Spanish line, and round after round of voice tests, down to a Medellín woman's voice."
+       ],
+       [
+        "left",
+        "Too many formats at once, and too many ideas in one video. N asked for fewer formats and one idea per piece."
+       ],
+       [
+        "kept",
+        "The voices. Today's pieces still use synthetic voices, and the Spanish ones lean paisa."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Largos, micros y voces",
+      "cuaderno": [
+       [
+        "tried",
+        "Videos largos que guían una respiración mientras pasa, micros (pedacitos cortos con una sola imagen viva), una línea en español y ronda tras ronda de pruebas de voz, hasta llegar a una voz de mujer de Medellín."
+       ],
+       [
+        "left",
+        "Demasiados formatos a la vez, y demasiadas ideas en un solo video. N pidió menos formatos y una sola idea por pieza."
+       ],
+       [
+        "kept",
+        "Las voces. Las piezas de hoy siguen usando voces sintéticas, y las de español tiran a paisa."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "Quiero una voz mucho más paisa",
+       "lang": "es",
+       "fecha": "2026-10-11",
+       "tr": "I want a much more paisa voice"
+      },
+      {
+       "t": "too many formats, i think we should reduce",
+       "lang": "en",
+       "fecha": "2026-10-20",
+       "tr": "demasiados formatos, creo que deberíamos reducir"
+      }
+     ]
+    },
+    {
+     "id": "solo-humanity",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "14 to 19 Oct",
+      "es": "14 al 19 de oct."
+     },
+     "en": {
+      "titulo": "News, markets, then Solo Humanity",
+      "cuaderno": [
+       [
+        "tried",
+        "For a few days NAOS also tracked news and markets, a second side called The Present."
+       ],
+       [
+        "left",
+        "On 19 October N closed the second side. NAOS became Humanity only, and the markets were archived."
+       ],
+       [
+        "kept",
+        "The five pillars, from N's own motto: eat well, sleep well, get moving, have a relationship with the divine, and build community."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Noticias, mercados y después Solo Humanity",
+      "cuaderno": [
+       [
+        "tried",
+        "Durante unos días NAOS también siguió noticias y mercados, un segundo lado que se llamaba The Present."
+       ],
+       [
+        "left",
+        "El 19 de octubre N cerró ese segundo lado. NAOS quedó siendo solo Humanity, y los mercados se archivaron."
+       ],
+       [
+        "kept",
+        "Los cinco pilares, del lema del mismo N: come bien, duerme bien, muévete, ten una relación con lo divino y construye comunidad."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "Motto is eat well, sleep well, get moving, have a relationship with God, and build community.",
+       "lang": "en",
+       "fecha": "2026-10-15",
+       "tr": "El lema es comer bien, dormir bien, moverse, tener una relación con Dios y construir comunidad."
+      },
+      {
+       "t": "Naos hoy es una invitación a reconectar con la humanidad dentro de cada uno a través de conductas básicas y fundamentales a la vida humana",
+       "lang": "es",
+       "fecha": "2026-10-19",
+       "tr": "NAOS today is an invitation to reconnect with the humanity inside each of us through basic behaviors, fundamental to human life"
+      }
+     ]
+    },
+    {
+     "id": "doors",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "20 to 27 Oct",
+      "es": "20 al 27 de oct."
+     },
+     "en": {
+      "titulo": "The Doors",
+      "cuaderno": [
+       [
+        "tried",
+        "A home page of doors, each named for what it holds (Move, Breathe, Eat, Sleep, Community, The Divine), with tools that work on any day."
+       ],
+       [
+        "left",
+        "A week later the doors became rooms in a house."
+       ],
+       [
+        "taught",
+        "A behavior is the strong part. The day is only when we post it."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Las Puertas",
+      "cuaderno": [
+       [
+        "tried",
+        "Una portada de puertas, cada una con el nombre de lo que guarda (Move, Breathe, Eat, Sleep, Community, The Divine), con herramientas que sirven cualquier día."
+       ],
+       [
+        "left",
+        "A la semana las puertas se volvieron cuartos de una casa."
+       ],
+       [
+        "taught",
+        "Lo fuerte es la conducta. El día es solo cuándo la publicamos."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "Behavior stands, that's the strong part of this",
+       "lang": "en",
+       "fecha": "2026-10-20",
+       "tr": "La conducta se queda, esa es la parte fuerte de esto"
+      }
+     ]
+    },
+    {
+     "id": "house",
+     "tipo": "nota",
+     "estado": "left",
+     "fechas": {
+      "en": "27 Oct to 16 Nov",
+      "es": "27 de oct. al 16 de nov."
+     },
+     "en": {
+      "titulo": "The house",
+      "cuaderno": [
+       [
+        "tried",
+        "A 3D house with Colombian balconies, one room per pillar: the kitchen to eat, the bedroom to sleep, the stairs to move, the table and the door for community, the window for the divine. In that world everyone is a Cella."
+       ],
+       [
+        "left",
+        "On 9 November it became an abstract house with levels. On 15 November N asked for a home page that would be attractive and new, and the next day the lamp took its place."
+       ],
+       [
+        "kept",
+        "Everyone in NAOS is a Cella."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "La casa",
+      "cuaderno": [
+       [
+        "tried",
+        "Una casa en 3D con balcones colombianos, un cuarto por pilar: la cocina para comer, la alcoba para dormir, las escaleras para moverse, la mesa y la puerta para la comunidad, la ventana para lo divino. En ese mundo todos son Cellas."
+       ],
+       [
+        "left",
+        "El 9 de noviembre se volvió una casa abstracta por niveles. El 15 de noviembre N pidió una portada atractiva y nueva, y al otro día la lámpara tomó su lugar."
+       ],
+       [
+        "kept",
+        "En NAOS todos son Cellas."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "la casa porque combina perfecto con naos",
+       "lang": "es",
+       "fecha": "2026-10-27",
+       "tr": "the house, because it goes perfectly with naos"
+      },
+      {
+       "t": "in this world everyone's a cella",
+       "lang": "en",
+       "fecha": "2026-10-28",
+       "tr": "en este mundo todos son Cellas"
+      },
+      {
+       "t": "It should be something attractive, innovator, and very interesting.",
+       "lang": "en",
+       "fecha": "2026-11-15",
+       "tr": "Debería ser algo atractivo, innovador y muy interesante."
+      }
+     ]
+    },
+    {
+     "id": "pause",
+     "tipo": "nota",
+     "estado": "pause",
+     "fechas": {
+      "en": "30 to 31 Oct",
+      "es": "30 al 31 de oct."
+     },
+     "en": {
+      "titulo": "The pause",
+      "cuaderno": [
+       [
+        "tried",
+        "A stop to look at everything built so far: what worked, what did not, what made sense."
+       ],
+       [
+        "kept",
+        "Every new word of N is written down, literal and dated, before anything else. This page is built from that record."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "La pausa",
+      "cuaderno": [
+       [
+        "tried",
+        "Un pare para mirar todo lo construido: qué servía, qué no, qué tenía sentido."
+       ],
+       [
+        "kept",
+        "Cada palabra nueva de N se anota, literal y con fecha, antes que cualquier otra cosa. Esta página sale de ese registro."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "es un momento de registrar una pausa para identificar que esta funcionando bien que no, que hace sentido y que no",
+       "lang": "es",
+       "fecha": "2026-10-30",
+       "tr": "it is a moment to log a pause to find what is working well and what is not, what makes sense and what does not"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-first-cella",
+   "en": {
+    "titulo": "The first Cella",
+    "linea": "Cella arrived on 15 October as a figure, a doorway with two eyes. What follows was made with her, and most of it is live."
+   },
+   "es": {
+    "titulo": "La primera Cella",
+    "linea": "Cella llegó el 15 de octubre como una figura, una puerta con dos ojos. Lo que sigue se hizo con ella, y casi todo está al aire."
+   },
+   "piezas": [
+    {
+     "id": "cella-figures",
+     "tipo": "nota",
+     "estado": "live",
+     "fechas": {
+      "en": "15 Oct to 26 Nov",
+      "es": "15 de oct. al 26 de nov."
+     },
+     "media": {
+      "tipo": "imagen",
+      "src": "assets/experimentos/cuaderno/cellas.webp",
+      "ancho": 640,
+      "alto": 683,
+      "alt": {
+       "en": "Four versions of Cella on one sheet: the v5 figure with eyes closed, the v7 avatar with eyes open, a yellow round version, and the Escalón logo with NAOS beside her.",
+       "es": "Cuatro versiones de Cella en una hoja: la figura v5 con los ojos cerrados, el avatar v7 con los ojos abiertos, una versión amarilla redonda y el logo Escalón con NAOS al lado."
+      }
+     },
+     "en": {
+      "titulo": "Cella's figures",
+      "cuaderno": [
+       [
+        "tried",
+        "Cella as a doorway with eyes, breathing (v5), forty poses (v6), the avatar (v7), and round 3 with three ways to move the same body."
+       ],
+       [
+        "taught",
+        "On a light page Cella, drawn in chalk, disappears. She always travels with her own dark field."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Las figuras de Cella",
+      "cuaderno": [
+       [
+        "tried",
+        "Cella como una puerta con ojos que respira (v5), cuarenta poses (v6), el avatar (v7) y la ronda 3, con tres maneras de mover el mismo cuerpo."
+       ],
+       [
+        "taught",
+        "En una página clara Cella, dibujada en tiza, desaparece. Siempre anda con su propio fondo oscuro."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "i like the fact that they would be cellas, and perhaps adding a little bit of tenderness as a way of revolution",
+       "lang": "en",
+       "fecha": "2026-10-26",
+       "tr": "me gusta que sean Cellas, y de pronto agregar un poquito de ternura como una forma de revolución"
+      }
+     ]
+    },
+    {
+     "id": "the-lamp",
+     "tipo": "grande",
+     "estado": "live",
+     "fechas": {
+      "en": "Live since 16 Nov 2026",
+      "es": "Al aire desde el 16 de nov. de 2026"
+     },
+     "media": {
+      "tipo": "imagen",
+      "src": "assets/experimentos/sitio/lampara.webp",
+      "ancho": 960,
+      "alto": 540,
+      "alt": {
+       "en": "The NAOS home page: a dark tapestry of tiny Cellas. A round pool of light shows the Cellas under it with red crowns on their shadows, and a trail of gold Cellas where the lamp just passed.",
+       "es": "La portada de NAOS: un tapiz oscuro de Cellas diminutas. Un círculo de luz muestra las Cellas que hay debajo, con coronas rojas en sus sombras, y un rastro de Cellas doradas por donde la lámpara acaba de pasar."
+      }
+     },
+     "enlaces": [
+      {
+       "ruta": "",
+       "en": "Hold the lamp",
+       "es": "Prender la lámpara",
+       "ruta_es": "es/"
+      }
+     ],
+     "en": {
+      "titulo": "The lamp",
+      "lead": "The home page. Hundreds of tiny Cellas sit in the dark and your pointer, finger or arrow keys are the lamp. Where the light passes, some turn gold. One Cella stands apart and awake.",
+      "cuaderno": [
+       [
+        "tried",
+        "N asked for a home that looks into Cella's soul and her shadow, something exploratory. Of the options shown on 16 November he chose this one and said to publish it."
+       ],
+       [
+        "left",
+        "The 3D house that was the home before it."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "La lámpara",
+      "lead": "La portada. Cientos de Cellas diminutas están en lo oscuro y tu puntero, tu dedo o las flechas del teclado son la lámpara. Por donde pasa la luz, algunas se vuelven doradas. Una Cella está aparte, despierta.",
+      "cuaderno": [
+       [
+        "tried",
+        "N pidió una portada que mirara el alma de Cella y su sombra, algo para explorar. De las opciones del 16 de noviembre escogió esta y dijo que se publicara."
+       ],
+       [
+        "left",
+        "La casa en 3D que era la portada antes."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "let’s make it something not useful but exploratory",
+       "lang": "en",
+       "fecha": "2026-11-15",
+       "tr": "hagámoslo algo para explorar, sin que tenga que servir para algo"
+      }
+     ]
+    },
+    {
+     "id": "topics",
+     "tipo": "grande",
+     "estado": "live",
+     "fechas": {
+      "en": "Live since 16 Oct 2026",
+      "es": "Al aire desde el 16 de oct. de 2026"
+     },
+     "media": {
+      "tipo": "imagen",
+      "src": "assets/experimentos/sitio/temas.webp",
+      "ancho": 960,
+      "alto": 540,
+      "alt": {
+       "en": "The Topics page: a large serif title, Topics, and the pillars as shelves, each topic with its number of pieces, its dates and a small timeline.",
+       "es": "La página de Temas: un título grande, Topics, y los pilares como estantes, cada tema con su número de piezas, sus fechas y una línea de tiempo pequeña."
+      }
+     },
+     "enlaces": [
+      {
+       "ruta": "temas/",
+       "ruta_es": "es/temas/",
+       "en": "Open Topics",
+       "es": "Abrir Temas"
+      }
+     ],
+     "en": {
+      "titulo": "Topics",
+      "lead": "One page per topic, in English and Spanish, with every piece, the date and time it went out, and its sources. The pages rebuild themselves from data every two hours.",
+      "cuaderno": [
+       [
+        "kept",
+        "Every piece keeps its sources and its date, and a short link that never breaks."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Temas",
+      "lead": "Una página por tema, en inglés y en español, con cada pieza, el día y la hora en que salió y sus fuentes. Las páginas se rehacen solas desde los datos cada dos horas.",
+      "cuaderno": [
+       [
+        "kept",
+        "Cada pieza conserva sus fuentes y su fecha, y un enlace corto que nunca se rompe."
+       ]
+      ]
+     },
+     "citas": []
+    },
+    {
+     "id": "upcoming",
+     "tipo": "grande",
+     "estado": "live",
+     "fechas": {
+      "en": "Live since 14 Oct 2026",
+      "es": "Al aire desde el 14 de oct. de 2026"
+     },
+     "media": {
+      "tipo": "imagen",
+      "src": "assets/experimentos/sitio/agenda.webp",
+      "ancho": 960,
+      "alto": 540,
+      "alt": {
+       "en": "The Upcoming page: the next date in a wine-red box with a countdown, then the next four dates, each with an add to calendar button.",
+       "es": "La página Upcoming: la próxima fecha en una caja vinotinto con cuenta regresiva, y después las cuatro siguientes, cada una con un botón para añadirla al calendario."
+      }
+     },
+     "enlaces": [
+      {
+       "ruta": "agenda.html#sem-2027-W31",
+       "en": "See a week with its card",
+       "es": "Ver una semana con su tarjeta"
+      }
+     ],
+     "en": {
+      "titulo": "Upcoming, the almanac online",
+      "lead": "A year of religious and cultural dates, each with the source that states it, to add to your calendar. Since 3 December the 2027 weeks that have an almanac card show the card beside their dates.",
+      "cuaderno": [
+       [
+        "kept",
+        "Dates are never invented: each one carries its publisher, and the list is reviewed every Sunday."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Upcoming, el almanaque en línea",
+      "lead": "Un año de fechas religiosas y culturales, cada una con la fuente que la dice, para añadir al calendario. Desde el 3 de diciembre, las semanas de 2027 que ya tienen tarjeta del almanaque la muestran al lado de sus fechas. La página está en inglés.",
+      "cuaderno": [
+       [
+        "kept",
+        "Ninguna fecha se inventa: cada una lleva quién la publica, y la lista se revisa cada domingo."
+       ]
+      ]
+     },
+     "citas": []
+    },
+    {
+     "id": "decline-of-deviance",
+     "tipo": "grande",
+     "estado": "live",
+     "fechas": {
+      "en": "25 to 27 Nov 2026",
+      "es": "25 al 27 de nov. de 2026"
+     },
+     "media": {
+      "tipo": "video",
+      "src": "biblioteca/videos/wg4_16x9.mp4",
+      "poster": "biblioteca/videos/wg4_16x9.jpg",
+      "ancho": 1280,
+      "alto": 720,
+      "alt": {
+       "en": "Black and red pencil drawing on white paper. A strange face with red birds for hair, a spiral ear, a ladder nose, a keyhole eye and a third eye is rubbed out piece by piece with a pink eraser and redrawn plain, until it fits the dashed oval of an ID-photo guide and the line stops moving. Pink ghosts and eraser crumbs stay on the sheet. End card: What did you rub out to fit the frame?",
+       "es": "Dibujo a lápiz negro y rojo sobre papel blanco. Una cara rara, con pájaros rojos por pelo, una oreja en espiral, una nariz de escalera, un ojo de cerradura y un tercer ojo, se borra pedazo a pedazo con un borrador rosado y se vuelve a dibujar simple, hasta que cabe en el óvalo punteado de una foto de documento y la línea deja de moverse. En la hoja quedan fantasmas rosados y migas de borrador. Al final: What did you rub out to fit the frame? (¿Qué borraste para caber en el marco?)"
+      },
+      "credito": {
+       "en": "Without words: the erased face, 18 s, one of the 15 films.",
+       "es": "Sin palabras: la cara borrada, 18 s, una de las 15 películas."
+      }
+     },
+     "enlaces": [
+      {
+       "ruta": "biblioteca/the-decline-of-deviance/",
+       "en": "All 15 films and the sources",
+       "es": "Las 15 películas y las fuentes"
+      }
+     ],
+     "en": {
+      "titulo": "The Decline of Deviance",
+      "lead": "Adam Mastroianni's essay (Experimental History, 28 October 2025) retold in 15 short films, each in its own look: pencil, engraving, paper, lines in 3D. Every film credits him and links back to the essay.",
+      "cuaderno": [
+       [
+        "tried",
+        "One essay, fifteen looks, in four rounds. Round 3 also tried three versions of the page that holds them."
+       ],
+       [
+        "left",
+        "It was made when NAOS called itself strategies for life. On 1 December the line became human rituals. The films stay up as they are."
+       ],
+       [
+        "taught",
+        "A drawing that still shows what was erased reads as made by hand."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "The Decline of Deviance",
+      "lead": "El ensayo de Adam Mastroianni (Experimental History, 28 de octubre de 2025) contado otra vez en 15 películas cortas, cada una con su propio estilo: lápiz, grabado, papel, líneas en 3D. Cada película le da el crédito y enlaza al ensayo. Las piezas están en inglés.",
+      "cuaderno": [
+       [
+        "tried",
+        "Un ensayo, quince estilos, en cuatro rondas. En la ronda 3 también se probaron tres versiones de la página que las reúne."
+       ],
+       [
+        "left",
+        "Se hizo cuando NAOS se llamaba estrategias para la vida. El 1 de diciembre la línea pasó a ser rituales humanos. Las películas se quedan como están."
+       ],
+       [
+        "taught",
+        "Un dibujo que deja ver lo que se borró se lee como hecho a mano."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "I very much like the idea and the execution, like the style, it's amazing. I like that you still see like the things that are like not completely erased.",
+       "lang": "en",
+       "fecha": "2026-11-26",
+       "tr": "Me gusta mucho la idea y la ejecución, el estilo, es increíble. Me gusta que todavía se vean las cosas que no se borraron del todo."
+      },
+      {
+       "t": "Yeah, change that one in rules for human rituals.",
+       "lang": "en",
+       "fecha": "2026-12-01",
+       "tr": "Sí, cambia esa en las reglas por rituales humanos."
+      }
+     ]
+    },
+    {
+     "id": "topography",
+     "tipo": "grande",
+     "estado": "approved",
+     "fechas": {
+      "en": "27 Nov 2026",
+      "es": "27 de nov. de 2026"
+     },
+     "media": {
+      "tipo": "video",
+      "src": "assets/experimentos/topografia/topo-c.mp4",
+      "poster": "assets/experimentos/topografia/topo-c.webp",
+      "ancho": 540,
+      "alto": 960,
+      "vertical": true,
+      "alt": {
+       "en": "A contour map seen from straight above on black, its lines colored by height. The land rises out of a plain in icy blue while the words \"Creativity is just deviance put to good use.\" and the name Adam Mastroianni press into the terrain. The colors turn to ember and \"Consistency matters more than talent.\" appears with the name Sofia Balderson, then wears away as rivers cut in and the peaks erode. As the erosion settles, \"Half an hour every day beats three hours on Sunday.\" with the name Sofia Balderson holds through a frozen frame. On the last chord the colors turn bright, magenta to yellow.",
+       "es": "Un mapa de curvas de nivel visto desde arriba sobre negro, con las líneas coloreadas por altura. La tierra sube de una llanura en azul helado mientras las palabras \"Creativity is just deviance put to good use.\" y el nombre Adam Mastroianni se hunden en el terreno. Los colores se vuelven brasa y aparece \"Consistency matters more than talent.\" con el nombre Sofia Balderson, que se gasta cuando los ríos cortan y los picos se erosionan. Cuando la erosión se calma, \"Half an hour every day beats three hours on Sunday.\" con el nombre Sofia Balderson se queda en un cuadro congelado. En el último acorde los colores se encienden, de magenta a amarillo."
+      },
+      "credito": {
+       "en": "C, Deep time, 36 s. Music made with ElevenLabs. Phrases from Adam Mastroianni and Sofia Balderson, credited on screen.",
+       "es": "C, Tiempo profundo, 36 s. Música hecha con ElevenLabs. Frases de Adam Mastroianni y Sofia Balderson, con crédito en pantalla."
+      }
+     },
+     "tira": [
+      {
+       "src": "assets/experimentos/topografia/topo-a.webp",
+       "en": "A · A fall to the horizon",
+       "es": "A · Una caída al horizonte"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-b.webp",
+       "en": "B · Industrial techno as terrain",
+       "es": "B · Techno industrial hecho terreno"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-c.webp",
+       "en": "C · Deep time",
+       "es": "C · Tiempo profundo"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-d.webp",
+       "en": "D · Dunes at a dembow beat",
+       "es": "D · Dunas a ritmo de dembow"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-e.webp",
+       "en": "E · Infinite zoom, timed to gongs",
+       "es": "E · Zoom infinito al ritmo de gongs"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-f.webp",
+       "en": "F · Twelve materials, 90s jungle",
+       "es": "F · Doce materiales, jungle de los 90"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-g.webp",
+       "en": "G · Paper mountain on a schranz kick",
+       "es": "G · Montaña de papel sobre un bombo schranz"
+      },
+      {
+       "src": "assets/experimentos/topografia/topo-h.webp",
+       "en": "H · Planet weather by an orchestra",
+       "es": "H · El clima de un planeta, por una orquesta"
+      }
+     ],
+     "en": {
+      "titulo": "Topography, A to H",
+      "lead": "Eight wordless explorations of contour lines and music: land rises, erodes, dances to dembow, falls forever, turns to paper. They grew out of the background of one Deviance film that N liked.",
+      "cuaderno": [
+       [
+        "tried",
+        "Music first, then picture: the music was composed in short parts, measured, and the land moves on the measurement, so a silence freezes the map to the frame."
+       ],
+       [
+        "left",
+        "Words, on purpose. N asked for pieces about no topic. Only A and C carry phrases, for their Instagram Stories."
+       ],
+       [
+        "taught",
+        "A music model does not put a silence where the prompt asks. Build the structure in the edit and time the picture on what you measure."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Topografía, de la A a la H",
+      "lead": "Ocho exploraciones sin palabras de curvas de nivel y música: la tierra sube, se erosiona, baila dembow, cae sin fin, se vuelve papel. Salieron del fondo de una película de Deviance que a N le gustó mucho.",
+      "cuaderno": [
+       [
+        "tried",
+        "Primero la música, después la imagen: la música se compuso en partes cortas, se midió, y la tierra se mueve según esa medida, así un silencio congela el mapa justo en el cuadro."
+       ],
+       [
+        "left",
+        "Las palabras, a propósito. N pidió piezas sin tema. Solo la A y la C llevan frases, para sus historias de Instagram."
+       ],
+       [
+        "taught",
+        "Un modelo de música no pone el silencio donde se le pide. La estructura se arma en la edición y la imagen se cuadra con lo que se mide."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "I love the topography video. That's amazing.",
+       "lang": "en",
+       "fecha": "2026-11-27",
+       "tr": "Me encanta el video de topografía. Está increíble."
+      },
+      {
+       "t": "experimental, not about any topic",
+       "lang": "en",
+       "fecha": "2026-11-27",
+       "tr": "experimental, sin ningún tema"
+      },
+      {
+       "t": "C goes further",
+       "lang": "en",
+       "fecha": "2026-11-27",
+       "tr": "La C va más lejos"
+      }
+     ]
+    },
+    {
+     "id": "drawing-in-the-air",
+     "tipo": "grande",
+     "estado": "approved",
+     "fechas": {
+      "en": "30 Nov to 2 Dec 2026",
+      "es": "30 de nov. al 2 de dic. de 2026"
+     },
+     "media": {
+      "tipo": "video",
+      "src": "assets/experimentos/aire/amy-cold-open.mp4",
+      "poster": "assets/experimentos/aire/amy-cold-open.webp",
+      "ancho": 960,
+      "alto": 540,
+      "alt": {
+       "en": "Line animation on a dark ground, drawn in white and pale lines with small white captions at the bottom. A framed source header appears and dissolves while a table set for three is built in construction lines. The view turns above the table, two chairs are rubbed out, and one chair is left facing a window. Through the window runs a night street; a line leaves the chair, goes out through a pane and tangles over the street. A car drives home under street lamps, and the words not for me are written in red over the road.",
+       "es": "Animación de líneas sobre un fondo oscuro, dibujada en blanco y en líneas pálidas, con subtítulos blancos pequeños abajo. Aparece el encabezado de la fuente en un marco y se disuelve mientras se arma una mesa para tres en líneas de construcción. La vista gira sobre la mesa, se borran dos sillas y queda una frente a una ventana. Por la ventana pasa una calle de noche; una línea sale de la silla, cruza un vidrio y se enreda sobre la calle. Un carro se va para la casa bajo los postes de luz, y las palabras not for me se escriben en rojo sobre la vía."
+      },
+      "credito": {
+       "en": "Step One Is You, 27 s. After Amy Wilde, \"This Is How You Have A Threesome.\", her Substack, 8 Jun 2025 (<a href=\"https://amylwilde.substack.com/p/this-is-how-you-have-a-threesome\" rel=\"noopener\">read it</a>). The question \"Do I actually want to do this?\" is hers; the rest retells her first step in our words. Voices and music are synthetic (ElevenLabs). Amy Wilde did not make or endorse this video.",
+       "es": "Step One Is You, 27 s. A partir de Amy Wilde, \"This Is How You Have A Threesome.\", su Substack, 8 de junio de 2025 (<a href=\"https://amylwilde.substack.com/p/this-is-how-you-have-a-threesome\" rel=\"noopener\" hreflang=\"en\">leerlo</a>). La pregunta \"Do I actually want to do this?\" es de ella; lo demás cuenta su primer paso con nuestras palabras. Voces y música sintéticas (ElevenLabs). Amy Wilde no hizo este video ni lo respalda. En inglés, con subtítulos en inglés."
+      }
+     },
+     "en": {
+      "titulo": "Drawing in the air",
+      "lead": "One continuous line drawn in 3D on a dark ground, with small white captions. The best piece is the opening of Amy Wilde's essay on hosting: before anyone else, ask yourself whether you want this at all.",
+      "cuaderno": [
+       [
+        "tried",
+        "Three ways to tell her essay (a late show for two, a 1922 etiquette book, three phones in a group chat), then the air: lines in 3D that draw themselves, with a few light negative frames as accents."
+       ],
+       [
+        "kept",
+        "N's ask from this round, small white captions on every video, now goes on every piece, the almanac included."
+       ],
+       [
+        "next",
+        "The 5-minute and 30-minute versions of N's staged ask are not made yet."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Dibujar en el aire",
+      "lead": "Una sola línea dibujada en 3D sobre un fondo oscuro, con subtítulos blancos pequeños. La mejor pieza es el comienzo del ensayo de Amy Wilde sobre cómo ser anfitrión: antes que nadie, preguntarse uno si de verdad quiere.",
+      "cuaderno": [
+       [
+        "tried",
+        "Tres maneras de contar su ensayo (un late show para dos, un libro de etiqueta de 1922, tres celulares en un chat de grupo) y después el aire: líneas en 3D que se dibujan solas, con unos pocos cuadros en negativo como acento."
+       ],
+       [
+        "kept",
+        "Lo que N pidió en esta ronda, subtítulos blancos pequeños en todos los videos, ahora va en todas las piezas, también en el almanaque."
+       ],
+       [
+        "next",
+        "Las versiones de 5 y de 30 minutos que N pidió por etapas todavía no están hechas."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "that drawing is very good very good technique, now put some spice on it",
+       "lang": "en",
+       "fecha": "2026-12-01",
+       "tr": "ese dibujo está muy bueno, muy buena técnica, ahora ponle sazón"
+      },
+      {
+       "t": "every video should have small captions in white",
+       "lang": "en",
+       "fecha": "2026-12-01",
+       "tr": "todos los videos deberían tener subtítulos pequeños en blanco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-almanac",
+   "en": {
+    "titulo": "The almanac",
+    "linea": "On 3 December Cella also became a cat: a grey tabby with green eyes, drawn pixel by pixel in code. This is what NAOS is making now."
+   },
+   "es": {
+    "titulo": "El almanaque",
+    "linea": "El 3 de diciembre Cella también se volvió gata: una atigrada gris de ojos verdes, dibujada pixel por pixel con código. Esto es lo que NAOS está haciendo ahora."
+   },
+   "piezas": [
+    {
+     "id": "almanac-2027",
+     "tipo": "grande",
+     "estado": "progress",
+     "fechas": {
+      "en": "Since 3 Dec 2026",
+      "es": "Desde el 3 de dic. de 2026"
+     },
+     "media": {
+      "tipo": "video",
+      "src": "assets/experimentos/almanaque/cold-open.mp4",
+      "poster": "assets/experimentos/almanaque/cold-open.webp",
+      "ancho": 960,
+      "alto": 540,
+      "pixel": true,
+      "pistas": [
+       {
+        "src": "assets/experimentos/almanaque/cold-open.en.vtt",
+        "lang": "en",
+        "label": "English"
+       },
+       {
+        "src": "assets/experimentos/almanaque/cold-open.es.vtt",
+        "lang": "es",
+        "label": "Español"
+       }
+      ],
+      "alt": {
+       "en": "Pixel art at night over a desert temple: the Moon covers the Sun and the corona flares. Cella, a grey tabby with green eyes, sits on the temple steps and looks up. Palm trees line an orange horizon.",
+       "es": "Pixel art de noche sobre un templo en el desierto: la Luna tapa el Sol y la corona se enciende. Cella, una gata atigrada gris de ojos verdes, está sentada en las escaleras del templo y mira hacia arriba. Unas palmas bordean un horizonte naranja."
+      },
+      "credito": {
+       "en": "Cold open, 21 s: 2 August 2027, the total eclipse over Egypt. Captions on; Spanish subtitles in the menu.",
+       "es": "Apertura, 21 s: 2 de agosto de 2027, el eclipse total sobre Egipto. Voz en inglés, subtítulos en español activados."
+      }
+     },
+     "enlaces": [
+      {
+       "ruta": "experimentos/almanac-2027/",
+       "ruta_es": "es/experimentos/almanac-2027/",
+       "en": "The almanac page",
+       "es": "La página del almanaque"
+      },
+      {
+       "ruta": "agenda.html#sem-2027-W01",
+       "en": "The cards in Upcoming",
+       "es": "Las tarjetas en Upcoming"
+      }
+     ],
+     "en": {
+      "titulo": "Almanac 2027",
+      "lead": "Week by week through 2027: the sky, the world's holy days and what the world has on its calendar, with one cat, Cella, in every week. Pixel art drawn in code at 24 frames a second, the way a 16-bit console draws.",
+      "cuaderno": [
+       [
+        "tried",
+        "A plan of 52 weekly cards and a long video of about 46 minutes, a cold open, the first two minutes with voice and captions, and five cards so far."
+       ],
+       [
+        "next",
+        "The full long video, then shorts from it every Friday and Sunday before each week."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Almanaque 2027",
+      "lead": "Semana a semana por 2027: el cielo, los días sagrados del mundo y lo que el mundo tiene en el calendario, con una gata, Cella, en todas las semanas. Pixel art dibujado con código a 24 cuadros por segundo, como dibuja una consola de 16 bits.",
+      "cuaderno": [
+       [
+        "tried",
+        "Un plan de 52 tarjetas semanales y un video largo de unos 46 minutos, una apertura, los primeros dos minutos con voz y subtítulos, y cinco tarjetas hasta ahora."
+       ],
+       [
+        "next",
+        "El video largo completo, y después shorts sacados de ahí cada viernes y domingo antes de cada semana."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "I love the scripting of this one keep it up",
+       "lang": "en",
+       "fecha": "2026-12-03",
+       "tr": "Me encanta el guion de este, sigan así"
+      },
+      {
+       "t": "shes cat from the temple",
+       "lang": "en",
+       "fecha": "2026-12-03",
+       "tr": "es una gata del templo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "en": {
+    "titulo": "Now, the stories we're telling",
+    "linea": "Next: the same pixel world telling other people's stories. Planned on 3 December, nothing rendered yet."
+   },
+   "es": {
+    "titulo": "Ahora, las historias que estamos contando",
+    "linea": "Lo que sigue: el mismo mundo de pixeles contando historias de otros. Planeado el 3 de diciembre, todavía sin nada hecho."
+   },
+   "piezas": [
+    {
+     "id": "pixel-stories",
+     "tipo": "grande",
+     "estado": "planned",
+     "fechas": {
+      "en": "Planned 3 Dec 2026",
+      "es": "Planeado el 3 de dic. de 2026"
+     },
+     "en": {
+      "titulo": "Pixel-art storytelling",
+      "lead": "Two kinds of piece, both acted out by Cella and other animals in the almanac's world. Explainers of the most read posts on Substack, quoted and credited, each as long as the article takes to read. And full readings of public-domain essays.",
+      "cuaderno": [
+       [
+        "next",
+        "The first readings N picked: Frederick Douglass's Fourth of July speech (1852), José Martí's Nuestra América (1891), Simón Bolívar's Jamaica Letter (1815), and Thomas Paine or Henry David Thoreau. He also asked for bolder and more modern ones that are already public domain."
+       ],
+       [
+        "taught",
+        "Clips taken from them always carry a whole idea, never a fragment."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Historias en pixel art",
+      "lead": "Dos tipos de pieza, las dos actuadas por Cella y otros animales en el mundo del almanaque. Explicaciones de los posts más leídos de Substack, citados y con crédito, cada una tan larga como lo que toma leer el artículo. Y lecturas completas de ensayos de dominio público.",
+      "cuaderno": [
+       [
+        "next",
+        "Las primeras lecturas que escogió N: el discurso del Cuatro de Julio de Frederick Douglass (1852), Nuestra América de José Martí (1891), la Carta de Jamaica de Simón Bolívar (1815), y Thomas Paine o Henry David Thoreau. También pidió otras más atrevidas y más modernas que ya sean de dominio público."
+       ],
+       [
+        "taught",
+        "Los clips que salgan de ahí siempre cargan una idea completa, nunca un pedazo."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "Two experiments running now the almanac and the storytelling with pixel art",
+       "lang": "en",
+       "fecha": "2026-12-03",
+       "tr": "Dos experimentos andando ahora: el almanaque y las historias en pixel art"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "almanaque": {
+  "transcripcion": [
+   "August second, twenty twenty-seven.",
+   "Over Egypt, the Moon moves",
+   "in front of the Sun. [Cella mews]",
+   "The Sun is nearly straight overhead there.",
+   "At its longest, the dark lasts six minutes and twenty-three seconds.",
+   "Here in Medellín it happens at five in the morning, before sunrise.",
+   "We won't see it.",
+   "That's week thirty-one, of fifty-two.",
+   "This is the almanac of twenty twenty-seven.",
+   "Every week of the year:",
+   "the sky, the world's holy days, and what the world has on its calendar.",
+   "And for anyone who follows Western astrology, a reading of the signs.",
+   "Meet Cella. [Cella trills]",
+   "A fluffy grey tabby with green eyes.",
+   "She lives in this almanac, and she's in every week of the year.",
+   "Look for her on every card. [Cella meows]",
+   "Every week is one card. Here's week thirty-one.",
+   "At the top, the week and its dates. August second to eighth.",
+   "Then seven nights of Moon.",
+   "Each one is its phase at nine at night, here in Medellín.",
+   "That week it grows from almost nothing to nearly half.",
+   "Then the lead moment, the biggest thing that happens that week.",
+   "Here, the eclipse.",
+   "After it, the rites, told the way the people who keep them tell them.",
+   "That Sunday is Qixi. The Cowherd and the Weaver Girl, two stars,",
+   "meet once a year on a bridge of magpies.",
+   "Beside the rites, the world's calendar.",
+   "And last, the signs. It's astrology, so we give it as a reading.",
+   "In Western astrology, that week's new moon is in Leo.",
+   "And the card turns to the next week. [Cella purrs]",
+   "Fifty-two of them, starting on New Year's Day.",
+   "January. Winter in the north, summer in the south.",
+   "The year's farthest new moon,",
+   "and its closest full moon, known as the Wolf Moon.",
+   "In the first days of January,",
+   "Japan makes its first visit of the year to a shrine.",
+   "Week one! Ten days this time, January first to tenth.",
+   "The first card of the year.",
+   "Friday, New Year's Day. A holiday here in Colombia.",
+   "Saturday, in Pasto,",
+   "in south-western Colombia, the Carnival of Blacks and Whites is under way."
+  ],
+  "en": {
+   "titulo": "Almanac 2027",
+   "titulo_pagina": "Almanac 2027 · Experiments · NAOS",
+   "descripcion": "NAOS's almanac of 2027, week by week: the sky, the world's holy days and what the world has on its calendar, in pixel art drawn in code, with Cella in every week.",
+   "deck": "Week by week through 2027: the sky, the world's holy days and what the world has on its calendar. Pixel art drawn in code, one cat, 24 frames a second.",
+   "estado": "In progress. Plan v1 of 3 December 2026; the long video is planned to be ready by 27 December 2026.",
+   "migas": "Experiments",
+   "apertura_t": "The cold open",
+   "apertura_p": "2 August 2027. Over Egypt the Moon covers the Sun, and Cella watches from the temple steps. It opens the almanac with the best moment of the year. Captions are on; Spanish subtitles are in the player's menu.",
+   "semana_t": "This week",
+   "dos_t": "The first two minutes",
+   "dos_p": "The cold open, then how to read the almanac, Cella, January and the start of week 1. Voice and captions as they will go out.",
+   "transcripcion_t": "Read the first two minutes",
+   "tarjetas_t": "The weekly cards",
+   "tarjetas_p": "Every week of 2027 is one card: the week and its dates, seven nights of moon, the lead moment, the rites and the sky. Five are drawn so far. Each also sits in Upcoming, beside its week's dates.",
+   "en_upcoming": "This week in Upcoming",
+   "secuencia_t": "One card into the next",
+   "secuencia_p": "A card flips into the next one line by line, like a 16-bit console. Week 1 into week 2, 17 seconds.",
+   "como_t": "How it is made",
+   "como": [
+    "Every frame is a small picture of 480 by 270 pixels with a fixed palette, drawn by code and scaled up with no smoothing, at 24 frames a second. Here it plays at twice that size.",
+    "Places start as stills we made with Higgsfield. Code reads each one pixel by pixel onto that grid, and rebuilds in code whatever moves: sky, stars, water, wind.",
+    "Cella's face is read from her approved character sheet and never redrawn.",
+    "The sky comes from JPL's DE440s ephemeris, with times in Medellín. The rites come from a calendar of 202 rites from 15 traditions, 82 of their dates checked so far against the authority that sets them.",
+    "Her meows are one real cat, recorded by Perran on Freesound (CC0). The voices are synthetic (ElevenLabs).",
+    "Captions are white on black, small, as N asked."
+   ],
+   "ia_t": "Made with AI",
+   "ia_p": "The code is written by an AI (Claude) at N's direction, so N counts the pixel art as AI made. The stills it starts from are AI made too.",
+   "plan_t": "The plan",
+   "plan": [
+    "52 weeks, about 46 minutes in all, in 12 chapters, one a month. Busy weeks get more time and quiet weeks less.",
+    "Each week has the same order: the card lands, seven nights of moon, the lead moment as a scene, the rites and the world, the signs as a reading, then the card turns.",
+    "Shorts cut from the almanac go out every Friday and Sunday before their week. This page will show that week's short here."
+   ],
+   "cuaderno_t": "The notebook",
+   "cuaderno_p": "What we tried in the first days, and what N kept or sent back.",
+   "cuaderno": [
+    {
+     "t": "A face for Cella rebuilt in code.",
+     "r": "Sent back. Her face is now read from the approved sheet, pixel for pixel.",
+     "c": "The face is horrible",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Meows made with a sound model.",
+     "r": "Sent back for sounding human. The meows are now one real cat (Perran, CC0).",
+     "c": "It doesnt sound like meows jajajajaj sounds very human made",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Meows borrowed from other cats in the free library.",
+     "r": "Left after the first seconds.",
+     "c": "Up until second 14 is great from then on its kinda creepy",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Scenes where only a blink or a star moved, under 1 % of the pixels a frame.",
+     "r": "N read them as stills. Now whole parts of the picture move: the sky turns, the floor spins, animals cross.",
+     "c": "",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "A cold open full of stamps: clocks, TOTALITY, planet labels, a small globe.",
+     "r": "Cut to one small place and date. The globe becomes its own big piece.",
+     "c": "Dont overdo stamps on the remake just tiny one like place and date but thats it",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "The first cold open.",
+     "r": "Kept, with more said, more on screen and a bit more movement.",
+     "c": "I love that cold open and we should say more stuff show more stuff on screen a little bit more movement",
+     "f": "2026-12-03"
+    }
+   ],
+   "creditos_t": "Credits",
+   "creditos": [
+    "Meows: Perran on <a href=\"https://freesound.org/people/Perran/\" rel=\"noopener\">Freesound</a>, CC0.",
+    "Stills: our own references, made with Higgsfield.",
+    "Voices: synthetic, ElevenLabs.",
+    "Sky: JPL DE440s ephemeris. Rites: each from the authority that sets its date."
+   ],
+   "volver": "All experiments"
+  },
+  "es": {
+   "titulo": "Almanaque 2027",
+   "titulo_pagina": "Almanaque 2027 · Experimentos · NAOS",
+   "descripcion": "El almanaque de 2027 de NAOS, semana a semana: el cielo, los días sagrados del mundo y lo que el mundo tiene en el calendario, en pixel art dibujado con código, con Cella en todas las semanas.",
+   "deck": "Semana a semana por 2027: el cielo, los días sagrados del mundo y lo que el mundo tiene en el calendario. Pixel art dibujado con código, una gata, 24 cuadros por segundo.",
+   "estado": "En proceso. Plan v1 del 3 de diciembre de 2026; el video largo está planeado para el 27 de diciembre de 2026.",
+   "migas": "Experimentos",
+   "apertura_t": "La apertura",
+   "apertura_p": "2 de agosto de 2027. Sobre Egipto la Luna tapa el Sol, y Cella lo mira desde las escaleras del templo. Abre el almanaque con el mejor momento del año. La voz está en inglés; los subtítulos en español ya vienen prendidos.",
+   "semana_t": "Esta semana",
+   "dos_t": "Los primeros dos minutos",
+   "dos_p": "La apertura, después cómo se lee el almanaque, Cella, enero y el comienzo de la semana 1. Voz y subtítulos como van a salir, en inglés.",
+   "transcripcion_t": "Leer los primeros dos minutos (en inglés)",
+   "tarjetas_t": "Las tarjetas de cada semana",
+   "tarjetas_p": "Cada semana de 2027 es una tarjeta: la semana y sus fechas, siete noches de luna, lo principal, los ritos y el cielo. Van cinco dibujadas. Cada una también está en Upcoming, al lado de las fechas de su semana.",
+   "en_upcoming": "Esta semana en Upcoming",
+   "secuencia_t": "De una tarjeta a la otra",
+   "secuencia_p": "Una tarjeta se voltea hacia la siguiente línea por línea, como en una consola de 16 bits. De la semana 1 a la 2, 17 segundos.",
+   "como_t": "Cómo se hace",
+   "como": [
+    "Cada cuadro es una imagen pequeñita de 480 por 270 pixeles con una paleta fija, dibujada con código y agrandada sin suavizar, a 24 cuadros por segundo. Acá se ve al doble de ese tamaño.",
+    "Los lugares arrancan de imágenes que hicimos con Higgsfield. El código las lee pixel por pixel sobre esa cuadrícula, y rehace con código todo lo que se mueve: el cielo, las estrellas, el agua, el viento.",
+    "La cara de Cella se lee de su hoja de personaje aprobada y nunca se vuelve a dibujar.",
+    "El cielo sale de la efeméride DE440s del JPL, con las horas de Medellín. Los ritos salen de un calendario de 202 ritos de 15 tradiciones, con 82 de sus fechas ya revisadas contra la autoridad que las fija.",
+    "Los maullidos son de una gata de verdad, grabada por Perran en Freesound (CC0). Las voces son sintéticas (ElevenLabs).",
+    "Los subtítulos van blancos sobre negro, pequeños, como pidió N."
+   ],
+   "ia_t": "Hecho con IA",
+   "ia_p": "El código lo escribe una IA (Claude) bajo la dirección de N, así que N cuenta el pixel art como hecho con IA. Las imágenes de las que parte también son hechas con IA.",
+   "plan_t": "El plan",
+   "plan": [
+    "52 semanas, unos 46 minutos en total, en 12 capítulos, uno por mes. Las semanas cargadas tienen más tiempo y las tranquilas menos.",
+    "Cada semana va en el mismo orden: cae la tarjeta, siete noches de luna, lo principal como una escena, los ritos y el mundo, los signos como una lectura, y la tarjeta se voltea.",
+    "Los shorts sacados del almanaque salen cada viernes y domingo antes de su semana. Esta página va a mostrar acá el short de esa semana."
+   ],
+   "cuaderno_t": "El cuaderno",
+   "cuaderno_p": "Lo que probamos en los primeros días, y lo que N dejó o devolvió.",
+   "cuaderno": [
+    {
+     "t": "Una cara para Cella rehecha con código.",
+     "r": "Devuelta. Ahora su cara se lee de la hoja aprobada, pixel por pixel.",
+     "tr": "La cara está horrible"
+    },
+    {
+     "t": "Maullidos hechos con un modelo de sonido.",
+     "r": "Devueltos porque sonaban a persona. Ahora los maullidos son de una gata de verdad (Perran, CC0).",
+     "tr": "No suena a maullidos jajajajaj, suena muy hecho por humanos"
+    },
+    {
+     "t": "Maullidos prestados de otros gatos de la biblioteca libre.",
+     "r": "Se dejaron después de los primeros segundos.",
+     "tr": "Hasta el segundo 14 está muy bien, de ahí en adelante da como miedito"
+    },
+    {
+     "t": "Escenas donde solo se movía un parpadeo o una estrella, menos del 1 % de los pixeles por cuadro.",
+     "r": "N las leyó como fotos quietas. Ahora se mueven partes enteras de la imagen: el cielo gira, el piso da vueltas, pasan animales.",
+     "tr": ""
+    },
+    {
+     "t": "Una apertura llena de sellos: relojes, TOTALITY, nombres de planetas, un globo pequeño.",
+     "r": "Se dejó un solo sello pequeño con el lugar y la fecha. El globo pasa a ser su propia pieza grande.",
+     "tr": "No exageren con los sellos en la nueva versión, solo uno pequeñito con el lugar y la fecha y ya"
+    },
+    {
+     "t": "La primera apertura.",
+     "r": "Se quedó, con más cosas dichas, más en pantalla y un poquito más de movimiento.",
+     "tr": "Me encanta esa apertura y deberíamos decir más cosas, mostrar más en pantalla, un poquito más de movimiento"
+    }
+   ],
+   "creditos_t": "Créditos",
+   "creditos": [
+    "Maullidos: Perran en <a href=\"https://freesound.org/people/Perran/\" rel=\"noopener\" hreflang=\"en\">Freesound</a>, CC0.",
+    "Imágenes: referencias nuestras, hechas con Higgsfield.",
+    "Voces: sintéticas, ElevenLabs.",
+    "Cielo: efeméride DE440s del JPL. Ritos: cada uno de la autoridad que fija su fecha."
+   ],
+   "volver": "Todos los experimentos"
+  },
+  "ia_cita": {
+   "t": "I think it's ai generated code art so it's ai generated because I'm not writing the code the tool I'm using is you, agentic ai",
+   "lang": "en",
+   "fecha": "2026-12-02",
+   "tr": "Creo que es arte de código generado con IA, entonces es generado con IA, porque no soy yo el que escribe el código: la herramienta que uso eres tú, IA agéntica"
+  }
+ }
+}
