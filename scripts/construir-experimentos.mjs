@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { vistas, RUTAS_VISTAS } from "./vistas-experimentos.mjs";
 
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://hardlypythonnmr.github.io/naos/";
@@ -21,6 +22,7 @@ const D = JSON.parse(fs.readFileSync(path.join(V, "data/experimentos.json"), "ut
 for (const c of D.capitulos) c.piezas = c.piezas.filter((p) => p.estado !== "approved");
 const ALM = JSON.parse(fs.readFileSync(path.join(V, "data/almanaque.json"), "utf8"));
 const AG = JSON.parse(fs.readFileSync(path.join(V, "data/agenda.json"), "utf8"));
+const SAL = JSON.parse(fs.readFileSync(path.join(V, "data/salidas.json"), "utf8"));
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const MES = { en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], es: ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sept.", "oct.", "nov.", "dic."] };
 const fecha = (f, l) => { const [a, m, d] = f.split("-").map(Number); return l === "en" ? `${d} ${MES.en[m - 1]} ${a}` : `${d} de ${MES.es[m - 1]} de ${a}`; };
@@ -33,11 +35,11 @@ const LEMA = { en: "Closer to yourself.", es: "Más cerca de ti." };
 
 // ---------- the pages, in each output ----------
 const PAGINAS = {
-  site: { "exp-en": "experimentos/index.html", "exp-es": "es/experimentos/index.html", "alm-en": "experimentos/almanac-2027/index.html", "alm-es": "es/experimentos/almanac-2027/index.html" },
-  preview: { "exp-en": "index.html", "exp-es": "es/index.html", "alm-en": "almanac-2027/index.html", "alm-es": "es/almanac-2027/index.html", semana: "upcoming-week.html" },
+  site: { "exp-en": "experimentos/index.html", "exp-es": "es/experimentos/index.html", "alm-en": "experimentos/almanac-2027/index.html", "alm-es": "es/experimentos/almanac-2027/index.html", ...RUTAS_VISTAS.site },
+  preview: { "exp-en": "index.html", "exp-es": "es/index.html", "alm-en": "almanac-2027/index.html", "alm-es": "es/almanac-2027/index.html", semana: "upcoming-week.html", ...RUTAS_VISTAS.preview },
 };
 // routes (from the site root) that exist inside the preview
-const EN_VISTA = { "experimentos/": "index.html", "es/experimentos/": "es/index.html", "experimentos/almanac-2027/": "almanac-2027/index.html", "es/experimentos/almanac-2027/": "es/almanac-2027/index.html" };
+const EN_VISTA = { "experimentos/": "index.html", "es/experimentos/": "es/index.html", "experimentos/almanac-2027/": "almanac-2027/index.html", "es/experimentos/almanac-2027/": "es/almanac-2027/index.html", ...RUTAS_VISTAS.enVista };
 const SEMANA_VISTA = "2027-W01";
 
 function hacer(modo) {
@@ -66,8 +68,7 @@ function hacer(modo) {
 <meta name="description" content="${esc(o.descripcion)}">
 ${modo === "site" ? `<link rel="canonical" href="${alt(o.ruta[L])}">
 <link rel="alternate" hreflang="en" href="${alt(o.ruta.en)}">
-<link rel="alternate" hreflang="es" href="${alt(o.ruta.es)}">
-<link rel="alternate" hreflang="x-default" href="${alt(o.ruta.en)}">
+${o.ruta.es ? `<link rel="alternate" hreflang="es" href="${alt(o.ruta.es)}">\n` : ""}<link rel="alternate" hreflang="x-default" href="${alt(o.ruta.en)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NAOS">
 <meta property="og:locale" content="${L === "en" ? "en_US" : "es_CO"}">
@@ -83,7 +84,7 @@ ${modo === "site" ? `<link rel="canonical" href="${alt(o.ruta[L])}">
 <link rel="stylesheet" href="${arch(desde, "assets/css/temas.css")}">
 ${o.agenda ? `<link rel="stylesheet" href="${arch(desde, "assets/css/agenda.css")}">\n` : ""}<link rel="stylesheet" href="${arch(desde, "assets/css/experimentos.css")}">
 <script defer src="${arch(desde, "assets/js/experimentos.js")}"></script>
-${modo === "site" ? `<script defer src="${rel(desde, "assets/comun/contador.js")}"></script>\n` : ""}</head>`;
+${o.vista ? `<script defer src="${arch(desde, "assets/js/vistas.js")}"></script>\n` : ""}${modo === "site" ? `<script defer src="${rel(desde, "assets/comun/contador.js")}"></script>\n` : ""}</head>`;
   }
   function barra(desde, L, actual, otra) {
     const T = D.textos[L], a = (r, txt, cur, extra = "") => `<a href="${ir(desde, r)}"${cur ? ' aria-current="page"' : ""}${extra}>${txt}</a>`;
@@ -131,7 +132,9 @@ ${modo === "site" ? `<script defer src="${rel(desde, "assets/comun/contador.js")
   }
   function pieza(desde, p, L) {
     const T = D.textos[L], P = p[L], grande = p.tipo === "grande";
-    const enl = (p.enlaces || []).map((e) => `<a href="${ir(desde, L === "es" && e.ruta_es ? e.ruta_es : e.ruta)}"${L === "es" && !e.ruta_es && e.ruta.startsWith("agenda") ? ' hreflang="en"' : ""}>${esc(e[L])}</a>`).join("");
+    const enl = (p.enlaces || []).map((e) => e.url
+      ? `<a href="${esc(e.url)}" rel="noopener">${esc(e[L])}</a>`
+      : `<a href="${ir(desde, L === "es" && e.ruta_es ? e.ruta_es : e.ruta)}"${L === "es" && !e.ruta_es && (e.solo_en || e.ruta.startsWith("agenda")) ? ' hreflang="en"' : ""}>${esc(e[L])}</a>`).join("");
     const tira = p.tira ? `<ul class="x-tira" aria-label="${L === "en" ? "The eight explorations" : "Las ocho exploraciones"}">${p.tira.map((t) => `<li><img src="${arch(desde, t.src)}" alt="" width="360" height="640" loading="lazy" decoding="async"><span>${esc(t[L])}</span></li>`).join("")}</ul>` : "";
     // a short entry shows why it was left (or what stayed) in the open; the rest of its notebook folds, like the big cards
     const cu = P.cuaderno || [], vista = grande ? null : (cu.find(([k]) => k === "left") || cu.find(([k]) => k === "kept") || cu[0]);
@@ -205,6 +208,9 @@ ${media(desde, { tipo: "video", src: "assets/experimentos/almanaque/first-2min.m
 ${tarjetas}
 </ul>
 </section>
+<section class="x-sec" aria-labelledby="salen-h"><h2 id="salen-h">${A.salen_t}</h2><p>${esc(A.salen_p)}</p>
+<p class="x-enlaces">${Object.values(SAL.calendario).map((x, i) => `<a href="${esc(x.url)}" rel="noopener">${esc(A.salen_short[i].replace("{fecha}", fecha(x.sale_utc.slice(0, 10), L).replace(/ (de )?\d{4}$/, "")))}</a>`).join("")}<a href="${ir(desde, "experimentos/almanac-2027/calendar/")}"${L === "es" ? ' hreflang="en"' : ""}>${A.salen_cal}</a><a href="${ir(desde, "experimentos/almanac-2027/retrogrades/")}"${L === "es" ? ' hreflang="en"' : ""}>${A.salen_ret}</a></p>
+</section>
 <section class="x-sec" aria-labelledby="seq-h"><h2 id="seq-h">${A.secuencia_t}</h2><p>${esc(A.secuencia_p)}</p>
 <figure class="x-media"><div class="x-marco" style="--ar:960 / 540">${video(desde, { src: "assets/experimentos/almanaque/seq-W01-W02.mp4", poster: "assets/experimentos/almanaque/card-2027-W01.webp", ancho: 960, alto: 540, pixel: true }, L, "seq", " data-bucle muted loop")}</div></figure>
 </section>
@@ -256,7 +262,7 @@ ${pie(desde, "en")}
     return [desde, html];
   }
 
-  const salida = [indice("en"), indice("es"), almanaque("en"), almanaque("es")];
+  const salida = [indice("en"), indice("es"), almanaque("en"), almanaque("es"), ...vistas({ modo, PAGINAS, cabeza, barra, pie, ir, esc, fecha })];
   if (modo === "preview") salida.push(semanaVista());
   return { salida, usados };
 }

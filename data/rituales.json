@@ -1,0 +1,2484 @@
+{
+ "nota": "Imported by scripts/importar-experimentos.mjs from n-system rituals/list.json (2026-12-03). Do not edit by hand: edit the source and import again.",
+ "generado": "2026-12-03",
+ "filas": [
+  {
+   "id": "hanukkah",
+   "nombre": "Hanukkah",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-12",
+   "cuando": null,
+   "que": "The festival of lights that remembers the rededication of the Temple after the Maccabean revolt.",
+   "nota": "",
+   "piloto": true
+  },
+  {
+   "id": "sabbath",
+   "nombre": "Sabbath (Shabbat)",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "practice",
+   "desde": "2026-12-04",
+   "hasta": null,
+   "cuando": "weekly: next from sundown Fri 4 Dec 2026 to nightfall Sat 5 Dec",
+   "que": "A weekly day of rest from sundown Friday to nightfall Saturday, opened with candles and closed with Havdalah.",
+   "nota": "",
+   "piloto": true
+  },
+  {
+   "id": "box-breathing",
+   "nombre": "Box breathing",
+   "tradicion": "Secular practice (breathwork)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Breathing in four equal counts: in, hold, out, hold, often four seconds each.",
+   "nota": "",
+   "piloto": true
+  },
+  {
+   "id": "yoga-cat-cow",
+   "nombre": "Yoga: cat and cow (marjaryasana, bitilasana)",
+   "tradicion": "Hinduism and modern postural yoga",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "practice",
+   "desde": "2027-06-21",
+   "hasta": null,
+   "cuando": "any day. Told around International Day of Yoga, 21 June",
+   "que": "A spine stretch on hands and knees, rounding like a cat and dipping like a cow, with the breath.",
+   "nota": "",
+   "piloto": true
+  },
+  {
+   "id": "quran-recitation",
+   "nombre": "Quran recitation and memorisation (tilawa, tajwid, hifz)",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "practice",
+   "desde": "2027-02-08",
+   "hasta": null,
+   "cuando": "daily. Told around Ramadan, from about 8 Feb 2027, and Laylat al-Qadr in its last ten nights",
+   "que": "The Quran is recited aloud by rules of sound (tajwid) and many learn it entirely by heart (hifz).",
+   "nota": "",
+   "piloto": true
+  },
+  {
+   "id": "nativity-fast",
+   "nombre": "Nativity Fast (Philip's Fast)",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-11-28",
+   "hasta": "2027-01-06",
+   "cuando": null,
+   "que": "Forty days of abstinence before Christmas in Julian-calendar Orthodox churches.",
+   "nota": "Churches on the Revised Julian calendar (Greece, Romania, Antioch) keep 15 Nov to 24 Dec",
+   "piloto": false
+  },
+  {
+   "id": "advent",
+   "nombre": "Advent",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-11-29",
+   "hasta": "2026-12-24",
+   "cuando": null,
+   "que": "The four weeks of waiting before Christmas. The season began on 29 November 2026 and runs to Christmas Eve.",
+   "nota": "The season began on 29 November 2026, before the range",
+   "piloto": false
+  },
+  {
+   "id": "velitas",
+   "nombre": "Day of the Little Candles",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-07",
+   "hasta": null,
+   "cuando": null,
+   "que": "Colombians light candles and paper lanterns on the night before the Immaculate Conception, which opens the Christmas season.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "bodhi-day",
+   "nombre": "Bodhi Day (Rohatsu)",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-08",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the Buddha's enlightenment under the Bodhi tree.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "immaculate-conception",
+   "nombre": "Immaculate Conception of the Blessed Virgin Mary",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-08",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Church's teaching that Mary was preserved from original sin from the first moment of her life; a holyday of obligation in the United States.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "guadalupe",
+   "nombre": "Our Lady of Guadalupe",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-12",
+   "hasta": null,
+   "cuando": null,
+   "que": "Feast of the apparitions to Juan Diego in 1531 near Mexico City, the patroness of the Americas.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "novena-aguinaldos",
+   "nombre": "Novena de Aguinaldos",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-24",
+   "cuando": null,
+   "que": "Nine nights of prayer, carols (villancicos) and readings that count down to Christmas Eve in Colombian homes.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "sema",
+   "nombre": "Sema, the Mevlevi whirling ceremony",
+   "tradicion": "Islam (Sufi, Mevlevi order)",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "practice",
+   "desde": "2026-12-17",
+   "hasta": null,
+   "cuando": ". Told around Seb-i Arus, 17 December, Konya",
+   "que": "A ceremony of music and turning, held by the Mevlevi order; the Seb-i Arus on 17 December remembers Rumi.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "yalda",
+   "nombre": "Yalda Night (Shab-e Chelleh)",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "Persian and Zoroastrian-rooted festival of the longest night, when light is expected to return.",
+   "nota": "Observed on the night starting the evening of 21 December (Persian date 30 Azar)",
+   "piloto": false
+  },
+  {
+   "id": "yule",
+   "nombre": "Yule (winter solstice)",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "Midwinter, the return of light: the solstice of 21 December 2026 in Medellín local time.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "meditation",
+   "nombre": "Meditation (zazen, vipassana, mindfulness)",
+   "tradicion": "Buddhism and secular practice",
+   "familias": [
+    "buddhism",
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": "2026-12-21",
+   "hasta": null,
+   "cuando": "any day. Told around World Meditation Day, 21 December",
+   "que": "Sitting still and paying attention to the breath or to what arises, in many schools.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "dongzhi",
+   "nombre": "Dongzhi, Winter Solstice",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-22",
+   "hasta": null,
+   "cuando": null,
+   "que": "The longest night of the year, when yang begins to return; dumplings in the north and tangyuan in the south.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "christmas",
+   "nombre": "Christmas, the Nativity of the Lord",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-25",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of Jesus of Nazareth in Bethlehem; the Christmas season runs to the Baptism of the Lord.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "christmas-season",
+   "nombre": "Christmastide",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-25",
+   "hasta": "2027-01-10",
+   "cuando": null,
+   "que": "The season after Christmas, with the feasts of the Holy Family, Mary Mother of God, Epiphany and the Baptism of the Lord.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "omisoka-harae",
+   "nombre": "Great Purification of the Year's End (Toshikoshi no Harae) and Omisoka",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2026-12-31",
+   "hasta": null,
+   "cuando": null,
+   "que": "Shrines purify the second half of the year; families eat toshikoshi soba and temples ring the bell 108 times (joya no kane).",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "hatsumode",
+   "nombre": "Hatsumode, first shrine visit of the year",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-03",
+   "cuando": null,
+   "que": "The first visit to a shrine or temple in the new year, with millions at Meiji Shrine and others.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "pasto-carnival",
+   "nombre": "Carnival of Blacks and Whites, Pasto",
+   "tradicion": "Indigenous Andean and Colombian",
+   "familias": [
+    "indigenous"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-02",
+   "hasta": "2027-01-07",
+   "cuando": null,
+   "que": "Andean, Afro-Colombian and Indigenous carnival of Pasto, inscribed by UNESCO in 2009 as intangible heritage, where people paint their faces black on 5 January and white on 6 January.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "epiphany",
+   "nombre": "Epiphany of the Lord",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-03",
+   "hasta": null,
+   "cuando": null,
+   "que": "The visit of the Magi and the manifestation of Christ to the nations.",
+   "nota": "Date depends on the country: 3 Jan (US Sunday), 6 Jan (fixed), 11 Jan (Colombian holiday)",
+   "piloto": false
+  },
+  {
+   "id": "isra-miraj",
+   "nombre": "Isra and Mi'raj (Night Journey)",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-05",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the Prophet's night journey from Mecca to Jerusalem and his ascent.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "tea-ceremony",
+   "nombre": "Japanese tea ceremony (chanoyu, sado)",
+   "tradicion": "Japan (Zen-influenced)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": "2027-01-05",
+   "hasta": null,
+   "cuando": "any day. Told around hatsugama, the first tea of the year, early January",
+   "que": "Preparing and serving powdered green tea by set movements for guests.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "orthodox-christmas",
+   "nombre": "Orthodox Christmas",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-07",
+   "hasta": null,
+   "cuando": null,
+   "que": "Nativity of Christ for the Russian, Serbian, Georgian, Jerusalem, Ethiopian and Coptic churches.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "pongal",
+   "nombre": "Makar Sankranti and Pongal",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "The sun begins its northward journey; harvest festival named Pongal in Tamil Nadu, Lohri in Punjab, Magh Bihu in Assam.",
+   "nota": "14 or 15 January depending on the regional calendar",
+   "piloto": false
+  },
+  {
+   "id": "guru-gobind-singh-jayanti",
+   "nombre": "Guru Gobind Singh Jayanti",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of the tenth Sikh Guru, founder of the Khalsa.",
+   "nota": "15 Jan per the lunisolar calendar, 5 Jan per the Nanakshahi calendar",
+   "piloto": false
+  },
+  {
+   "id": "theophany",
+   "nombre": "Theophany (Epiphany) and Timkat",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-19",
+   "hasta": null,
+   "cuando": null,
+   "que": "Baptism of Christ in the Jordan; the Great Blessing of the Waters.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "sadeh",
+   "nombre": "Sadeh",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-01-30",
+   "hasta": null,
+   "cuando": null,
+   "que": "Zoroastrian midwinter fire festival that celebrates the discovery of fire and the triumph of light over cold.",
+   "nota": "Some communities keep 30 January, others 10 Bahman by the Zoroastrian Fasli or Qadimi calendars",
+   "piloto": false
+  },
+  {
+   "id": "imbolc",
+   "nombre": "Imbolc",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-01",
+   "hasta": null,
+   "cuando": null,
+   "que": "Cross-quarter day between midwinter and the equinox, linked to Brigid and early lambs.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "candlemas",
+   "nombre": "Presentation of the Lord (Candlemas)",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-02",
+   "hasta": null,
+   "cuando": null,
+   "que": "Mary and Joseph present the infant Jesus in the Temple; candles are blessed.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "setsubun",
+   "nombre": "Setsubun",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-03",
+   "hasta": null,
+   "cuando": null,
+   "que": "The bean-throwing festival that drives out misfortune before the start of spring in the old calendar.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "lunar-new-year",
+   "nombre": "Chinese New Year (Spring Festival), Year of the Goat",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-06",
+   "hasta": "2027-02-20",
+   "cuando": null,
+   "que": "The biggest festival in the Chinese world: the new year of the lunisolar calendar, 2027 the year of the Goat (Ding-Wei).",
+   "nota": "Vietnamese and Korean calendars can differ by a day",
+   "piloto": false
+  },
+  {
+   "id": "losar",
+   "nombre": "Losar, Tibetan New Year",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-07",
+   "hasta": "2027-02-09",
+   "cuando": null,
+   "que": "The Tibetan and Himalayan Buddhist New Year, with three days of purification and feasting.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ramadan",
+   "nombre": "Ramadan",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-08",
+   "hasta": "2027-03-08",
+   "cuando": null,
+   "que": "A month of daily fasting from dawn to sunset, prayer and charity.",
+   "nota": "Start can be 8 or 9 February 2027 and end 9 or 10 March by sighting; Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "lent",
+   "nombre": "Lent",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-10",
+   "hasta": "2027-03-24",
+   "cuando": null,
+   "que": "Forty days of prayer, fasting and almsgiving before Easter; Sundays are not counted in the forty.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ash-wednesday",
+   "nombre": "Ash Wednesday",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-10",
+   "hasta": null,
+   "cuando": null,
+   "que": "First day of Lent; ashes are marked on the forehead.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "vasant-panchami",
+   "nombre": "Vasant Panchami (Saraswati Puja)",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-11",
+   "hasta": null,
+   "cuando": null,
+   "que": "The first day of spring, devoted to Saraswati, goddess of learning.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "lantern-festival",
+   "nombre": "Lantern Festival",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-20",
+   "hasta": null,
+   "cuando": null,
+   "que": "The first full moon of the year, which ends the Spring Festival; also the Taoist Shangyuan day of the Heavenly Official.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "magha-puja",
+   "nombre": "Magha Puja (Makha Bucha)",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers a gathering of 1,250 arahants who came together unplanned and the Buddha's summary teaching.",
+   "nota": "Thailand 21 February, Sri Lanka 20 February for the same full moon",
+   "piloto": false
+  },
+  {
+   "id": "ayyam-i-ha",
+   "nombre": "Ayyám-i-Há (Intercalary Days)",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-02-26",
+   "hasta": "2027-03-01",
+   "cuando": null,
+   "que": "Days of hospitality, charity and gifts before the Fast.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "bahai-fast",
+   "nombre": "Bahá'í Fast",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-02",
+   "hasta": "2027-03-20",
+   "cuando": null,
+   "que": "Nineteen days of fasting from sunrise to sunset for Bahá'ís aged 15 to 70, for spiritual renewal.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "maha-shivaratri",
+   "nombre": "Maha Shivaratri",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-06",
+   "hasta": null,
+   "cuando": null,
+   "que": "The great night of Shiva, kept with fasting and a night vigil.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "laylat-al-qadr",
+   "nombre": "Laylat al-Qadr (Night of Decree)",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-06",
+   "hasta": null,
+   "cuando": null,
+   "que": "The night the Quran was first revealed, 'better than a thousand months'.",
+   "nota": "The date is not fixed by scripture: Muslims seek it on the odd nights of the last ten; the 27th is a popular choice, so the day shown is a convention. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "eid-al-fitr",
+   "nombre": "Eid al-Fitr",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-09",
+   "hasta": "2027-03-11",
+   "cuando": null,
+   "que": "The feast that ends Ramadan, with the special Eid prayer and charity.",
+   "nota": "Umm al-Qura gives 9 March 2027; timeanddate.com tentative 10 March; moon sighting can give 10 March. Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "great-lent",
+   "nombre": "Great Lent (Orthodox)",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-15",
+   "hasta": "2027-04-23",
+   "cuando": null,
+   "que": "Seven weeks of fasting before Holy Week in the Orthodox Church.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "chaharshanbe-suri",
+   "nombre": "Chaharshanbe Suri",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-16",
+   "hasta": null,
+   "cuando": null,
+   "que": "Iranians jump over small bonfires on the last Wednesday eve of the year to leave bad luck behind.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ostara",
+   "nombre": "Ostara (spring equinox)",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-20",
+   "hasta": null,
+   "cuando": null,
+   "que": "The spring equinox in the northern hemisphere, a time of balance.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "holi",
+   "nombre": "Holi",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-21",
+   "hasta": "2027-03-22",
+   "cuando": null,
+   "que": "The festival of colours: the night bonfire marks the triumph of Prahlada over Holika; the morning is for colour and play.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "holy-week",
+   "nombre": "Holy Week",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-21",
+   "hasta": "2027-03-27",
+   "cuando": null,
+   "que": "The week of the Passion, death and burial of Jesus, ending in the Easter Vigil.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "nowruz",
+   "nombre": "Nowruz, the Persian New Year",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-21",
+   "hasta": "2027-03-24",
+   "cuando": null,
+   "que": "The new year of Iran, Afghanistan, Central Asia and Zoroastrians, at the March equinox; UN International Day of Nowruz on 21 March.",
+   "nota": "Equinox falls close to midnight in Tehran: Iran fixed 21 March 2027; some communities in the diaspora keep 20 March",
+   "piloto": false
+  },
+  {
+   "id": "naw-ruz-bahai",
+   "nombre": "Bahá'í New Year (Naw-Rúz)",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "The first day of the Badí' year 184 and one of the nine Holy Days on which work is suspended.",
+   "nota": "184 B.E. table not yet published by bahai.org; the Bahá'í Fast ending 20 March in the 183 B.E. table implies 21 March. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "palm-sunday",
+   "nombre": "Palm Sunday",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "Jesus enters Jerusalem and the Passion is read; opens Holy Week.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "hola-mohalla",
+   "nombre": "Hola Mohalla",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-22",
+   "hasta": "2027-03-24",
+   "cuando": null,
+   "que": "Sikh festival of mock battles and martial arts founded by Guru Gobind Singh.",
+   "nota": "Span is a three-day mela starting at Holi; Hola Mohalla itself falls on 23 March",
+   "piloto": false
+  },
+  {
+   "id": "purim",
+   "nombre": "Purim",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-23",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the saving of the Jews of Persia from Haman in the Book of Esther.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "holy-thursday",
+   "nombre": "Holy Thursday, Maundy Thursday",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-25",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Last Supper, the washing of the feet and the institution of the Eucharist.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "good-friday",
+   "nombre": "Good Friday",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-26",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembrance of the crucifixion and death of Jesus; no Mass is celebrated.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "holy-saturday",
+   "nombre": "Holy Saturday and Easter Vigil",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-27",
+   "hasta": null,
+   "cuando": null,
+   "que": "Silence at the tomb, then the night Vigil with the new fire, the Easter candle and baptisms.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "easter",
+   "nombre": "Easter, the Resurrection of the Lord",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-28",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Resurrection of Jesus, the centre of the Christian year.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "eastertide",
+   "nombre": "Easter season",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-03-28",
+   "hasta": "2027-05-16",
+   "cuando": null,
+   "que": "Fifty days of Easter joy from Easter to Pentecost.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "qingming",
+   "nombre": "Qingming (Tomb-Sweeping Day)",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-05",
+   "hasta": null,
+   "cuando": null,
+   "que": "Families clean ancestral graves and make offerings of food, paper and incense.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "chaitra-navratri",
+   "nombre": "Chaitra Navratri",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-07",
+   "hasta": "2027-04-15",
+   "cuando": null,
+   "que": "Nine days of worship of the goddess Durga ending on Rama Navami.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ugadi",
+   "nombre": "Ugadi and Gudi Padwa",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-07",
+   "hasta": null,
+   "cuando": null,
+   "que": "New Year in the lunisolar calendar for Karnataka, Andhra Pradesh, Telangana and Maharashtra.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "vaisakhi",
+   "nombre": "Vaisakhi",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-14",
+   "hasta": null,
+   "cuando": null,
+   "que": "The founding of the Khalsa by Guru Gobind Singh in 1699 and the harvest festival of Punjab.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "rama-navami",
+   "nombre": "Rama Navami",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "The birth of Rama, the seventh avatar of Vishnu.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "mahavir-jayanti",
+   "nombre": "Mahavir Jayanti",
+   "tradicion": "Jainism",
+   "familias": [
+    "jainism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-19",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of Mahavira, the 24th Tirthankara.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "hanuman-jayanti",
+   "nombre": "Hanuman Jayanti",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-20",
+   "hasta": null,
+   "cuando": null,
+   "que": "The birth of Hanuman, devotee of Rama.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ridvan",
+   "nombre": "First Day of Riḍván",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "The twelve days (21 April to 2 May) when Bahá'u'lláh declared His mission in the Garden of Riḍván; three are Holy Days.",
+   "nota": "184 B.E. table not yet published; Gregorian dates held fixed from the 183 B.E. table. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "passover",
+   "nombre": "Passover (Pesach)",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-22",
+   "hasta": "2027-04-29",
+   "cuando": null,
+   "que": "Remembers the Exodus from Egypt; no leavened bread for the week.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "omer",
+   "nombre": "Counting of the Omer",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-23",
+   "hasta": "2027-06-10",
+   "cuando": null,
+   "que": "Forty-nine days of counting between Passover and Shavuot; a time of partial mourning in many communities.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "tai-chi",
+   "nombre": "Tai chi (taijiquan)",
+   "tradicion": "Taoism and Chinese martial arts",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "practice",
+   "desde": "2027-04-24",
+   "hasta": null,
+   "cuando": "any day. Told around World Tai Chi and Qigong Day, last Saturday of April",
+   "que": "Slow, flowing movement practised as exercise and martial art; UNESCO intangible heritage since 2020.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "holy-week-orth",
+   "nombre": "Holy Week (Orthodox)",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-25",
+   "hasta": "2027-05-01",
+   "cuando": null,
+   "que": "The week of the Passion before Pascha.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "holy-friday-orth",
+   "nombre": "Holy Friday (Orthodox)",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-04-30",
+   "hasta": null,
+   "cuando": null,
+   "que": "Burial of Christ with the Epitaphios carried in procession.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "beltane",
+   "nombre": "Beltane",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-01",
+   "hasta": null,
+   "cuando": null,
+   "que": "Cross-quarter day of fire and flowers in the northern spring, the start of summer in the Gaelic year.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "pascha",
+   "nombre": "Orthodox Pascha",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-02",
+   "hasta": null,
+   "cuando": null,
+   "que": "Resurrection of Christ, the greatest feast of the Orthodox year.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "yom-hashoah",
+   "nombre": "Yom HaShoah",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-04",
+   "hasta": null,
+   "cuando": null,
+   "que": "Holocaust Remembrance Day in Israel and among Jewish communities.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "ascension",
+   "nombre": "Ascension of the Lord",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-06",
+   "hasta": null,
+   "cuando": null,
+   "que": "Jesus ascends into heaven forty days after Easter.",
+   "nota": "Thursday or Sunday depending on country",
+   "piloto": false
+  },
+  {
+   "id": "dhul-hijjah-ten",
+   "nombre": "First ten days of Dhu al-Hijjah",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-07",
+   "hasta": "2027-05-16",
+   "cuando": null,
+   "que": "The best days of the year for good deeds, ending on Eid al-Adha.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "akshaya-tritiya",
+   "nombre": "Akshaya Tritiya",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-09",
+   "hasta": null,
+   "cuando": null,
+   "que": "An auspicious day for new beginnings and for giving.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "co-mothers-day",
+   "nombre": "Mother's Day (Colombia)",
+   "tradicion": "Colombia (secular-civic)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-09",
+   "hasta": null,
+   "cuando": null,
+   "que": "Colombia keeps Mother's Day on the second Sunday of May.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "buddha-birthday",
+   "nombre": "Buddha's Birthday (Korea, China)",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-13",
+   "hasta": null,
+   "cuando": null,
+   "que": "Mahayana celebration of the Buddha's birth.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "hajj",
+   "nombre": "Hajj pilgrimage",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-14",
+   "hasta": "2027-05-19",
+   "cuando": null,
+   "que": "The pilgrimage to Mecca required once in a lifetime of every Muslim who is able.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "arafah",
+   "nombre": "Day of Arafah",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "The central day of Hajj, when pilgrims stand on the plain of Arafah; other Muslims fast.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "eid-al-adha",
+   "nombre": "Eid al-Adha",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-16",
+   "hasta": "2027-05-19",
+   "cuando": null,
+   "que": "The Feast of Sacrifice, remembering Ibrahim's willingness to sacrifice his son.",
+   "nota": "Umm al-Qura gives 16 May 2027; timeanddate.com tentative 17 May. Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "pentecost",
+   "nombre": "Pentecost",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-16",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Holy Spirit comes on the apostles; the birthday of the Church.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "vesak",
+   "nombre": "Vesak (Buddha Purnima, Visakha Bucha)",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-20",
+   "hasta": null,
+   "cuando": null,
+   "que": "The most widely observed Buddhist day, remembering the birth, enlightenment and passing of the Buddha.",
+   "nota": "Several days within a week depending on the country; Mahayana countries keep the Buddha's birthday on the 8th of the 4th lunar month",
+   "piloto": false
+  },
+  {
+   "id": "qoyllur-ritti",
+   "nombre": "Qoyllur Rit'i pilgrimage",
+   "tradicion": "Indigenous Andean and Colombian",
+   "familias": [
+    "indigenous"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-20",
+   "hasta": "2027-05-26",
+   "cuando": null,
+   "que": "A pilgrimage of Quechua communities to the glacier shrine of the Lord of Qoyllur Rit'i at 4,700 m, inscribed by UNESCO in 2011.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "declaration-bab",
+   "nombre": "Declaration of the Báb",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-24",
+   "hasta": null,
+   "cuando": null,
+   "que": "Marks the evening in 1844 when the Báb announced the coming of a new Manifestation of God.",
+   "nota": "184 B.E. table not yet published. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "corpus-christi",
+   "nombre": "Corpus Christi",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-27",
+   "hasta": null,
+   "cuando": null,
+   "que": "Honours the Real Presence of Christ in the Eucharist.",
+   "nota": "Thursday or Sunday depending on country",
+   "piloto": false
+  },
+  {
+   "id": "khordad-sal",
+   "nombre": "Khordad Sal (Zarathustra's birthday)",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-05-27",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of Zarathustra for Iranian Zoroastrians.",
+   "nota": "Parsi Zoroastrians on the Shahenshahi calendar keep a different date",
+   "piloto": false
+  },
+  {
+   "id": "islamic-new-year",
+   "nombre": "Islamic New Year",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-06",
+   "hasta": null,
+   "cuando": null,
+   "que": "The first day of the Hijri year, counted from the Hijra to Medina.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "dragon-boat",
+   "nombre": "Dragon Boat Festival",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-09",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the poet Qu Yuan, who drowned himself in protest, and drives away disease with boat races and zongzi.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "shavuot",
+   "nombre": "Shavuot",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-11",
+   "hasta": "2027-06-12",
+   "cuando": null,
+   "que": "The festival of weeks, which marks the giving of the Torah and the wheat harvest.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "ashura",
+   "nombre": "Ashura",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "For Sunni Muslims a day of fasting that remembers Musa's salvation; for Shia Muslims the day of mourning for the martyrdom of Husayn at Karbala in 680.",
+   "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day; Iran gives 15 Jun 2027. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "willkakuti",
+   "nombre": "Willka Kuti, Andean New Year (Machaq Mara)",
+   "tradicion": "Indigenous Andean and Colombian",
+   "familias": [
+    "indigenous"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "Aymara and Quechua new year at the winter solstice: the return of the sun; Bolivia declared 21 June a national holiday in 2010.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "litha",
+   "nombre": "Litha (summer solstice)",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-21",
+   "hasta": null,
+   "cuando": null,
+   "que": "The June solstice, the longest day in the northern hemisphere.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "pranayama",
+   "nombre": "Pranayama (alternate-nostril breathing, nadi shodhana)",
+   "tradicion": "Hinduism and yoga",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "practice",
+   "desde": "2027-06-21",
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Yogic breath control; in nadi shodhana one nostril is closed while breathing through the other, then they switch.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "inti-raymi",
+   "nombre": "Inti Raymi, Festival of the Sun",
+   "tradicion": "Indigenous Andean and Colombian",
+   "familias": [
+    "indigenous"
+   ],
+   "tipo": "dated",
+   "desde": "2027-06-24",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Inca festival of the sun, revived in Cusco in 1944 as a staged ceremony at Sacsayhuamán.",
+   "nota": "The modern staged festival is a reconstruction; Andean communities mark the solstice in their own way",
+   "piloto": false
+  },
+  {
+   "id": "gion-matsuri",
+   "nombre": "Gion Matsuri",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-01",
+   "hasta": "2027-07-31",
+   "cuando": null,
+   "que": "One of Japan's biggest shrine festivals; it began as a purification rite against plague in 869.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "tirgan",
+   "nombre": "Tirgan",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-04",
+   "hasta": null,
+   "cuando": null,
+   "que": "A summer water festival of Iranians, linked to the star Tishtrya and rain.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "rath-yatra",
+   "nombre": "Jagannath Rath Yatra",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-05",
+   "hasta": null,
+   "cuando": null,
+   "que": "Lord Jagannath, Balabhadra and Subhadra ride in great chariots through Puri.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "tanabata",
+   "nombre": "Tanabata",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-07",
+   "hasta": null,
+   "cuando": null,
+   "que": "Two stars, Orihime (Vega) and Hikoboshi (Altair), meet once a year; people hang wishes on bamboo.",
+   "nota": "Sendai and others keep 7 August",
+   "piloto": false
+  },
+  {
+   "id": "simhastha-nashik",
+   "nombre": "Simhastha Kumbh Mela, Nashik",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-17",
+   "hasta": "2027-08-17",
+   "cuando": null,
+   "que": "The Kumbh Mela at Nashik on the Godavari, one of the largest gatherings of people on earth; the bathing days (shahi snan) are set by the akharas.",
+   "nota": "Dates of the main bathing days are set by the akharas; this span is Drik Panchang's period",
+   "piloto": false
+  },
+  {
+   "id": "asalha-puja",
+   "nombre": "Asalha Puja (Dharma Day)",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-18",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the Buddha's first sermon (Dhammacakkappavattana Sutta) at Sarnath.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "guru-purnima",
+   "nombre": "Guru Purnima",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-18",
+   "hasta": null,
+   "cuando": null,
+   "que": "A day to honour teachers; Buddhists keep it as Asalha Puja.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "vassa",
+   "nombre": "Vassa, the Rains Retreat",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-19",
+   "hasta": "2027-10-15",
+   "cuando": null,
+   "que": "Three months in which monks stay in one monastery and many lay people take on a discipline.",
+   "nota": "End date 15 Oct 2027 is Sri Lanka's Vap Poya per timeanddate.com; Thailand's Ok Phansa follows the same full moon",
+   "piloto": false
+  },
+  {
+   "id": "arbaeen",
+   "nombre": "Arbaeen",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-07-24",
+   "hasta": null,
+   "cuando": null,
+   "que": "Forty days after Husayn's death, marked by the largest annual pedestrian pilgrimage to Karbala.",
+   "nota": "Iran gives 25 Jul 2027; Safar's start depends on sighting. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "pachamama",
+   "nombre": "Pachamama Day",
+   "tradicion": "Indigenous Andean and Colombian",
+   "familias": [
+    "indigenous"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-01",
+   "hasta": null,
+   "cuando": null,
+   "que": "Andean offerings to Pachamama (Mother Earth) at the start of the sowing season.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "lughnasadh",
+   "nombre": "Lughnasadh (Lammas)",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-01",
+   "hasta": null,
+   "cuando": null,
+   "que": "The first harvest festival of the Gaelic year, with the first loaf baked.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "ghost-month",
+   "nombre": "Ghost Festival (Zhongyuan) and Ghost Month",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-02",
+   "hasta": "2027-08-30",
+   "cuando": null,
+   "que": "The gates of the underworld are said to open and spirits visit; families feed hungry ghosts and honour ancestors. Taoists keep the 15th as Zhongyuan, Buddhists as Yulanpen.",
+   "nota": "The Ghost Festival itself falls on the 15th (16 Aug 2027)",
+   "piloto": false
+  },
+  {
+   "id": "medellin-flores",
+   "nombre": "Feria de las Flores",
+   "tradicion": "Colombia (secular-civic)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-06",
+   "hasta": "2027-08-15",
+   "cuando": null,
+   "que": "Medellín's flower fair, with the silleteros carrying flower arrangements on their backs.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "qixi",
+   "nombre": "Qixi Festival",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-08",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Cowherd and Weaver Girl, two stars (Altair and Vega), meet on a bridge of magpies once a year; Chinese Valentine's Day.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "tisha-bav",
+   "nombre": "Tisha B'Av",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-12",
+   "hasta": null,
+   "cuando": null,
+   "que": "A twenty-five-hour fast that mourns the destruction of the First and Second Temples and other disasters of Jewish history.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "obon",
+   "nombre": "Obon",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-13",
+   "hasta": "2027-08-16",
+   "cuando": null,
+   "que": "Japanese Buddhist festival that welcomes the spirits of ancestors home; mixed with Shinto custom.",
+   "nota": "July in Tokyo and Hokkaido regions, August elsewhere",
+   "piloto": false
+  },
+  {
+   "id": "mawlid",
+   "nombre": "Mawlid al-Nabi",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-14",
+   "hasta": null,
+   "cuando": null,
+   "que": "The birth of the Prophet Muhammad, commemorated by many Sunnis and Shia and rejected by some as an innovation.",
+   "nota": "Saudi Arabia does not observe it; timeanddate.com tentative 15 Aug 2027 (Sri Lanka, Ethiopia, Israel); Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "assumption",
+   "nombre": "Assumption of Mary",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "Mary is taken up body and soul into heaven.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "parsi-new-year",
+   "nombre": "Parsi New Year (Navroz, Shahenshahi)",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "New Year of the Parsis of India on a calendar without leap days, so it falls in August.",
+   "nota": "Zoroastrians on the Fasli calendar keep Nowruz in March; timeanddate.com India gives 15 Aug 2027",
+   "piloto": false
+  },
+  {
+   "id": "raksha-bandhan",
+   "nombre": "Raksha Bandhan",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-17",
+   "hasta": null,
+   "cuando": null,
+   "que": "Sisters tie a rakhi thread on brothers' wrists and brothers promise protection.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "janmashtami",
+   "nombre": "Krishna Janmashtami",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-25",
+   "hasta": null,
+   "cuando": null,
+   "que": "The birth of Krishna at midnight.",
+   "nota": "Smartha and Vaishnava traditions can keep adjacent days",
+   "piloto": false
+  },
+  {
+   "id": "paryushana",
+   "nombre": "Paryushana and Samvatsari",
+   "tradicion": "Jainism",
+   "familias": [
+    "jainism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-28",
+   "hasta": "2027-09-04",
+   "cuando": null,
+   "que": "The main Jain period of fasting, study and confession, ending with 'Micchami Dukkadam' (may all the harm I did be forgiven).",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "dormition",
+   "nombre": "Dormition of the Theotokos",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-08-28",
+   "hasta": null,
+   "cuando": null,
+   "que": "The falling asleep of Mary; the Dormition Fast runs 1 to 14 August.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "ganesh-chaturthi",
+   "nombre": "Ganesh Chaturthi",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-04",
+   "hasta": "2027-09-14",
+   "cuando": null,
+   "que": "Ten days that honour Ganesha, the remover of obstacles, ending with the immersion of clay images.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "onam",
+   "nombre": "Onam",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-12",
+   "hasta": null,
+   "cuando": null,
+   "que": "Kerala's harvest festival that welcomes the return of King Mahabali.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "mid-autumn",
+   "nombre": "Mid-Autumn Festival",
+   "tradicion": "Taoism and Chinese folk religion",
+   "familias": [
+    "taoism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "The harvest full moon, a day for family reunion and moon-gazing; also Chuseok in Korea and Tet Trung Thu in Vietnam.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "pitrupaksha",
+   "nombre": "Pitrupaksha (Shraddha fortnight)",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-16",
+   "hasta": "2027-09-29",
+   "cuando": null,
+   "que": "A fortnight for offerings to ancestors.",
+   "nota": "Start date is Drik's first tithi (Pratipada), the span runs to the last new moon before Navratri",
+   "piloto": false
+  },
+  {
+   "id": "mabon",
+   "nombre": "Mabon (autumn equinox)",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-23",
+   "hasta": null,
+   "cuando": null,
+   "que": "The autumn equinox in the northern hemisphere, a time of thanks for the harvest.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "exaltation-cross",
+   "nombre": "Exaltation of the Holy Cross",
+   "tradicion": "Christianity (Orthodox)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-27",
+   "hasta": null,
+   "cuando": null,
+   "que": "Honours the Cross and its discovery; Ethiopians keep Meskel the same day.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "navratri",
+   "nombre": "Sharad Navratri and Durga Puja",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-09-30",
+   "hasta": "2027-10-08",
+   "cuando": null,
+   "que": "Nine nights for the goddess Durga; in Bengal a five-day Durga Puja with large pandals; Gujarat dances Garba.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "rosh-hashanah",
+   "nombre": "Rosh Hashanah",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-02",
+   "hasta": "2027-10-03",
+   "cuando": null,
+   "que": "The Jewish New Year and Day of Judgement, with the sounding of the shofar.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "rosary",
+   "nombre": "The Rosary",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "practice",
+   "desde": "2027-10-07",
+   "hasta": null,
+   "cuando": "daily for some; October is its month",
+   "que": "A prayer counted on beads, in decades, while thinking of scenes from the life of Jesus and Mary.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "mehregan",
+   "nombre": "Mehregan",
+   "tradicion": "Zoroastrianism",
+   "familias": [
+    "zoroastrianism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-08",
+   "hasta": null,
+   "cuando": null,
+   "que": "Autumn festival of friendship, the sun and the harvest, linked to the yazata Mithra.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "dussehra",
+   "nombre": "Dussehra (Vijayadashami)",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-09",
+   "hasta": null,
+   "cuando": null,
+   "que": "Victory of Rama over Ravana and of Durga over Mahishasura.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "yom-kippur",
+   "nombre": "Yom Kippur",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-11",
+   "hasta": null,
+   "cuando": null,
+   "que": "The Day of Atonement, a twenty-five-hour fast and prayer.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "sukkot",
+   "nombre": "Sukkot",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-16",
+   "hasta": "2027-10-22",
+   "cuando": null,
+   "que": "The festival of booths that remembers the desert wanderings and the harvest.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "simchat-torah",
+   "nombre": "Shemini Atzeret and Simchat Torah",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-23",
+   "hasta": "2027-10-24",
+   "cuando": null,
+   "que": "Closes the year's Torah reading and starts it again.",
+   "nota": "Begins at sundown the evening before.",
+   "piloto": false
+  },
+  {
+   "id": "diwali",
+   "nombre": "Diwali (Deepavali)",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-27",
+   "hasta": "2027-10-31",
+   "cuando": null,
+   "que": "The festival of lights: the victory of light over darkness, with the worship of Lakshmi on the main night.",
+   "nota": "29 Oct in India, 28 Oct in Singapore: timezone and when the new moon falls",
+   "piloto": false
+  },
+  {
+   "id": "bandi-chhor",
+   "nombre": "Bandi Chhor Divas",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-29",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers Guru Hargobind's release from Gwalior fort together with 52 imprisoned princes.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "mahavir-nirvana",
+   "nombre": "Mahavir Nirvana (Jain Diwali)",
+   "tradicion": "Jainism",
+   "familias": [
+    "jainism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-29",
+   "hasta": null,
+   "cuando": null,
+   "que": "Remembers the liberation of Mahavira and the Jain New Year the next day.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "twin-birthdays",
+   "nombre": "Birth of the Báb",
+   "tradicion": "Bahá'í Faith",
+   "familias": [
+    "bahai"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-30",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of the Báb in 1819 in Shiraz, the first of the Twin Birthdays.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "day-of-dead",
+   "nombre": "Day of the Dead (Día de Muertos)",
+   "tradicion": "Mesoamerican-Catholic syncretic (Mexico)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-31",
+   "hasta": "2027-11-02",
+   "cuando": null,
+   "que": "Mexican Indigenous and Catholic tradition of welcoming back the souls of the dead, inscribed by UNESCO in 2008.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "samhain",
+   "nombre": "Samhain",
+   "tradicion": "Neo-Pagan (Wheel of the Year)",
+   "familias": [
+    "pagan"
+   ],
+   "tipo": "dated",
+   "desde": "2027-10-31",
+   "hasta": null,
+   "cuando": null,
+   "que": "Gaelic end-of-harvest festival and the start of the dark half of the year, with the dead close.",
+   "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months",
+   "piloto": false
+  },
+  {
+   "id": "all-saints",
+   "nombre": "All Saints",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-01",
+   "hasta": null,
+   "cuando": null,
+   "que": "Honours all the saints, known and unknown.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "all-souls",
+   "nombre": "All Souls",
+   "tradicion": "Christianity (Catholic)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-02",
+   "hasta": null,
+   "cuando": null,
+   "que": "Prayer for the dead.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "chhath-puja",
+   "nombre": "Chhath Puja",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-02",
+   "hasta": "2027-11-05",
+   "cuando": null,
+   "que": "Four days of thanksgiving to the sun god Surya and Chhathi Maiya, mainly in Bihar, Jharkhand and eastern Uttar Pradesh.",
+   "nota": "The span is derived from Drik's Shashthi date (4 Nov 2027) by the four-day structure",
+   "piloto": false
+  },
+  {
+   "id": "guru-nanak-gurpurab",
+   "nombre": "Guru Nanak Gurpurab",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-14",
+   "hasta": null,
+   "cuando": null,
+   "que": "Birth of Guru Nanak, first Sikh Guru, the most widely kept Sikh day.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "kartika-purnima",
+   "nombre": "Kartika Purnima and Dev Deepawali",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-14",
+   "hasta": null,
+   "cuando": null,
+   "que": "The full moon of Kartika, with bathing at the Ganges and lamps at Varanasi; the same day is Guru Nanak Gurpurab for Sikhs.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "shichi-go-san",
+   "nombre": "Shichi-Go-San",
+   "tradicion": "Shinto",
+   "familias": [
+    "shinto"
+   ],
+   "tipo": "dated",
+   "desde": "2027-11-15",
+   "hasta": null,
+   "cuando": null,
+   "que": "Children aged 3, 5 and 7 are taken to a shrine to give thanks and pray for growth.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "sahibzade",
+   "nombre": "Sahibzade Shaheedi days (Poh)",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "dated",
+   "desde": "2027-12-21",
+   "hasta": "2027-12-28",
+   "cuando": null,
+   "que": "A week of mourning for the four sons of Guru Gobind Singh and Mata Gujri; the younger sons were bricked up alive at Sirhind on 26 or 27 December.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "four-seven-eight",
+   "nombre": "4-7-8 breathing",
+   "tradicion": "Secular practice (breathwork, from pranayama)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Breathe in for four counts, hold for seven, breathe out for eight.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "aarti",
+   "nombre": "Aarti and daily puja",
+   "tradicion": "Hinduism",
+   "familias": [
+    "hinduism"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "daily",
+   "que": "Daily worship at home or in a temple: lamps waved in circles, flowers, incense, bells and songs.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "coffee-ceremony",
+   "nombre": "Ethiopian coffee ceremony (buna)",
+   "tradicion": "Ethiopia and Eritrea",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "daily or for guests",
+   "que": "Roasting, grinding and brewing coffee in a clay pot, served in three rounds with incense.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "shinrin-yoku",
+   "nombre": "Forest bathing (shinrin-yoku)",
+   "tradicion": "Japan (secular practice)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Walking slowly in a forest to take it in with the senses.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "havdalah",
+   "nombre": "Havdalah",
+   "tradicion": "Judaism",
+   "familias": [
+    "judaism"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "weekly, Saturday nightfall",
+   "que": "The short ceremony that ends the Sabbath on Saturday night with wine, spices and a braided candle.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "japa",
+   "nombre": "Japa, prayer beads (mala)",
+   "tradicion": "Hinduism and Buddhism",
+   "familias": [
+    "hinduism",
+    "buddhism"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Repeating a mantra or name while moving one bead at a time, often 108 beads.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "jumuah",
+   "nombre": "Jumu'ah, Friday congregational prayer",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "weekly, Friday noon",
+   "que": "The Friday midday prayer, said together in a mosque with a sermon.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "langar",
+   "nombre": "Langar, the community kitchen",
+   "tradicion": "Sikhism",
+   "familias": [
+    "sikhism"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "daily",
+   "que": "A free shared meal served in every gurdwara to anyone, all seated together.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "liturgy-of-hours",
+   "nombre": "Liturgy of the Hours (the monastic hours)",
+   "tradicion": "Christianity (Catholic, Orthodox, Anglican)",
+   "familias": [
+    "christianity"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "daily",
+   "que": "Prayer at set hours of the day and night, sung or said by monks, nuns and many lay people.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "salah",
+   "nombre": "Salah, the five daily prayers",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "daily",
+   "que": "Prayer five times a day at times set by the Sun: dawn, noon, afternoon, sunset and night.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "sauna",
+   "nombre": "Sauna",
+   "tradicion": "Finland (secular culture)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Bathing in a hot room with steam from water thrown on stones, then cooling off; UNESCO heritage since 2020.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "mate",
+   "nombre": "Sharing mate",
+   "tradicion": "Argentina, Uruguay, Paraguay, southern Brazil (secular culture)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "One gourd of yerba mate passed around a circle, refilled by the person who serves.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "sound-bath",
+   "nombre": "Singing bowls and sound baths",
+   "tradicion": "Secular practice (Himalayan bowls)",
+   "familias": [
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Bowls struck or rimmed to ring while people rest and listen.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "uposatha",
+   "nombre": "Uposatha, the moon days",
+   "tradicion": "Buddhism",
+   "familias": [
+    "buddhism"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "four times a lunar month",
+   "que": "Observance days at the new, full and quarter moons, when lay Buddhists may keep extra precepts and visit temples.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "labyrinth",
+   "nombre": "Walking a labyrinth",
+   "tradicion": "Christianity (medieval) and secular",
+   "familias": [
+    "christianity",
+    "secular"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "anytime",
+   "que": "Walking a single winding path to the centre and back, slowly, as prayer or reflection.",
+   "nota": "",
+   "piloto": false
+  },
+  {
+   "id": "wudu",
+   "nombre": "Wudu, washing before prayer",
+   "tradicion": "Islam",
+   "familias": [
+    "islam"
+   ],
+   "tipo": "practice",
+   "desde": null,
+   "hasta": null,
+   "cuando": "before each prayer",
+   "que": "Washing hands, mouth, nose, face, arms, head and feet in a set order before prayer.",
+   "nota": "",
+   "piloto": false
+  }
+ ]
+}

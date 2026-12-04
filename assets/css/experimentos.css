@@ -153,3 +153,139 @@ details.x-libreta[open] > summary { border-bottom: 1px dotted var(--naos-chart);
 
 /* the piece name inside each notebook summary, for screen readers only */
 .x-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- the three interactive pages (4-dic-2026): Rituals explained, the 2027 calendar, Retrogrades 2027 ----------
+ * Same paper, type and ink as the section. One thing stands out per page: what has gone out (ink plate or ink button).
+ * Grey and ink only: the up and down colours stay for signed numbers. Hit areas 44 px; nothing moves on its own. */
+.x-vista [hidden] { display: none !important; }
+.v-aviso { font-size: 15px; line-height: 1.55; color: var(--naos-sec); max-width: 44em; margin: 0; }
+.v-aviso a { color: var(--naos-ink); }
+.v-nota { font-size: 13px; line-height: 1.5; color: var(--naos-sec); margin: 6px 0 0; max-width: 44em; }
+.v-nota a { color: var(--naos-ink); }
+
+/* out first: the one ink plate on the rituals page */
+.v-primero { display: grid; gap: 16px 32px; align-items: center; background: var(--naos-plate); color: var(--naos-plate-text); padding: var(--s-3); margin: 0 0 var(--s-4); }
+@media (min-width: 760px) { .v-primero { grid-template-columns: minmax(0, 1fr) auto; } }
+.v-primero h2 { font-family: var(--font-serif); font-weight: 300; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1; margin: 0 0 6px; }
+.v-primero p { margin: 0; font-size: 16px; line-height: 1.5; max-width: 36em; color: var(--naos-night-sec); }
+.v-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; background: var(--naos-paper); color: var(--naos-ink); font-weight: 600; text-decoration: none; justify-self: start; }
+.v-cta::after { content: "\2192"; margin-left: 10px; }
+.v-cta:hover { text-decoration: underline; }
+.v-cta:focus-visible { outline: 2px solid var(--naos-paper); outline-offset: 3px; }
+
+/* filters */
+.v-filtros { display: grid; gap: 12px 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: end; padding: var(--s-2) 0; border-top: var(--rule-heavy) solid var(--naos-ink); }
+.v-filtros label { display: grid; gap: 4px; min-width: 0; }
+.v-filtros label > span { font-family: var(--font-cond); font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--naos-grey); }
+.v-filtros select { width: 100%; min-height: 44px; padding: 0 10px; border: 1px solid var(--naos-grey); border-radius: 0; background: var(--naos-paper); color: var(--naos-ink); font: 500 15px/1.2 var(--font-sans); }
+.v-filtros select:hover { border-color: var(--naos-ink); }
+.v-filtros button { justify-self: start; }
+.v-cuenta { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--naos-sec); font-variant-numeric: tabular-nums; }
+@media (min-width: 900px) { .v-filtros { position: sticky; top: 0; z-index: 2; background: var(--naos-paper); grid-template-columns: repeat(3, minmax(0, 1fr)) auto; } .v-grupo, .v-rit { scroll-margin-top: 170px; } }
+.v-vacio { font-size: 16px; color: var(--naos-sec); margin: var(--s-3) 0; }
+
+/* groups and rows (rituals and calendar share them) */
+.v-grupo, .v-mes { margin-top: var(--s-5); border-top: 1px solid var(--naos-ink); padding-top: var(--s-2); scroll-margin-top: 96px; }
+.v-grupo h2, .v-mes h2 { font-family: var(--font-serif); font-weight: 300; font-size: clamp(26px, 3.6vw, 36px); line-height: 1.1; margin: 0 0 4px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.v-gn { font-family: var(--font-sans); font-size: 14px; font-weight: 400; color: var(--naos-grey); }
+.v-gp { margin: 0 0 8px; font-size: 15px; color: var(--naos-sec); }
+.v-rits, .v-slots { list-style: none; margin: 8px 0 0; padding: 0; display: grid; column-gap: var(--s-5); }
+@media (min-width: 900px) { .v-rits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.v-rit, .v-slot { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 0 16px; padding: 14px 0; border-top: 1px solid var(--naos-rule); align-content: start; scroll-margin-top: 96px; }
+.v-f { margin: 0; display: grid; align-content: start; font-size: 13px; line-height: 1.4; color: var(--naos-grey); }
+.v-f time { display: grid; }
+.v-d { font-family: var(--font-serif); font-size: 19px; line-height: 1.2; color: var(--naos-ink); }
+.v-any { font-size: 16px; }
+.v-rc { min-width: 0; }
+.v-rc h3 { font-family: var(--font-serif); font-weight: 400; font-size: 20px; line-height: 1.2; margin: 0 0 2px; text-wrap: balance; overflow-wrap: anywhere; }
+.v-trad { margin: 0 0 6px; font-size: 13px; color: var(--naos-grey); }
+.v-que { margin: 0; font-size: 15px; line-height: 1.5; max-width: 40em; }
+.v-sale { margin: 10px 0 0; }
+.v-sale a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; background: var(--naos-ink); color: var(--naos-paper); font-weight: 600; font-size: 15px; text-decoration: none; }
+.v-sale a::after { content: "\2192"; margin-left: 8px; }
+.v-sale a:hover { text-decoration: underline; }
+.v-prod { margin: 8px 0 0; }
+@media (max-width: 599px) { .v-rit, .v-slot { grid-template-columns: 70px minmax(0, 1fr); gap: 0 12px; } .v-d { font-size: 17px; } }
+
+/* the calendar: kinds, then the month strip (each month's bar is its number of pieces) */
+.v-tipos { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--s-2) 0; }
+.v-tipos .num { color: var(--naos-grey); font-variant-numeric: tabular-nums; }
+.v-tipos [aria-pressed="true"] .num { color: var(--naos-night-sec); }
+.v-meses { margin: 0 0 var(--s-2); }
+.v-meses ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+@media (min-width: 900px) { .v-meses ol { grid-template-columns: repeat(13, minmax(0, 1fr)) auto; } }
+.v-meses a { display: grid; grid-template-rows: auto auto 1fr; justify-items: start; gap: 2px; min-height: 76px; padding: 8px; border: 1px solid var(--naos-rule); text-decoration: none; color: var(--naos-ink); }
+.v-meses a:hover { border-color: var(--naos-ink); }
+.v-mm { font-weight: 600; font-size: 15px; line-height: 1; }
+.v-ma { font-size: 11px; color: var(--naos-grey); line-height: 1; }
+.v-mb { align-self: end; width: 6px; height: calc(var(--n) * 1.4px); background: var(--naos-chart); }
+.v-meses a[aria-current="true"] { background: var(--naos-plate); color: var(--naos-plate-text); border-color: var(--naos-plate); }
+.v-meses a[aria-current="true"] .v-ma { color: var(--naos-night-sec); }
+.v-meses a[aria-current="true"] .v-mb { background: var(--naos-plate-text); }
+.v-meses .v-todo { align-content: center; font-weight: 600; font-size: 14px; }
+@media (max-width: 899px) { .v-meses li:last-child { grid-column: 1 / -1; } .v-meses .v-todo { min-height: 44px; } }
+.v-k { margin: 0 0 2px; font-size: 12px; color: var(--naos-grey); letter-spacing: .05em; }
+.v-slot h3 { font-size: 18px; }
+.v-t-long h3, .v-t-season h3, .v-t-month h3 { font-size: 22px; }
+.v-est { margin: 8px 0 0; }
+.v-ver { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; min-height: 44px; padding: 0 14px; background: var(--naos-ink); color: var(--naos-paper); text-decoration: none; }
+.v-ver .x-estado { color: var(--naos-paper); }
+.v-ver-t { font-weight: 600; font-size: 15px; }
+.v-ver-t::after { content: "\2192"; margin-left: 8px; }
+.v-ver:hover .v-ver-t { text-decoration: underline; }
+.v-ver .x-e-live::before { background: var(--naos-night-up); }
+
+/* retrogrades: the timeline, the count strip and the day cursor share one track column */
+.v-tl { --nom: 84px; position: relative; margin: var(--s-3) 0 var(--s-2); }
+@media (max-width: 599px) { .v-tl { --nom: 66px; } }
+.v-ticks, .v-fila, .v-cuenta-f { display: grid; grid-template-columns: var(--nom) minmax(0, 1fr); align-items: center; }
+.v-filas { list-style: none; margin: 0; padding: 0; }
+.v-pista { position: relative; display: block; height: 30px; }
+.v-fila .v-pista { border-bottom: 1px solid var(--naos-rule); }
+.v-pl { font-size: 14px; font-weight: 500; }
+.v-ticks .v-pista { height: 20px; }
+.v-ticks .v-pista span { position: absolute; top: 0; bottom: -9999px; padding-left: 3px; border-left: 1px solid var(--naos-rule); font-size: 11px; color: var(--naos-grey); pointer-events: none; }
+.v-tl { overflow: hidden; }
+.v-barra { position: absolute; top: 7px; height: 16px; min-width: 4px; background: var(--naos-ink); z-index: 1; }
+.v-barra:hover { background: var(--naos-sec); }
+.v-barra:focus-visible { outline: 2px solid var(--naos-ink); outline-offset: 2px; }
+.v-antes { clip-path: polygon(6px 0, 100% 0, 100% 100%, 6px 100%, 0 50%); }
+.v-despues { clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 0 100%); }
+.v-antes.v-despues { clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0 50%); }
+.v-medio { position: absolute; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: var(--naos-paper); transform: translate(-50%, -50%); }
+.v-nada { position: absolute; left: 8px; top: 7px; font-size: 12px; color: var(--naos-grey); }
+.v-cuenta-f { margin-top: 10px; }
+.v-cuenta-f .v-pista { height: 64px; background: var(--naos-paper); z-index: 1; }
+.v-tira { display: block; width: 100%; height: 100%; fill: var(--naos-ink); stroke: none; }
+.v-tira line { stroke: var(--naos-chart); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+.v-ej { display: flex; flex-direction: column; justify-content: space-between; height: 64px; padding-right: 10px; text-align: right; font-size: 11px; color: var(--naos-grey); font-weight: 400; }
+.v-marcas { position: absolute; left: 0; right: 0; bottom: -10px; height: 6px; }
+.v-marcas i, .v-leyenda i { position: absolute; height: 0; }
+.v-m0 { border-top: 2px dotted var(--naos-ink); }
+.v-mx { border-top: 4px solid var(--naos-ink); }
+.v-cuenta-f { padding-bottom: 12px; }
+.v-cursor { position: absolute; top: 0; bottom: 0; left: calc(var(--nom) + (100% - var(--nom)) * var(--p)); width: 2px; margin-left: -1px; background: var(--naos-ink); box-shadow: 0 0 0 1px var(--naos-paper); z-index: 3; pointer-events: none; }
+.v-leyenda { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 14px; }
+.v-leyenda li { display: inline-flex; align-items: center; gap: 8px; }
+.v-leyenda i { position: static; display: inline-block; width: 28px; }
+.v-dia { display: grid; gap: 6px; margin: var(--s-3) 0 var(--s-2); max-width: 44em; }
+.v-dia label { font-weight: 600; font-size: 15px; }
+.v-dia input { width: 100%; min-height: 44px; margin: 0; accent-color: var(--naos-ink); }
+.v-dia output { font-family: var(--font-serif); font-size: 19px; line-height: 1.35; }
+.v-lectura { margin: 14px 0 0; padding-left: 14px; border-left: 3px solid var(--naos-ink); max-width: 44em; }
+.v-lectura p { margin: 0; font-size: 15px; line-height: 1.55; }
+.v-lectura .v-lk { font-family: var(--font-cond); font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--naos-grey); margin-bottom: 4px; }
+.v-retros { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: grid; gap: 0 var(--s-5); }
+@media (min-width: 900px) { .v-retros { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.v-retro { padding: var(--s-2) 0 var(--s-3); border-top: 1px solid var(--naos-ink); scroll-margin-top: 16px; }
+.v-retro:target { box-shadow: -12px 0 0 var(--lab-paper), 12px 0 0 var(--lab-paper); background: var(--lab-paper); }
+.v-retro h3 { font-family: var(--font-serif); font-weight: 400; font-size: 28px; line-height: 1.1; margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.v-rd { font-family: var(--font-sans); font-size: 15px; color: var(--naos-grey); }
+.v-retro > p { font-size: 15px; line-height: 1.55; margin: 12px 0 0; }
+.v-dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; margin: 0; font-size: 14px; line-height: 1.4; }
+.v-dl dt { font-family: var(--font-cond); font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--naos-grey); }
+.v-dl dd { margin: 0; font-variant-numeric: tabular-nums; }
+.x-sec .v-fila, .x-sec .v-retro, .x-sec .v-leyenda li { max-width: none; }
+.x-sec > ul.v-leyenda { padding-left: 0; }
+.v-dia { --nom: 84px; padding-left: var(--nom); max-width: none; margin-top: var(--s-1); }
+@media (max-width: 599px) { .v-dia { --nom: 66px; } }

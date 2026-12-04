@@ -694,7 +694,7 @@ export function construirTemas({ silencio = false } = {}) {
     if (dir !== "es" || !fs.existsSync(path.join(V, "es"))) { fs.rmSync(path.join(V, dir), { recursive: true, force: true }); continue; }
     for (const n of fs.readdirSync(path.join(V, "es"))) if (n !== "experimentos") fs.rmSync(path.join(V, "es", n), { recursive: true, force: true });
   }
-  const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/"];
+  const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/", "experimentos/rituals/", "experimentos/almanac-2027/calendar/", "experimentos/almanac-2027/retrogrades/"];
   for (const L of [ED.en, ED.es]) {
     if (L.lang === "es") {
       if (portadaEsTxt == null) throw new Error("falta es/index.html: correr taller/build.py --sitio v3 (D-284)");

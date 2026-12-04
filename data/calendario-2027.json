@@ -1,0 +1,2350 @@
+{
+ "nota": "Imported by scripts/importar-experimentos.mjs from n-system almanac-2027/release/calendar-2027.json (built 2026-12-03T23:36Z). Every slot is a plan until data/salidas.json gives it a public link. Do not edit by hand.",
+ "construido": "2026-12-03T23:36Z",
+ "ranuras": [
+  {
+   "id": "S26-W50-fri",
+   "utc": "2026-12-04T23:00Z",
+   "semana": "2026-W50",
+   "tipo": "short",
+   "que": "Week 50: new Moon 8 Dec · Jupiter stations retrograde 12 Dec · Saturn stations direct 10 Dec",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W50-sun",
+   "utc": "2026-12-06T23:00Z",
+   "semana": "2026-W50",
+   "tipo": "short",
+   "que": "Week 50: new Moon 8 Dec · Jupiter stations retrograde 12 Dec · Saturn stations direct 10 Dec",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W51-fri",
+   "utc": "2026-12-11T23:00Z",
+   "semana": "2026-W51",
+   "tipo": "short",
+   "que": "Week 51",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W51-sun",
+   "utc": "2026-12-13T23:00Z",
+   "semana": "2026-W51",
+   "tipo": "short",
+   "que": "Week 51",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M26-W51-reading",
+   "utc": "2026-12-16T23:00Z",
+   "semana": "2026-W51",
+   "tipo": "excerpt",
+   "que": "Excerpt: Eugene V. Debs, Statement to the Court (1918)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "R-debs-full",
+   "utc": "2026-12-16T23:00Z",
+   "semana": "2026-W51",
+   "tipo": "reading",
+   "que": "Full reading: Eugene V. Debs, Statement to the Court (1918)",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W52-fri",
+   "utc": "2026-12-18T23:00Z",
+   "semana": "2026-W52",
+   "tipo": "short",
+   "que": "Week 52: full Moon 23 Dec · Sun changes sign 21 Dec · Mercury changes sign 25 Dec",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "L01",
+   "utc": "2026-12-20T21:00Z",
+   "semana": "2027 (whole year)",
+   "tipo": "long",
+   "que": "The NAOS Almanac 2027: the full year in one video",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W52-sun",
+   "utc": "2026-12-20T23:00Z",
+   "semana": "2026-W52",
+   "tipo": "short",
+   "que": "Week 52: full Moon 23 Dec · Sun changes sign 21 Dec · Mercury changes sign 25 Dec",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S26-W53-fri",
+   "utc": "2026-12-25T23:00Z",
+   "semana": "2026-W53",
+   "tipo": "short",
+   "que": "Week 53",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M01",
+   "utc": "2026-12-26T23:00Z",
+   "semana": "2027-01",
+   "tipo": "month",
+   "que": "January 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S26-W53-sun",
+   "utc": "2026-12-27T23:00Z",
+   "semana": "2026-W53",
+   "tipo": "short",
+   "que": "Week 53",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M26-W53-reading",
+   "utc": "2026-12-30T23:00Z",
+   "semana": "2026-W53",
+   "tipo": "excerpt",
+   "que": "Excerpt: Manifiesto Liminar de Córdoba (1918), read in Spanish",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "R-cordoba-full",
+   "utc": "2026-12-30T23:00Z",
+   "semana": "2026-W53",
+   "tipo": "reading",
+   "que": "Full reading: Manifiesto Liminar de Córdoba (1918), read in Spanish",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W01-fri",
+   "utc": "2027-01-01T23:00Z",
+   "semana": "2027-W01",
+   "tipo": "short",
+   "que": "Week 1: Sun 10 Mars stations retrograde (Virgo) · Thu 7 Orthodox Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W01-sun",
+   "utc": "2027-01-03T23:00Z",
+   "semana": "2027-W01",
+   "tipo": "short",
+   "que": "Week 1: Sun 10 Mars stations retrograde (Virgo) · Thu 7 Orthodox Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W01",
+   "utc": "2027-01-06T23:00Z",
+   "semana": "2027-W01",
+   "tipo": "medium",
+   "que": "Week 1 in full (4 to 10 January): Sun 10 Mars stations retrograde (Virgo) · Thu 7 Orthodox Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W02-fri",
+   "utc": "2027-01-08T23:00Z",
+   "semana": "2027-W02",
+   "tipo": "short",
+   "que": "Week 2: Fri 15 first quarter · Fri 15 Makar Sankranti and Pongal",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W02-sun",
+   "utc": "2027-01-10T23:00Z",
+   "semana": "2027-W02",
+   "tipo": "short",
+   "que": "Week 2: Fri 15 first quarter · Fri 15 Makar Sankranti and Pongal",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W02",
+   "utc": "2027-01-13T23:00Z",
+   "semana": "2027-W02",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Emma Goldman, Address to the Jury (1917)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-goldman-full",
+   "utc": "2027-01-13T23:00Z",
+   "semana": "2027-W02",
+   "tipo": "reading",
+   "que": "Full reading: Emma Goldman, Address to the Jury (1917)",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W03-fri",
+   "utc": "2027-01-15T23:00Z",
+   "semana": "2027-W03",
+   "tipo": "short",
+   "que": "Week 3: Fri 22 full Wolf supermoon · Tue 19 Theophany and Timkat",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W03-sun",
+   "utc": "2027-01-17T23:00Z",
+   "semana": "2027-W03",
+   "tipo": "short",
+   "que": "Week 3: Fri 22 full Wolf supermoon · Tue 19 Theophany and Timkat",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W03",
+   "utc": "2027-01-20T23:00Z",
+   "semana": "2027-W03",
+   "tipo": "medium",
+   "que": "Week 3 in full (18 to 24 January): Fri 22 full Wolf supermoon · Tue 19 Theophany and Timkat",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W04-fri",
+   "utc": "2027-01-22T23:00Z",
+   "semana": "2027-W04",
+   "tipo": "short",
+   "que": "Week 4: Fri 29 last quarter · Sat 30 Sadeh",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W04-sun",
+   "utc": "2027-01-24T23:00Z",
+   "semana": "2027-W04",
+   "tipo": "short",
+   "que": "Week 4: Fri 29 last quarter · Sat 30 Sadeh",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W04",
+   "utc": "2027-01-27T23:00Z",
+   "semana": "2027-W04",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Emma Goldman, Address to the Jury (1917)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W05-fri",
+   "utc": "2027-01-29T23:00Z",
+   "semana": "2027-W05",
+   "tipo": "short",
+   "que": "Week 5: Sat 6 annular solar eclipse (not seen from Medellín) · Sat 6 Chinese New Year (Goat)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M02",
+   "utc": "2027-01-30T23:00Z",
+   "semana": "2027-02",
+   "tipo": "month",
+   "que": "February 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W05-sun",
+   "utc": "2027-01-31T23:00Z",
+   "semana": "2027-W05",
+   "tipo": "short",
+   "que": "Week 5: Sat 6 annular solar eclipse (not seen from Medellín) · Sat 6 Chinese New Year (Goat)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W05",
+   "utc": "2027-02-03T23:00Z",
+   "semana": "2027-W05",
+   "tipo": "medium",
+   "que": "Week 5 in full (1 to 7 February): Sat 6 annular solar eclipse (not seen from Medellín) · Sat 6 Chinese New Year (Goat)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W06-fri",
+   "utc": "2027-02-05T23:00Z",
+   "semana": "2027-W06",
+   "tipo": "short",
+   "que": "Week 6: Wed 10 Jupiter at opposition · Mon 8 Ramadan begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W06-sun",
+   "utc": "2027-02-07T23:00Z",
+   "semana": "2027-W06",
+   "tipo": "short",
+   "que": "Week 6: Wed 10 Jupiter at opposition · Mon 8 Ramadan begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W06",
+   "utc": "2027-02-10T23:00Z",
+   "semana": "2027-W06",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Mark Twain, To the Person Sitting in Darkness (1901)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-twain-full",
+   "utc": "2027-02-10T23:00Z",
+   "semana": "2027-W06",
+   "tipo": "reading",
+   "que": "Full reading: Mark Twain, To the Person Sitting in Darkness (1901)",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W07-fri",
+   "utc": "2027-02-12T23:00Z",
+   "semana": "2027-W07",
+   "tipo": "short",
+   "que": "Week 7: Fri 19 Mars at opposition · Sat 20 Lantern Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W07-sun",
+   "utc": "2027-02-14T23:00Z",
+   "semana": "2027-W07",
+   "tipo": "short",
+   "que": "Week 7: Fri 19 Mars at opposition · Sat 20 Lantern Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W07",
+   "utc": "2027-02-17T23:00Z",
+   "semana": "2027-W07",
+   "tipo": "medium",
+   "que": "Week 7 in full (15 to 21 February): Fri 19 Mars at opposition · Sat 20 Lantern Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W08-fri",
+   "utc": "2027-02-19T23:00Z",
+   "semana": "2027-W08",
+   "tipo": "short",
+   "que": "Week 8: Sun 28 Moon 0.4° Antares · Fri 26 Ayyám-i-Há",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W08-sun",
+   "utc": "2027-02-21T23:00Z",
+   "semana": "2027-W08",
+   "tipo": "short",
+   "que": "Week 8: Sun 28 Moon 0.4° Antares · Fri 26 Ayyám-i-Há",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W08",
+   "utc": "2027-02-24T23:00Z",
+   "semana": "2027-W08",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Mark Twain, To the Person Sitting in Darkness (1901)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W09-fri",
+   "utc": "2027-02-26T23:00Z",
+   "semana": "2027-W09",
+   "tipo": "short",
+   "que": "Week 9: Thu 4 Moon 2.1° Venus (dawn) · Sat 6 Maha Shivaratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M03",
+   "utc": "2027-02-27T23:00Z",
+   "semana": "2027-03",
+   "tipo": "month",
+   "que": "March 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W09-sun",
+   "utc": "2027-02-28T23:00Z",
+   "semana": "2027-W09",
+   "tipo": "short",
+   "que": "Week 9: Thu 4 Moon 2.1° Venus (dawn) · Sat 6 Maha Shivaratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W09",
+   "utc": "2027-03-03T23:00Z",
+   "semana": "2027-W09",
+   "tipo": "medium",
+   "que": "Week 9 in full (1 to 7 March): Thu 4 Moon 2.1° Venus (dawn) · Sat 6 Maha Shivaratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W10-fri",
+   "utc": "2027-03-05T23:00Z",
+   "semana": "2027-W10",
+   "tipo": "short",
+   "que": "Week 10: Mon 8 new Moon (Pisces) · Tue 9 Eid al-Fitr",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W10-sun",
+   "utc": "2027-03-07T23:00Z",
+   "semana": "2027-W10",
+   "tipo": "short",
+   "que": "Week 10: Mon 8 new Moon (Pisces) · Tue 9 Eid al-Fitr",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W10",
+   "utc": "2027-03-10T23:00Z",
+   "semana": "2027-W10",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: José Martí, Nuestra América (1891), read in Spanish",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-marti-full",
+   "utc": "2027-03-10T23:00Z",
+   "semana": "2027-W10",
+   "tipo": "reading",
+   "que": "Full reading: José Martí, Nuestra América (1891), read in Spanish",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W11-fri",
+   "utc": "2027-03-12T23:00Z",
+   "semana": "2027-W11",
+   "tipo": "short",
+   "que": "Week 11: Sat 20 March equinox, Sun enters Aries · Tue 16 Chaharshanbe Suri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W11-sun",
+   "utc": "2027-03-14T23:00Z",
+   "semana": "2027-W11",
+   "tipo": "short",
+   "que": "Week 11: Sat 20 March equinox, Sun enters Aries · Tue 16 Chaharshanbe Suri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W11",
+   "utc": "2027-03-17T23:00Z",
+   "semana": "2027-W11",
+   "tipo": "medium",
+   "que": "Week 11 in full (15 to 21 March): Sat 20 March equinox, Sun enters Aries · Tue 16 Chaharshanbe Suri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "P27-MAR",
+   "utc": "2027-03-19T21:00Z",
+   "semana": "2027-03-20",
+   "tipo": "season",
+   "que": "March equinox 2027: 20 Mar, 20:24 UTC",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W12-fri",
+   "utc": "2027-03-19T23:00Z",
+   "semana": "2027-W12",
+   "tipo": "short",
+   "que": "Week 12: Mon 22 full Worm Moon (Libra) · Sat 27 Easter Vigil",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W12-sun",
+   "utc": "2027-03-21T23:00Z",
+   "semana": "2027-W12",
+   "tipo": "short",
+   "que": "Week 12: Mon 22 full Worm Moon (Libra) · Sat 27 Easter Vigil",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W12",
+   "utc": "2027-03-24T23:00Z",
+   "semana": "2027-W12",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: José Martí, Nuestra América (1891), read in Spanish",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W13-fri",
+   "utc": "2027-03-26T23:00Z",
+   "semana": "2027-W13",
+   "tipo": "short",
+   "que": "Week 13: Thu 1 Mars stations direct (Leo) · Sun 4 Divine Mercy Sunday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M04",
+   "utc": "2027-03-27T23:00Z",
+   "semana": "2027-04",
+   "tipo": "month",
+   "que": "April 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W13-sun",
+   "utc": "2027-03-28T23:00Z",
+   "semana": "2027-W13",
+   "tipo": "short",
+   "que": "Week 13: Thu 1 Mars stations direct (Leo) · Sun 4 Divine Mercy Sunday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W13",
+   "utc": "2027-03-31T23:00Z",
+   "semana": "2027-W13",
+   "tipo": "medium",
+   "que": "Week 13 in full (29 Mar to 4 Apr): Thu 1 Mars stations direct (Leo) · Sun 4 Divine Mercy Sunday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W14-fri",
+   "utc": "2027-04-02T23:00Z",
+   "semana": "2027-W14",
+   "tipo": "short",
+   "que": "Week 14: Tue 6 new Moon in Aries · Wed 7 Ugadi and Gudi Padwa",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W14-sun",
+   "utc": "2027-04-04T23:00Z",
+   "semana": "2027-W14",
+   "tipo": "short",
+   "que": "Week 14: Tue 6 new Moon in Aries · Wed 7 Ugadi and Gudi Padwa",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W14",
+   "utc": "2027-04-07T23:00Z",
+   "semana": "2027-W14",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Thomas Paine, The American Crisis No. 1 (1776)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-paine-full",
+   "utc": "2027-04-07T23:00Z",
+   "semana": "2027-W14",
+   "tipo": "reading",
+   "que": "Full reading: Thomas Paine, The American Crisis No. 1 (1776)",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W15-fri",
+   "utc": "2027-04-09T23:00Z",
+   "semana": "2027-W15",
+   "tipo": "short",
+   "que": "Week 15: Mon 12 Jupiter stations direct (Leo) · Wed 14 Vaisakhi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W15-sun",
+   "utc": "2027-04-11T23:00Z",
+   "semana": "2027-W15",
+   "tipo": "short",
+   "que": "Week 15: Mon 12 Jupiter stations direct (Leo) · Wed 14 Vaisakhi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W15",
+   "utc": "2027-04-14T23:00Z",
+   "semana": "2027-W15",
+   "tipo": "medium",
+   "que": "Week 15 in full (12 to 18 April): Mon 12 Jupiter stations direct (Leo) · Wed 14 Vaisakhi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W16-fri",
+   "utc": "2027-04-16T23:00Z",
+   "semana": "2027-W16",
+   "tipo": "short",
+   "que": "Week 16: Tue 20 full Pink Moon (Scorpio) · Thu 22 Passover",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W16-sun",
+   "utc": "2027-04-18T23:00Z",
+   "semana": "2027-W16",
+   "tipo": "short",
+   "que": "Week 16: Tue 20 full Pink Moon (Scorpio) · Thu 22 Passover",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W16",
+   "utc": "2027-04-21T23:00Z",
+   "semana": "2027-W16",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Thomas Paine, The American Crisis No. 1 (1776)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W17-fri",
+   "utc": "2027-04-23T23:00Z",
+   "semana": "2027-W17",
+   "tipo": "short",
+   "que": "Week 17: Wed 28 last quarter · Sun 2 Orthodox Pascha",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M05",
+   "utc": "2027-04-24T23:00Z",
+   "semana": "2027-05",
+   "tipo": "month",
+   "que": "May 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W17-sun",
+   "utc": "2027-04-25T23:00Z",
+   "semana": "2027-W17",
+   "tipo": "short",
+   "que": "Week 17: Wed 28 last quarter · Sun 2 Orthodox Pascha",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W17",
+   "utc": "2027-04-28T23:00Z",
+   "semana": "2027-W17",
+   "tipo": "medium",
+   "que": "Week 17 in full (26 Apr to 2 May): Wed 28 last quarter · Sun 2 Orthodox Pascha",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W18-fri",
+   "utc": "2027-04-30T23:00Z",
+   "semana": "2027-W18",
+   "tipo": "short",
+   "que": "Week 18: Thu 6 eta-Aquariids peak (ZHR about 50) on a new Moon · Tue 4 Yom HaShoah (mourning)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W18-sun",
+   "utc": "2027-05-02T23:00Z",
+   "semana": "2027-W18",
+   "tipo": "short",
+   "que": "Week 18: Thu 6 eta-Aquariids peak (ZHR about 50) on a new Moon · Tue 4 Yom HaShoah (mourning)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W18",
+   "utc": "2027-05-05T23:00Z",
+   "semana": "2027-W18",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Franklin D. Roosevelt, text to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-fdr-full",
+   "utc": "2027-05-05T23:00Z",
+   "semana": "2027-W18",
+   "tipo": "reading",
+   "que": "Full reading: Franklin D. Roosevelt, text to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W19-fri",
+   "utc": "2027-05-07T23:00Z",
+   "semana": "2027-W19",
+   "tipo": "short",
+   "que": "Week 19: Wed 12 Moon 1.3° Jupiter · Thu 13 Buddha's Birthday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W19-sun",
+   "utc": "2027-05-09T23:00Z",
+   "semana": "2027-W19",
+   "tipo": "short",
+   "que": "Week 19: Wed 12 Moon 1.3° Jupiter · Thu 13 Buddha's Birthday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W19",
+   "utc": "2027-05-12T23:00Z",
+   "semana": "2027-W19",
+   "tipo": "medium",
+   "que": "Week 19 in full (10 to 16 May): Wed 12 Moon 1.3° Jupiter · Thu 13 Buddha's Birthday",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W20-fri",
+   "utc": "2027-05-14T23:00Z",
+   "semana": "2027-W20",
+   "tipo": "short",
+   "que": "Week 20: Thu 20 full Flower Moon (Scorpio) · Thu 20 Vesak",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W20-sun",
+   "utc": "2027-05-16T23:00Z",
+   "semana": "2027-W20",
+   "tipo": "short",
+   "que": "Week 20: Thu 20 full Flower Moon (Scorpio) · Thu 20 Vesak",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W20",
+   "utc": "2027-05-19T23:00Z",
+   "semana": "2027-W20",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Franklin D. Roosevelt, text to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W21-fri",
+   "utc": "2027-05-21T23:00Z",
+   "semana": "2027-W21",
+   "tipo": "short",
+   "que": "Week 21: Fri 28 Mercury greatest east elongation · Tue 25 Lag BaOmer",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W21-sun",
+   "utc": "2027-05-23T23:00Z",
+   "semana": "2027-W21",
+   "tipo": "short",
+   "que": "Week 21: Fri 28 Mercury greatest east elongation · Tue 25 Lag BaOmer",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W21",
+   "utc": "2027-05-26T23:00Z",
+   "semana": "2027-W21",
+   "tipo": "medium",
+   "que": "Week 21 in full (24 to 30 May): Fri 28 Mercury greatest east elongation · Tue 25 Lag BaOmer",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W22-fri",
+   "utc": "2027-05-28T23:00Z",
+   "semana": "2027-W22",
+   "tipo": "short",
+   "que": "Week 22: Fri 4 new Moon (Gemini) · Sun 6 Islamic New Year",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M06",
+   "utc": "2027-05-29T23:00Z",
+   "semana": "2027-06",
+   "tipo": "month",
+   "que": "June 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W22-sun",
+   "utc": "2027-05-30T23:00Z",
+   "semana": "2027-W22",
+   "tipo": "short",
+   "que": "Week 22: Fri 4 new Moon (Gemini) · Sun 6 Islamic New Year",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W22",
+   "utc": "2027-06-02T23:00Z",
+   "semana": "2027-W22",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Río Atrato ruling, Colombian Constitutional Court, read in Spanish",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-atrato-full",
+   "utc": "2027-06-02T23:00Z",
+   "semana": "2027-W22",
+   "tipo": "reading",
+   "que": "Full reading: Río Atrato ruling, Colombian Constitutional Court, read in Spanish",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W23-fri",
+   "utc": "2027-06-04T23:00Z",
+   "semana": "2027-W23",
+   "tipo": "short",
+   "que": "Week 23: Thu 10 Mercury stations retrograde (Cancer) · Wed 9 Dragon Boat Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W23-sun",
+   "utc": "2027-06-06T23:00Z",
+   "semana": "2027-W23",
+   "tipo": "short",
+   "que": "Week 23: Thu 10 Mercury stations retrograde (Cancer) · Wed 9 Dragon Boat Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W23",
+   "utc": "2027-06-09T23:00Z",
+   "semana": "2027-W23",
+   "tipo": "medium",
+   "que": "Week 23 in full (7 to 13 June): Thu 10 Mercury stations retrograde (Cancer) · Wed 9 Dragon Boat Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W24-fri",
+   "utc": "2027-06-11T23:00Z",
+   "semana": "2027-W24",
+   "tipo": "short",
+   "que": "Week 24: Fri 18 full Strawberry micromoon (Sagittarius) · Tue 15 Ashura (mourning)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W24-sun",
+   "utc": "2027-06-13T23:00Z",
+   "semana": "2027-W24",
+   "tipo": "short",
+   "que": "Week 24: Fri 18 full Strawberry micromoon (Sagittarius) · Tue 15 Ashura (mourning)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W24",
+   "utc": "2027-06-16T23:00Z",
+   "semana": "2027-W24",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Río Atrato ruling, Colombian Constitutional Court, read in Spanish",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W25-fri",
+   "utc": "2027-06-18T23:00Z",
+   "semana": "2027-W25",
+   "tipo": "short",
+   "que": "Week 25: Mon 21 June solstice, Sun enters Cancer · Mon 21 Willka Kuti, Andean New Year",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-JUN",
+   "utc": "2027-06-20T21:00Z",
+   "semana": "2027-06-21",
+   "tipo": "season",
+   "que": "June solstice 2027: 21 Jun, 14:10 UTC",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W25-sun",
+   "utc": "2027-06-20T23:00Z",
+   "semana": "2027-W25",
+   "tipo": "short",
+   "que": "Week 25: Mon 21 June solstice, Sun enters Cancer · Mon 21 Willka Kuti, Andean New Year",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W25",
+   "utc": "2027-06-23T23:00Z",
+   "semana": "2027-W25",
+   "tipo": "medium",
+   "que": "Week 25 in full (21 to 27 June): Mon 21 June solstice, Sun enters Cancer · Mon 21 Willka Kuti, Andean New Year",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W26-fri",
+   "utc": "2027-06-25T23:00Z",
+   "semana": "2027-W26",
+   "tipo": "short",
+   "que": "Week 26: Sat 3 new supermoon (Cancer) · Wed 30 Nagoshi no Harae",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M07",
+   "utc": "2027-06-26T23:00Z",
+   "semana": "2027-07",
+   "tipo": "month",
+   "que": "July 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W26-sun",
+   "utc": "2027-06-27T23:00Z",
+   "semana": "2027-W26",
+   "tipo": "short",
+   "que": "Week 26: Sat 3 new supermoon (Cancer) · Wed 30 Nagoshi no Harae",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W26",
+   "utc": "2027-06-30T23:00Z",
+   "semana": "2027-W26",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: Universal Declaration of Human Rights (1948)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-udhr-full",
+   "utc": "2027-06-30T23:00Z",
+   "semana": "2027-W26",
+   "tipo": "reading",
+   "que": "Full reading: Universal Declaration of Human Rights (1948)",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W27-fri",
+   "utc": "2027-07-02T23:00Z",
+   "semana": "2027-W27",
+   "tipo": "short",
+   "que": "Week 27: Fri 9 Neptune stations retrograde (Aries) · Mon 5 Jagannath Rath Yatra",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W27-sun",
+   "utc": "2027-07-04T23:00Z",
+   "semana": "2027-W27",
+   "tipo": "short",
+   "que": "Week 27: Fri 9 Neptune stations retrograde (Aries) · Mon 5 Jagannath Rath Yatra",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W27",
+   "utc": "2027-07-07T23:00Z",
+   "semana": "2027-W27",
+   "tipo": "medium",
+   "que": "Week 27 in full (5 to 11 July): Fri 9 Neptune stations retrograde (Aries) · Mon 5 Jagannath Rath Yatra",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W28-fri",
+   "utc": "2027-07-09T23:00Z",
+   "semana": "2027-W28",
+   "tipo": "short",
+   "que": "Week 28: Sun 18 full Buck micromoon (Capricorn) · Sat 17 Kumbh Mela, Nashik begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W28-sun",
+   "utc": "2027-07-11T23:00Z",
+   "semana": "2027-W28",
+   "tipo": "short",
+   "que": "Week 28: Sun 18 full Buck micromoon (Capricorn) · Sat 17 Kumbh Mela, Nashik begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W28",
+   "utc": "2027-07-14T23:00Z",
+   "semana": "2027-W28",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: Universal Declaration of Human Rights (1948)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W29-fri",
+   "utc": "2027-07-16T23:00Z",
+   "semana": "2027-W29",
+   "tipo": "short",
+   "que": "Week 29: no sky event · Tue 20 Independence Day (Colombia)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W29-sun",
+   "utc": "2027-07-18T23:00Z",
+   "semana": "2027-W29",
+   "tipo": "short",
+   "que": "Week 29: no sky event · Tue 20 Independence Day (Colombia)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W29",
+   "utc": "2027-07-21T23:00Z",
+   "semana": "2027-W29",
+   "tipo": "medium",
+   "que": "Week 29 in full (19 to 25 July): no sky event · Tue 20 Independence Day (Colombia)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W30-fri",
+   "utc": "2027-07-23T23:00Z",
+   "semana": "2027-W30",
+   "tipo": "short",
+   "que": "Week 30: Sat 31 Southern delta-Aquariids peak (ZHR about 25) · Sun 1 Pachamama Day",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W30-sun",
+   "utc": "2027-07-25T23:00Z",
+   "semana": "2027-W30",
+   "tipo": "short",
+   "que": "Week 30: Sat 31 Southern delta-Aquariids peak (ZHR about 25) · Sun 1 Pachamama Day",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W30",
+   "utc": "2027-07-28T23:00Z",
+   "semana": "2027-W30",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick8-full",
+   "utc": "2027-07-28T23:00Z",
+   "semana": "2027-W30",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W31-fri",
+   "utc": "2027-07-30T23:00Z",
+   "semana": "2027-W31",
+   "tipo": "short",
+   "que": "Week 31: Mon 2 total solar eclipse (not seen from Medellín) · Fri 6 Feria de las Flores (dates TBA)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M08",
+   "utc": "2027-07-31T23:00Z",
+   "semana": "2027-08",
+   "tipo": "month",
+   "que": "August 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W31-sun",
+   "utc": "2027-08-01T23:00Z",
+   "semana": "2027-W31",
+   "tipo": "short",
+   "que": "Week 31: Mon 2 total solar eclipse (not seen from Medellín) · Fri 6 Feria de las Flores (dates TBA)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W31",
+   "utc": "2027-08-04T23:00Z",
+   "semana": "2027-W31",
+   "tipo": "medium",
+   "que": "Week 31 in full (2 to 8 August): Mon 2 total solar eclipse (not seen from Medellín) · Fri 6 Feria de las Flores (dates TBA)",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W32-fri",
+   "utc": "2027-08-06T23:00Z",
+   "semana": "2027-W32",
+   "tipo": "short",
+   "que": "Week 32: Fri 13 Perseids peak (ZHR about 110) · Fri 13 Obon",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W32-sun",
+   "utc": "2027-08-08T23:00Z",
+   "semana": "2027-W32",
+   "tipo": "short",
+   "que": "Week 32: Fri 13 Perseids peak (ZHR about 110) · Fri 13 Obon",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W32",
+   "utc": "2027-08-11T23:00Z",
+   "semana": "2027-W32",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W33-fri",
+   "utc": "2027-08-13T23:00Z",
+   "semana": "2027-W33",
+   "tipo": "short",
+   "que": "Week 33: Tue 17 full Sturgeon micromoon with penumbral eclipse 0.545 (seen from Medellín) · Tue 17 Raksha Bandhan",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W33-sun",
+   "utc": "2027-08-15T23:00Z",
+   "semana": "2027-W33",
+   "tipo": "short",
+   "que": "Week 33: Tue 17 full Sturgeon micromoon with penumbral eclipse 0.545 (seen from Medellín) · Tue 17 Raksha Bandhan",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W33",
+   "utc": "2027-08-18T23:00Z",
+   "semana": "2027-W33",
+   "tipo": "medium",
+   "que": "Week 33 in full (16 to 22 August): Tue 17 full Sturgeon micromoon with penumbral eclipse 0.545 (seen from Medellín) · Tue 17 Raksha Bandhan",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W34-fri",
+   "utc": "2027-08-20T23:00Z",
+   "semana": "2027-W34",
+   "tipo": "short",
+   "que": "Week 34: Mon 23 Sun enters Virgo · Wed 25 Krishna Janmashtami",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W34-sun",
+   "utc": "2027-08-22T23:00Z",
+   "semana": "2027-W34",
+   "tipo": "short",
+   "que": "Week 34: Mon 23 Sun enters Virgo · Wed 25 Krishna Janmashtami",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W34",
+   "utc": "2027-08-25T23:00Z",
+   "semana": "2027-W34",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick9-full",
+   "utc": "2027-08-25T23:00Z",
+   "semana": "2027-W34",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W35-fri",
+   "utc": "2027-08-27T23:00Z",
+   "semana": "2027-W35",
+   "tipo": "short",
+   "que": "Week 35: Tue 31 new supermoon (Virgo) · Sat 4 Ganesh Chaturthi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M09",
+   "utc": "2027-08-28T23:00Z",
+   "semana": "2027-09",
+   "tipo": "month",
+   "que": "September 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W35-sun",
+   "utc": "2027-08-29T23:00Z",
+   "semana": "2027-W35",
+   "tipo": "short",
+   "que": "Week 35: Tue 31 new supermoon (Virgo) · Sat 4 Ganesh Chaturthi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W35",
+   "utc": "2027-09-01T23:00Z",
+   "semana": "2027-W35",
+   "tipo": "medium",
+   "que": "Week 35 in full (30 Aug to 5 Sep): Tue 31 new supermoon (Virgo) · Sat 4 Ganesh Chaturthi",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W36-fri",
+   "utc": "2027-09-03T23:00Z",
+   "semana": "2027-W36",
+   "tipo": "short",
+   "que": "Week 36: Tue 7 Moon 0.0° Antares · Sun 12 Onam",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W36-sun",
+   "utc": "2027-09-05T23:00Z",
+   "semana": "2027-W36",
+   "tipo": "short",
+   "que": "Week 36: Tue 7 Moon 0.0° Antares · Sun 12 Onam",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W36",
+   "utc": "2027-09-08T23:00Z",
+   "semana": "2027-W36",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W37-fri",
+   "utc": "2027-09-10T23:00Z",
+   "semana": "2027-W37",
+   "tipo": "short",
+   "que": "Week 37: Wed 15 full Harvest Moon (Pisces) · Wed 15 Mid-Autumn Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W37-sun",
+   "utc": "2027-09-12T23:00Z",
+   "semana": "2027-W37",
+   "tipo": "short",
+   "que": "Week 37: Wed 15 full Harvest Moon (Pisces) · Wed 15 Mid-Autumn Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W37",
+   "utc": "2027-09-15T23:00Z",
+   "semana": "2027-W37",
+   "tipo": "medium",
+   "que": "Week 37 in full (13 to 19 September): Wed 15 full Harvest Moon (Pisces) · Wed 15 Mid-Autumn Festival",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W38-fri",
+   "utc": "2027-09-17T23:00Z",
+   "semana": "2027-W38",
+   "tipo": "short",
+   "que": "Week 38: Thu 23 September equinox, Sun enters Libra · Thu 23 Mabon",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W38-sun",
+   "utc": "2027-09-19T23:00Z",
+   "semana": "2027-W38",
+   "tipo": "short",
+   "que": "Week 38: Thu 23 September equinox, Sun enters Libra · Thu 23 Mabon",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-SEP",
+   "utc": "2027-09-22T21:00Z",
+   "semana": "2027-09-23",
+   "tipo": "season",
+   "que": "September equinox 2027: 23 Sep, 06:01 UTC",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "M27-W38",
+   "utc": "2027-09-22T23:00Z",
+   "semana": "2027-W38",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick10-full",
+   "utc": "2027-09-22T23:00Z",
+   "semana": "2027-W38",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W39-fri",
+   "utc": "2027-09-24T23:00Z",
+   "semana": "2027-W39",
+   "tipo": "short",
+   "que": "Week 39: Tue 28 Neptune at opposition · Thu 30 Sharad Navratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M10",
+   "utc": "2027-09-25T23:00Z",
+   "semana": "2027-10",
+   "tipo": "month",
+   "que": "October 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W39-sun",
+   "utc": "2027-09-26T23:00Z",
+   "semana": "2027-W39",
+   "tipo": "short",
+   "que": "Week 39: Tue 28 Neptune at opposition · Thu 30 Sharad Navratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W39",
+   "utc": "2027-09-29T23:00Z",
+   "semana": "2027-W39",
+   "tipo": "medium",
+   "que": "Week 39 in full (27 Sep to 3 Oct): Tue 28 Neptune at opposition · Thu 30 Sharad Navratri",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W40-fri",
+   "utc": "2027-10-01T23:00Z",
+   "semana": "2027-W40",
+   "tipo": "short",
+   "que": "Week 40: Thu 7 Mercury stations retrograde (Scorpio) · Sat 9 Dussehra",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W40-sun",
+   "utc": "2027-10-03T23:00Z",
+   "semana": "2027-W40",
+   "tipo": "short",
+   "que": "Week 40: Thu 7 Mercury stations retrograde (Scorpio) · Sat 9 Dussehra",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W40",
+   "utc": "2027-10-06T23:00Z",
+   "semana": "2027-W40",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W41-fri",
+   "utc": "2027-10-08T23:00Z",
+   "semana": "2027-W41",
+   "tipo": "short",
+   "que": "Week 41: Sun 17 Saturn at opposition · Sat 16 Sukkot",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W41-sun",
+   "utc": "2027-10-10T23:00Z",
+   "semana": "2027-W41",
+   "tipo": "short",
+   "que": "Week 41: Sun 17 Saturn at opposition · Sat 16 Sukkot",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W41",
+   "utc": "2027-10-13T23:00Z",
+   "semana": "2027-W41",
+   "tipo": "medium",
+   "que": "Week 41 in full (11 to 17 October): Sun 17 Saturn at opposition · Sat 16 Sukkot",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W42-fri",
+   "utc": "2027-10-15T23:00Z",
+   "semana": "2027-W42",
+   "tipo": "short",
+   "que": "Week 42: Thu 21 Orionids peak (ZHR about 20) · Mon 18 Karwa Chauth",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W42-sun",
+   "utc": "2027-10-17T23:00Z",
+   "semana": "2027-W42",
+   "tipo": "short",
+   "que": "Week 42: Thu 21 Orionids peak (ZHR about 20) · Mon 18 Karwa Chauth",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W42",
+   "utc": "2027-10-20T23:00Z",
+   "semana": "2027-W42",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick11-full",
+   "utc": "2027-10-20T23:00Z",
+   "semana": "2027-W42",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W43-fri",
+   "utc": "2027-10-22T23:00Z",
+   "semana": "2027-W43",
+   "tipo": "short",
+   "que": "Week 43: Thu 28 Mercury stations direct (Libra) · Wed 27 Diwali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W43-sun",
+   "utc": "2027-10-24T23:00Z",
+   "semana": "2027-W43",
+   "tipo": "short",
+   "que": "Week 43: Thu 28 Mercury stations direct (Libra) · Wed 27 Diwali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W43",
+   "utc": "2027-10-27T23:00Z",
+   "semana": "2027-W43",
+   "tipo": "medium",
+   "que": "Week 43 in full (25 to 31 October): Thu 28 Mercury stations direct (Libra) · Wed 27 Diwali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W44-fri",
+   "utc": "2027-10-29T23:00Z",
+   "semana": "2027-W44",
+   "tipo": "short",
+   "que": "Week 44: Thu 4 Mercury greatest west elongation (dawn) · Tue 2 Chhath Puja",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M11",
+   "utc": "2027-10-30T23:00Z",
+   "semana": "2027-11",
+   "tipo": "month",
+   "que": "November 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W44-sun",
+   "utc": "2027-10-31T23:00Z",
+   "semana": "2027-W44",
+   "tipo": "short",
+   "que": "Week 44: Thu 4 Mercury greatest west elongation (dawn) · Tue 2 Chhath Puja",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W44",
+   "utc": "2027-11-03T23:00Z",
+   "semana": "2027-W44",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W45-fri",
+   "utc": "2027-11-05T23:00Z",
+   "semana": "2027-W45",
+   "tipo": "short",
+   "que": "Week 45: Sat 13 full Beaver Moon (Taurus) · Sun 14 Kartika Purnima and Dev Deepawali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W45-sun",
+   "utc": "2027-11-07T23:00Z",
+   "semana": "2027-W45",
+   "tipo": "short",
+   "que": "Week 45: Sat 13 full Beaver Moon (Taurus) · Sun 14 Kartika Purnima and Dev Deepawali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W45",
+   "utc": "2027-11-10T23:00Z",
+   "semana": "2027-W45",
+   "tipo": "medium",
+   "que": "Week 45 in full (8 to 14 November): Sat 13 full Beaver Moon (Taurus) · Sun 14 Kartika Purnima and Dev Deepawali",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W46-fri",
+   "utc": "2027-11-12T23:00Z",
+   "semana": "2027-W46",
+   "tipo": "short",
+   "que": "Week 46: Thu 18 Leonids peak (ZHR about 15) · Mon 15 Independence of Cartagena",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W46-sun",
+   "utc": "2027-11-14T23:00Z",
+   "semana": "2027-W46",
+   "tipo": "short",
+   "que": "Week 46: Thu 18 Leonids peak (ZHR about 15) · Mon 15 Independence of Cartagena",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W46",
+   "utc": "2027-11-17T23:00Z",
+   "semana": "2027-W46",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick12-full",
+   "utc": "2027-11-17T23:00Z",
+   "semana": "2027-W46",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W47-fri",
+   "utc": "2027-11-19T23:00Z",
+   "semana": "2027-W47",
+   "tipo": "short",
+   "que": "Week 47: Wed 24 Venus and Mars 0.31° · Sun 28 Advent begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W47-sun",
+   "utc": "2027-11-21T23:00Z",
+   "semana": "2027-W47",
+   "tipo": "short",
+   "que": "Week 47: Wed 24 Venus and Mars 0.31° · Sun 28 Advent begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W47",
+   "utc": "2027-11-24T23:00Z",
+   "semana": "2027-W47",
+   "tipo": "medium",
+   "que": "Week 47 in full (22 to 28 November): Wed 24 Venus and Mars 0.31° · Sun 28 Advent begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W48-fri",
+   "utc": "2027-11-26T23:00Z",
+   "semana": "2027-W48",
+   "tipo": "short",
+   "que": "Week 48: Tue 30 Moon 0.9° Venus and 1.6° Mars (dusk) · Advent running",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-M12",
+   "utc": "2027-11-27T23:00Z",
+   "semana": "2027-12",
+   "tipo": "month",
+   "que": "December 2027, its weeks and its sky",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W48-sun",
+   "utc": "2027-11-28T23:00Z",
+   "semana": "2027-W48",
+   "tipo": "short",
+   "que": "Week 48: Tue 30 Moon 0.9° Venus and 1.6° Mars (dusk) · Advent running",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W48",
+   "utc": "2027-12-01T23:00Z",
+   "semana": "2027-W48",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W49-fri",
+   "utc": "2027-12-03T23:00Z",
+   "semana": "2027-W49",
+   "tipo": "short",
+   "que": "Week 49: Sat 11 Mercury behind the Sun · Tue 7 Day of the Little Candles",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W49-sun",
+   "utc": "2027-12-05T23:00Z",
+   "semana": "2027-W49",
+   "tipo": "short",
+   "que": "Week 49: Sat 11 Mercury behind the Sun · Tue 7 Day of the Little Candles",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W49",
+   "utc": "2027-12-08T23:00Z",
+   "semana": "2027-W49",
+   "tipo": "medium",
+   "que": "Week 49 in full (6 to 12 December): Sat 11 Mercury behind the Sun · Tue 7 Day of the Little Candles",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W50-fri",
+   "utc": "2027-12-10T23:00Z",
+   "semana": "2027-W50",
+   "tipo": "short",
+   "que": "Week 50: Tue 14 Geminids peak (ZHR about 150) under a full Moon · Thu 16 Novena de Aguinaldos begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W50-sun",
+   "utc": "2027-12-12T23:00Z",
+   "semana": "2027-W50",
+   "tipo": "short",
+   "que": "Week 50: Tue 14 Geminids peak (ZHR about 150) under a full Moon · Thu 16 Novena de Aguinaldos begins",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W50",
+   "utc": "2027-12-15T23:00Z",
+   "semana": "2027-W50",
+   "tipo": "excerpt",
+   "que": "Excerpt 1: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "R-pick13-full",
+   "utc": "2027-12-15T23:00Z",
+   "semana": "2027-W50",
+   "tipo": "reading",
+   "que": "Full reading: a reading still to choose",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W51-fri",
+   "utc": "2027-12-17T23:00Z",
+   "semana": "2027-W51",
+   "tipo": "short",
+   "que": "Week 51: Tue 21 December solstice, Sun enters Capricorn · Sat 25 Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W51-sun",
+   "utc": "2027-12-19T23:00Z",
+   "semana": "2027-W51",
+   "tipo": "short",
+   "que": "Week 51: Tue 21 December solstice, Sun enters Capricorn · Sat 25 Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "P27-DEC",
+   "utc": "2027-12-20T21:00Z",
+   "semana": "2027-12-21",
+   "tipo": "season",
+   "que": "December solstice 2027: 22 Dec, 02:42 UTC",
+   "plataformas": [
+    "youtube"
+   ],
+   "astro": true
+  },
+  {
+   "id": "M27-W51",
+   "utc": "2027-12-22T23:00Z",
+   "semana": "2027-W51",
+   "tipo": "medium",
+   "que": "Week 51 in full (20 to 26 December): Tue 21 December solstice, Sun enters Capricorn · Sat 25 Christmas",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  },
+  {
+   "id": "S27-W52-fri",
+   "utc": "2027-12-24T23:00Z",
+   "semana": "2027-W52",
+   "tipo": "short",
+   "que": "Week 52: Mon 27 new Moon (Capricorn) · Fri 31 Omisoka and Toshikoshi no Harae",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "S27-W52-sun",
+   "utc": "2027-12-26T23:00Z",
+   "semana": "2027-W52",
+   "tipo": "short",
+   "que": "Week 52: Mon 27 new Moon (Capricorn) · Fri 31 Omisoka and Toshikoshi no Harae",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": false
+  },
+  {
+   "id": "M27-W52",
+   "utc": "2027-12-29T23:00Z",
+   "semana": "2027-W52",
+   "tipo": "excerpt",
+   "que": "Excerpt 2: a reading still to choose",
+   "plataformas": [
+    "youtube",
+    "instagram"
+   ],
+   "astro": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "nota": "The Experiments section (N, 3-dic-2026: 'organize the site as an experiment page and publish more of the experiments we've made everything naos has been'; what it is for: 'A and b', a portfolio and a lab notebook). Chapters in N's own order and words (3-dic-2026, late): 'October and the first cella the almanac / Now the stories were telling'. N's quotes are literal and dated from n-system content-production-enterprise/history/n-words/naos.md and history/como-llegamos.md (spelling as he wrote it); a translation is marked as one. Rendered by scripts/construir-experimentos.mjs into experimentos/, es/experimentos/ and preview-experimentos/. Routes are relative to the site root.",
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "textos": {
   "en": {
    "seccion": "Experiments",
@@ -1080,6 +1080,18 @@
        "es": "La página del almanaque"
       },
       {
+       "ruta": "experimentos/almanac-2027/calendar/",
+       "solo_en": true,
+       "en": "The 2027 calendar",
+       "es": "El calendario 2027"
+      },
+      {
+       "ruta": "experimentos/almanac-2027/retrogrades/",
+       "solo_en": true,
+       "en": "Retrogrades 2027",
+       "es": "Retrógrados 2027"
+      },
+      {
        "ruta": "agenda.html#sem-2027-W01",
        "en": "The cards in Upcoming",
        "es": "Las tarjetas en Upcoming"
@@ -1134,13 +1146,128 @@
    "id": "now",
    "en": {
     "titulo": "Now, the stories we're telling",
-    "linea": "Next: the same pixel world telling other people's stories. Planned on 3 December, nothing rendered yet."
+    "linea": "The same pixel world now explains the world's rituals and reads other people's words aloud. The first ritual Short goes out on 4 December; two readings are being made."
    },
    "es": {
     "titulo": "Ahora, las historias que estamos contando",
-    "linea": "Lo que sigue: el mismo mundo de pixeles contando historias de otros. Planeado el 3 de diciembre, todavía sin nada hecho."
+    "linea": "El mismo mundo de pixeles ahora explica los rituales del mundo y lee en voz alta palabras de otros. El primer short de rituales sale el 4 de diciembre; se están haciendo dos lecturas."
    },
    "piezas": [
+    {
+     "id": "rituals-explained",
+     "tipo": "grande",
+     "estado": "progress",
+     "fechas": {
+      "en": "Since 3 Dec 2026",
+      "es": "Desde el 3 de dic. de 2026"
+     },
+     "enlaces": [
+      {
+       "ruta": "experimentos/rituals/",
+       "solo_en": true,
+       "en": "The list of 165 rituals",
+       "es": "La lista de 165 rituales"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/BGTllO3MbYU",
+       "en": "Hanukkah, the Short, out 4 Dec",
+       "es": "Janucá, el short, sale el 4 de dic."
+      }
+     ],
+     "en": {
+      "titulo": "Rituals explained",
+      "lead": "A list of the world's rituals and traditions, from Hanukkah and the Sabbath to breathing, yoga and the recitation of the Quran, each one explained in a Short and a medium. Cella watches from her window, and does the breathing and the poses with you.",
+      "cuaderno": [
+       [
+        "tried",
+        "A list of 165 rituals from 32 traditions and secular practices, ordered by what comes next. The first one is Hanukkah, which begins at sundown on Friday 4 December 2026."
+       ],
+       [
+        "next",
+        "The Sabbath, box breathing, yoga in cat poses, and how the Quran is recited and memorised, before Ramadan in February 2027."
+       ],
+       [
+        "taught",
+        "Each rite is shown through its objects and its light, with no people and no sacred figures, and every fact is checked against its source before the voice is recorded."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Rituales explicados",
+      "lead": "Una lista de los rituales y tradiciones del mundo, de Janucá y el sábado judío a la respiración, el yoga y la recitación del Corán, cada uno explicado en un short y un video medio. Cella mira desde su ventana, y hace contigo las respiraciones y las posturas.",
+      "cuaderno": [
+       [
+        "tried",
+        "Una lista de 165 rituales de 32 tradiciones y prácticas laicas, ordenada por lo que viene primero. El primero es Janucá, que empieza al atardecer del viernes 4 de diciembre de 2026."
+       ],
+       [
+        "next",
+        "El sábado judío, la respiración en caja, el yoga en posturas de gato, y cómo se recita y se memoriza el Corán, antes del Ramadán de febrero de 2027."
+       ],
+       [
+        "taught",
+        "Cada rito se muestra con sus objetos y su luz, sin personas y sin figuras sagradas, y cada dato se revisa contra su fuente antes de grabar la voz."
+       ]
+      ]
+     },
+     "citas": [
+      {
+       "t": "Let's start explainer videos orf traditions like Kieran and yoga and breathing techniques and Hanukkah and everything else sabbath let's explain rituals and make a list of them that's another experiment and visualizar them with cella and her world",
+       "lang": "en",
+       "fecha": "2026-12-03",
+       "tr": "Empecemos videos que expliquen tradiciones como el Corán, el yoga, las técnicas de respiración, Janucá y todo lo demás, el sábado; expliquemos rituales y hagamos una lista: es otro experimento, y visualicémoslos con Cella y su mundo"
+      }
+     ]
+    },
+    {
+     "id": "readings",
+     "tipo": "grande",
+     "estado": "progress",
+     "fechas": {
+      "en": "Since 3 Dec 2026",
+      "es": "Desde el 3 de dic. de 2026"
+     },
+     "enlaces": [
+      {
+       "url": "https://www.marxists.org/archive/debs/works/1918/court.htm",
+       "en": "Debs's text, Marxists Internet Archive",
+       "es": "El texto de Debs, Marxists Internet Archive"
+      },
+      {
+       "url": "https://es.wikisource.org/wiki/Manifiesto_Liminar_de_la_Reforma_Universitaria",
+       "en": "The Manifiesto, Wikisource",
+       "es": "El Manifiesto, Wikisource"
+      }
+     ],
+     "en": {
+      "titulo": "Readings",
+      "lead": "Two public-domain texts from 1918, read whole by a synthetic voice over pixel animation drawn in code, with no person depicted. Eugene V. Debs's Statement to the Court (September 1918), read in English, and the Manifiesto Liminar of the university reform in Córdoba, Argentina (21 June 1918), read in Spanish. Both are in production. They stay as text on this page until N releases them.",
+      "cuaderno": [
+       [
+        "tried",
+        "Each text is read as printed in its source, with the source's own cuts marked. One slip in each is corrected only in the voice: \"They feel\" for Debs, \"el primer ciudadano\" for Córdoba."
+       ],
+       [
+        "next",
+        "More readings through 2027, one a month, each with two shorter excerpts. The calendar holds their slots."
+       ]
+      ]
+     },
+     "es": {
+      "titulo": "Lecturas",
+      "lead": "Dos textos de dominio público de 1918, leídos completos por una voz sintética sobre animación en pixel dibujada con código, sin dibujar a ninguna persona. La declaración de Eugene V. Debs ante el tribunal (septiembre de 1918), leída en inglés, y el Manifiesto Liminar de la Reforma Universitaria de Córdoba, Argentina (21 de junio de 1918), leído en español. Las dos están en producción. Se quedan como texto en esta página hasta que N las publique.",
+      "cuaderno": [
+       [
+        "tried",
+        "Cada texto se lee como está impreso en su fuente, con los cortes de la fuente marcados. Un error de cada uno se corrige solo en la voz: \"They feel\" en Debs, \"el primer ciudadano\" en Córdoba."
+       ],
+       [
+        "next",
+        "Más lecturas durante 2027, una al mes, cada una con dos fragmentos más cortos. El calendario tiene sus fechas."
+       ]
+      ]
+     }
+    },
     {
      "id": "pixel-stories",
      "tipo": "grande",
@@ -1315,7 +1442,15 @@
     "Voices: synthetic, ElevenLabs.",
     "Sky: JPL DE440s ephemeris. Rites: each from the authority that sets its date."
    ],
-   "volver": "All experiments"
+   "volver": "All experiments",
+   "salen_t": "The first Shorts",
+   "salen_p": "Cut from the almanac, one every Friday and Sunday before its week. The calendar holds every slot planned for 2027, and the year's retrogrades have their own page.",
+   "salen_short": [
+    "First Short, out {fecha}",
+    "Second Short, out {fecha}"
+   ],
+   "salen_cal": "The 2027 calendar",
+   "salen_ret": "Retrogrades 2027"
   },
   "es": {
    "titulo": "Almanaque 2027",
@@ -1393,7 +1528,15 @@
     "Voces: sintéticas, ElevenLabs.",
     "Cielo: efeméride DE440s del JPL. Ritos: cada uno de la autoridad que fija su fecha."
    ],
-   "volver": "Todos los experimentos"
+   "volver": "Todos los experimentos",
+   "salen_t": "Los primeros shorts",
+   "salen_p": "Sacados del almanaque, uno cada viernes y domingo antes de su semana. El calendario tiene cada fecha planeada para 2027, y los retrógrados del año tienen su propia página.",
+   "salen_short": [
+    "Primer short, sale el {fecha}",
+    "Segundo short, sale el {fecha}"
+   ],
+   "salen_cal": "El calendario 2027",
+   "salen_ret": "Retrógrados 2027"
   },
   "ia_cita": {
    "t": "I think it's ai generated code art so it's ai generated because I'm not writing the code the tool I'm using is you, agentic ai",
