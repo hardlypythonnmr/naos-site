@@ -8,9 +8,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { AYUDA_HTML, AYUDA_HTML_ES } from "./construir-temas.mjs";
+import { BASE } from "./sitio.mjs";
 
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const BASE = "https://hardlypythonnmr.github.io/naos/";
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 const UI = {

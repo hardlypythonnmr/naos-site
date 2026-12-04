@@ -44,6 +44,7 @@
   function calendario() {
     const secs = $$(".v-mes"), enlaces = $$(".v-meses a"), chips = $$("#v-tipos button");
     if (!secs.length) return;
+    const caja = $("#todo"), uno = (caja && caja.dataset.pieza) || "piece", varios = (caja && caja.dataset.piezas) || "pieces";
     const meses = secs.map((s) => s.id.slice(2));
     const q = new URLSearchParams(location.search);
     const hoy = new Date().toISOString().slice(0, 7);
@@ -60,7 +61,7 @@
         let n = 0;
         for (const li of $$(".v-slot", s)) { const ok = !tipo || li.dataset.tipo === tipo; li.hidden = !ok; if (ok) n++; }
         $(".v-vacio", s).hidden = n > 0;
-        $(".v-gn", s).textContent = n + (n === 1 ? " piece" : " pieces");
+        $(".v-gn", s).textContent = n + " " + (n === 1 ? uno : varios);
       }
       for (const a of enlaces) { if (a.dataset.mes === mes) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }
       for (const b of chips) b.setAttribute("aria-pressed", String(b.dataset.tipo === tipo));
@@ -84,12 +85,13 @@
     const caja = $("#v-dia"), rango = $("#v-rango"), salida = $("#v-dia-o"), tl = $("#v-tl"), cursor = $(".v-cursor", tl);
     const D = JSON.parse($("#v-datos").textContent), A = Date.parse(D.a + "T00:00:00Z");
     const iso = (i) => new Date(A + i * 864e5).toISOString().slice(0, 10);
-    const lista = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1] : xs[0]);
+    const y = D.tx.y || "and", meses = D.tx.meses || MES, dias = D.tx.dias || DIA, de = D.tx.de ? " " + D.tx.de + " " : " ";
+    const lista = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " " + y + " " + xs[xs.length - 1] : xs[0]);
     function pintar() {
       const i = Number(rango.value), f = iso(i), d = new Date(f + "T12:00:00Z");
       const ps = D.r.filter(([, a, b]) => a <= f && f <= b).map(([p]) => p).filter((p, k, xs) => xs.indexOf(p) === k);
       const txt = !ps.length ? D.tx.ninguno : ps.length === 1 ? plantilla(D.tx.uno, { p: ps[0] }) : plantilla(D.tx.varios, { n: ps.length, p: lista(ps) });
-      salida.textContent = `${DIA[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]} 2027: ${txt}.`;
+      salida.textContent = `${dias[d.getUTCDay()]} ${d.getUTCDate()}${de}${meses[d.getUTCMonth()]}${de}2027: ${txt}.`;
       tl.style.setProperty("--p", ((i + 0.5) / D.n).toFixed(5));
     }
     rango.addEventListener("input", pintar);

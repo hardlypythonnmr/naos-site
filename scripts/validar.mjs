@@ -18,6 +18,7 @@
 // Sale con código 1 si algo falla: entonces queda el archivo anterior.
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { join, dirname, resolve, relative, extname } from "node:path";
+import { BASE } from "./sitio.mjs";
 import { fileURLToPath } from "node:url";
 import { AYUDA_HTML, AYUDA_HTML_ES } from "./construir-temas.mjs";
 
@@ -190,7 +191,7 @@ if (T) {
       if (h.includes("—")) falla(r, "raya larga");
       if (/\bno es [^,.]{1,40}, es\b/i.test(h)) falla(r, '"no es X, es Y"');
       for (const m of ["<title>", 'name="description"', 'rel="canonical"', 'property="og:title"', '"@type":"CollectionPage"', `<html lang="${lang}">`]) if (!h.includes(m)) falla(r, `falta ${m}`);
-      if (ruta != null) for (const [hl, pre] of [["en", ""], ["es", "es/"]]) if (!h.includes(`<link rel="alternate" hreflang="${hl}" href="https://hardlypythonnmr.github.io/naos/${pre}${ruta}">`)) falla(r, `falta hreflang ${hl} hacia su par`);
+      if (ruta != null) for (const [hl, pre] of [["en", ""], ["es", "es/"]]) if (!h.includes(`<link rel="alternate" hreflang="${hl}" href="${BASE}${pre}${ruta}">`)) falla(r, `falta hreflang ${hl} hacia su par`);
     };
     for (const p of T.paginas || []) {
       const r = `${E.pref}temas/${p.slug}/index.html`, h = html(r);
@@ -245,8 +246,8 @@ if (T) {
       if (!pie.includes(AYUDA_HTML_ES)) falla("es/index.html", "el pie no trae las líneas de ayuda verificadas");
       if (!pie.includes("ten una relación con lo divino")) falla("es/index.html", "la frase de los pilares no es la línea fija de N");
       if (!h.includes('<html lang="es">')) falla("es/index.html", 'falta <html lang="es">');
-      if (!h.includes('<link rel="canonical" href="https://hardlypythonnmr.github.io/naos/es/">')) falla("es/index.html", "canonical distinto de es/");
-      for (const [hl, ruta] of [["en", ""], ["es", "es/"], ["x-default", ""]]) if (!h.includes(`<link rel="alternate" hreflang="${hl}" href="https://hardlypythonnmr.github.io/naos/${ruta}">`)) falla("es/index.html", `falta hreflang ${hl}`);
+      if (!h.includes(`<link rel="canonical" href="${BASE}es/">`)) falla("es/index.html", "canonical distinto de es/");
+      for (const [hl, ruta] of [["en", ""], ["es", "es/"], ["x-default", ""]]) if (!h.includes(`<link rel="alternate" hreflang="${hl}" href="${BASE}${ruta}">`)) falla("es/index.html", `falta hreflang ${hl}`);
       if (h.includes("—")) falla("es/index.html", "raya larga"); } }
 
   // enlaces cortos: el registro (data/cortos.json, solo de suma) manda; cada código tiene su redirección, los vivos a su tarjeta
@@ -293,15 +294,15 @@ if (T) {
       if (!existsSync(f)) falla(r, `destino inexistente: ${m[1]}`);
       else if (/http-equiv="refresh"/.test(readFileSync(f, "utf8"))) falla(r, `el destino es otra redirección: ${m[1]}`);
       if (/class="t-carta/.test(h)) falla(r, "una página archivada no lleva tarjetas");
-      if (sm.includes(`/naos/${pre}${ruta}</loc>`)) falla("sitemap.xml", `URL archivada en el sitemap: ${pre}${ruta}`);
+      if (sm.includes(`${BASE}${pre}${ruta}</loc>`)) falla("sitemap.xml", `URL archivada en el sitemap: ${pre}${ruta}`);
       redir++;
     }
     for (const p of T.paginas || []) if (ARCH.paginas?.[p.slug] != null) falla(d, `${p.slug}: está archivada y sigue en temas.json`);
   }
 
   // sitemap
-  for (const p of T.paginas || []) for (const pre of ["", "es/"]) if (!sm.includes(`/naos/${pre}temas/${p.slug}/</loc>`)) falla("sitemap.xml", `falta ${pre}temas/${p.slug}/`);
-  if (!sm.includes("/naos/es/</loc>")) falla("sitemap.xml", "falta es/");
+  for (const p of T.paginas || []) for (const pre of ["", "es/"]) if (!sm.includes(`${BASE}${pre}temas/${p.slug}/</loc>`)) falla("sitemap.xml", `falta ${pre}temas/${p.slug}/`);
+  if (!sm.includes(`${BASE}es/</loc>`)) falla("sitemap.xml", "falta es/");
   for (const m of sm.matchAll(/<loc>https:\/\/hardlypythonnmr\.github\.io\/naos\/([^<]*)<\/loc>/g)) { const f = join(RAIZ, m[1] || "index.html"); if (!existsSync(m[1].endsWith("/") || !m[1] ? join(f, m[1] ? "index.html" : "") : f)) falla("sitemap.xml", `URL sin archivo: ${m[1]}`); }
 
   // contra la grilla privada, si se pasa: cada slot hasta el 31-dic, exactamente una tarjeta

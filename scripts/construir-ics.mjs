@@ -11,10 +11,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
+import { BASE as SITIO } from "./sitio.mjs";
 
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const A = createRequire(import.meta.url)("../assets/js/agenda-comun.js");
-const SITIO = "https://hardlypythonnmr.github.io/naos/";
 
 const esc = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 // pliega a 75 octetos sin partir un carácter UTF-8; la continuación empieza con un espacio

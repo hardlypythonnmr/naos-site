@@ -17,10 +17,10 @@ SUMMARY:Brazil presidential and governor runoff (polls close 17:00 Brasíli
  a\; results from then)
 DESCRIPTION:Time: 20:00 UTC\, 17:00 America/Sao_Paulo.\n\nDate and topic on
  ly. Official source pending.\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2026-10-25-brazil-presidential-and-governor-runoff
- -polls-cl\n\nDescriptive\, not financial advice.
-URL:https://hardlypythonnmr.github.io/naos/agenda.html#2026-10-25-brazil-pr
- esidential-and-governor-runoff-polls-cl
+ hub.io/naos-site/agenda.html#2026-10-25-brazil-presidential-and-governor-r
+ unoff-polls-cl\n\nDescriptive\, not financial advice.
+URL:https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-10-25-braz
+ il-presidential-and-governor-runoff-polls-cl
 CATEGORIES:Elections
 LOCATION:Brazil
 TRANSP:TRANSPARENT
@@ -41,8 +41,8 @@ SUMMARY:US midterm general election
 DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nSou
  rce: FEC\, election results and voting information. https://www.fec.gov/in
  troduction-campaign-finance/election-results-and-voting-information/\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-11-03
- -us-midterm-general-election\n\nDescriptive\, not financial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-
+ 11-03-us-midterm-general-election\n\nDescriptive\, not financial advice.
 URL:https://www.fec.gov/introduction-campaign-finance/election-results-and-
  voting-information/
 CATEGORIES:Elections
@@ -63,10 +63,10 @@ DTEND;VALUE=DATE:20261130
 SUMMARY:Spain snap general election
 DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nDat
  e and topic only. Official source pending.\n\nNAOS Upcoming: https://hardl
- ypythonnmr.github.io/naos/agenda.html#2026-11-29-spain-snap-general-electi
- on\n\nDescriptive\, not financial advice.
-URL:https://hardlypythonnmr.github.io/naos/agenda.html#2026-11-29-spain-sna
- p-general-election
+ ypythonnmr.github.io/naos-site/agenda.html#2026-11-29-spain-snap-general-e
+ lection\n\nDescriptive\, not financial advice.
+URL:https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-11-29-spai
+ n-snap-general-election
 CATEGORIES:Elections
 LOCATION:Spain
 TRANSP:TRANSPARENT
@@ -86,10 +86,10 @@ DTEND;VALUE=DATE:20270117
 SUMMARY:Nigeria presidential and National Assembly elections
 DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nDat
  e and topic only. Official source pending.\n\nNAOS Upcoming: https://hardl
- ypythonnmr.github.io/naos/agenda.html#2027-01-16-nigeria-presidential-and-
- national-assembly-elect\n\nDescriptive\, not financial advice.
-URL:https://hardlypythonnmr.github.io/naos/agenda.html#2027-01-16-nigeria-p
- residential-and-national-assembly-elect
+ ypythonnmr.github.io/naos-site/agenda.html#2027-01-16-nigeria-presidential
+ -and-national-assembly-elect\n\nDescriptive\, not financial advice.
+URL:https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-01-16-nige
+ ria-presidential-and-national-assembly-elect
 CATEGORIES:Elections
 LOCATION:Nigeria
 TRANSP:TRANSPARENT
@@ -112,8 +112,8 @@ DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nNot
  to be published.\n\nSource: Service-Public.fr\, dates set by the Council o
  f Ministers (1 Jul 2026). https://www.service-public.gouv.fr/particuliers/
  actualites/A15053?lang=fr\n\nNAOS Upcoming: https://hardlypythonnmr.github
- .io/naos/agenda.html#2027-04-18-france-presidential-election-first-round\n
- \nDescriptive\, not financial advice.
+ .io/naos-site/agenda.html#2027-04-18-france-presidential-election-first-ro
+ und\n\nDescriptive\, not financial advice.
 URL:https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=
  fr
 CATEGORIES:Elections
@@ -136,9 +136,9 @@ SUMMARY:France presidential election\, second round
 DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nSou
  rce: Service-Public.fr\, dates set by the Council of Ministers (1 Jul 2026
  ). https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=
- fr\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#20
- 27-05-02-france-presidential-election-second-round\n\nDescriptive\, not fi
- nancial advice.
+ fr\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.ht
+ ml#2027-05-02-france-presidential-election-second-round\n\nDescriptive\, n
+ ot financial advice.
 URL:https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=
  fr
 CATEGORIES:Elections
@@ -161,10 +161,10 @@ SUMMARY:Mexico federal midterm election (Chamber of Deputies\, 17 governors
  hips)
 DESCRIPTION:Time not set by the source\; listed as an all-day event.\n\nDat
  e and topic only. Official source pending.\n\nNAOS Upcoming: https://hardl
- ypythonnmr.github.io/naos/agenda.html#2027-06-06-mexico-federal-midterm-el
- ection-chamber-of-deput\n\nDescriptive\, not financial advice.
-URL:https://hardlypythonnmr.github.io/naos/agenda.html#2027-06-06-mexico-fe
- deral-midterm-election-chamber-of-deput
+ ypythonnmr.github.io/naos-site/agenda.html#2027-06-06-mexico-federal-midte
+ rm-election-chamber-of-deput\n\nDescriptive\, not financial advice.
+URL:https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-06-06-mexi
+ co-federal-midterm-election-chamber-of-deput
 CATEGORIES:Elections
 LOCATION:Mexico
 TRANSP:TRANSPARENT

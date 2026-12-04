@@ -1,109 +1,443 @@
 {
- "nota": "Copy of the three interactive pages under Experiments (4-dic-2026), English only for now; the Spanish index links to them with hreflang en, as it does for Upcoming. The data they show is imported (data/rituales.json, data/calendario-2027.json, data/retrogrados-2027.json); what has gone out is data/salidas.json. Retrograde readings are copied from n-system almanac-2027/signs/RULES-DETAIL.md §8b (parts 1 and 5, checked in verificador-8b.md and verificador-8b-part5.md).",
- "rituales": {
-  "titulo_pagina": "Rituals explained · NAOS",
-  "descripcion": "165 rituals from 32 traditions and secular practices, filterable by tradition, kind and month. Each one gets a Short and a medium with Cella, the cat of NAOS.",
-  "titulo": "Rituals explained",
-  "deck": "The world's rituals, from Hanukkah and the Sabbath to box breathing, yoga and the recitation of the Quran. Each one gets a Short and a medium, told through its objects and its light, with Cella watching from her window. She does the breathing and the poses with you.",
-  "fecha": "Started 3 Dec 2026",
-  "primero_t": "Out first",
-  "primero_p": "Hanukkah, the Short. It goes out on Friday 4 December at 22:00 UTC, the evening the first candle is lit.",
-  "filtros_t": "Find a ritual",
-  "tradicion": "Tradition",
-  "tipo": "Kind",
-  "mes": "Month",
-  "todas": "All traditions",
-  "todos": "All kinds",
-  "todo_mes": "Any month",
-  "sin_fecha": "No fixed date",
-  "limpiar": "Show all",
-  "mostrando": "Showing {n} of {t}",
-  "vacio": "No ritual matches all three. Try another month or show all.",
-  "tipos": { "dated": "Holy days and festivals", "practice": "Practices, any day" },
-  "familias": {
-   "christianity": "Christianity", "hinduism": "Hinduism", "islam": "Islam", "judaism": "Judaism", "buddhism": "Buddhism",
-   "zoroastrianism": "Zoroastrianism", "taoism": "Taoism and Chinese folk religion", "pagan": "Neo-Pagan (Wheel of the Year)",
-   "sikhism": "Sikhism", "shinto": "Shinto", "bahai": "Bahá'í Faith", "indigenous": "Indigenous Andean and Colombian",
-   "jainism": "Jainism", "secular": "Secular practices and cultures"
+ "nota": "Copy of the three interactive pages under Experiments (4-dic-2026), English (en) and Spanish (es, added 4-dic-2026 on N's pick \"Spanish pages and the link fix\"; Colombian register). The data they show is imported (data/rituales.json, data/calendario-2027.json, data/retrogrados-2027.json); the Spanish of each ritual is data/rituales.es.json and of each calendar label data/calendario-2027.es.json; what has gone out is data/salidas.json. Retrograde readings are copied from n-system almanac-2027/signs/RULES-DETAIL.md §8b (parts 1 and 5, checked in verificador-8b.md and verificador-8b-part5.md); the Spanish is a translation of that checked English.",
+ "en": {
+  "rituales": {
+   "titulo_pagina": "Rituals explained · NAOS",
+   "descripcion": "165 rituals from 32 traditions and secular practices, filterable by tradition, kind and month. Each one gets a Short and a medium with Cella, the cat of NAOS.",
+   "titulo": "Rituals explained",
+   "deck": "The world's rituals, from Hanukkah and the Sabbath to box breathing, yoga and the recitation of the Quran. Each one gets a Short and a medium, told through its objects and its light, with Cella watching from her window. She does the breathing and the poses with you.",
+   "fecha": "Started 3 Dec 2026",
+   "primero_t": "Out first",
+   "primero_p": "Hanukkah, the Short. It goes out on Friday 4 December at 22:00 UTC, the evening the first candle is lit.",
+   "filtros_t": "Find a ritual",
+   "tradicion": "Tradition",
+   "tipo": "Kind",
+   "mes": "Month",
+   "todas": "All traditions",
+   "todos": "All kinds",
+   "todo_mes": "Any month",
+   "sin_fecha": "No fixed date",
+   "limpiar": "Show all",
+   "mostrando": "Showing {n} of {t}",
+   "vacio": "No ritual matches all three. Try another month or show all.",
+   "tipos": {
+    "dated": "Holy days and festivals",
+    "practice": "Practices, any day"
+   },
+   "familias": {
+    "christianity": "Christianity",
+    "hinduism": "Hinduism",
+    "islam": "Islam",
+    "judaism": "Judaism",
+    "buddhism": "Buddhism",
+    "zoroastrianism": "Zoroastrianism",
+    "taoism": "Taoism and Chinese folk religion",
+    "pagan": "Neo-Pagan (Wheel of the Year)",
+    "sikhism": "Sikhism",
+    "shinto": "Shinto",
+    "bahai": "Bahá'í Faith",
+    "indigenous": "Indigenous Andean and Colombian",
+    "jainism": "Jainism",
+    "secular": "Secular practices and cultures"
+   },
+   "pilotos_t": "The first five",
+   "pilotos_p": "The five N picked to start with, in his order.",
+   "practicas_t": "Any day",
+   "practicas_p": "Practices with no date of their own.",
+   "en_produccion": "In production",
+   "salida": "{pieza} out {fecha}",
+   "ver": "Watch on YouTube",
+   "como_t": "How the dates were set",
+   "como": [
+    "Jewish dates: the Hebrew calendar computed and matched to <a href=\"https://www.hebcal.com/\" rel=\"noopener\">Hebcal</a>. Jewish, Islamic and Bahá'í days begin at sundown the evening before the date shown.",
+    "Islamic dates: the Umm al-Qura calendar, with the tentative dates of <a href=\"https://www.timeanddate.com/holidays/\" rel=\"noopener\">timeanddate.com</a>. The sighting of the moon can move a date by a day.",
+    "Hindu dates: <a href=\"https://www.drikpanchang.com/\" rel=\"noopener\">Drik Panchang</a> for New Delhi. Catholic dates: the liturgical calendar of the <a href=\"https://www.usccb.org/\" rel=\"noopener\">USCCB</a>. Orthodox, Chinese and Buddhist dates: timeanddate.com by country. Bahá'í dates: <a href=\"https://www.bahai.org/action/devotional-life/calendar\" rel=\"noopener\">bahai.org</a>.",
+    "Equinoxes and solstices: computed with JPL's DE440s ephemeris.",
+    "Each line here is a plan. Before a piece is voiced, its facts are read again against their sources."
+   ],
+   "regla_t": "What the pictures show",
+   "regla_p": "Objects and light: candles, lamps, bowls, bells, water. No people, no sacred figures and no children, and no scripture drawn as decoration. Cella observes.",
+   "meta": "{n} rituals from {t} traditions and practices · {f} out",
+   "cualquier_dia": "Any day",
+   "piezas": {
+    "Short": "Short"
+   },
+   "sr_ver": "{nombre}, the {pieza}"
   },
-  "pilotos_t": "The first five",
-  "pilotos_p": "The five N picked to start with, in his order.",
-  "practicas_t": "Any day",
-  "practicas_p": "Practices with no date of their own.",
-  "en_produccion": "In production",
-  "salida": "{pieza} out {fecha}",
-  "ver": "Watch on YouTube",
-  "como_t": "How the dates were set",
-  "como": [
-   "Jewish dates: the Hebrew calendar computed and matched to <a href=\"https://www.hebcal.com/\" rel=\"noopener\">Hebcal</a>. Jewish, Islamic and Bahá'í days begin at sundown the evening before the date shown.",
-   "Islamic dates: the Umm al-Qura calendar, with the tentative dates of <a href=\"https://www.timeanddate.com/holidays/\" rel=\"noopener\">timeanddate.com</a>. The sighting of the moon can move a date by a day.",
-   "Hindu dates: <a href=\"https://www.drikpanchang.com/\" rel=\"noopener\">Drik Panchang</a> for New Delhi. Catholic dates: the liturgical calendar of the <a href=\"https://www.usccb.org/\" rel=\"noopener\">USCCB</a>. Orthodox, Chinese and Buddhist dates: timeanddate.com by country. Bahá'í dates: <a href=\"https://www.bahai.org/action/devotional-life/calendar\" rel=\"noopener\">bahai.org</a>.",
-   "Equinoxes and solstices: computed with JPL's DE440s ephemeris.",
-   "Each line here is a plan. Before a piece is voiced, its facts are read again against their sources."
-  ],
-  "regla_t": "What the pictures show",
-  "regla_p": "Objects and light: candles, lamps, bowls, bells, water. No people, no sacred figures and no children, and no scripture drawn as decoration. Cella observes."
+  "calendario": {
+   "titulo_pagina": "The 2027 calendar · NAOS",
+   "descripcion": "Every piece that comes from the NAOS Almanac 2027, month by month: the full year in one video, the Shorts, the mediums, the readings, the month and season pieces.",
+   "titulo": "The 2027 calendar",
+   "deck": "Every piece that comes from the almanac, slot by slot: the full year in one video, a Short every Friday and Sunday before each week, a medium every Wednesday, a full reading each month, and a piece before every month and every season.",
+   "nota": "The first two Shorts have their dates. Every other slot is the plan, and a date can still move. Times are UTC: 23:00 UTC is 18:00 in Medellín.",
+   "meses_t": "Month",
+   "tipos_t": "Kind",
+   "todo": "Everything",
+   "mostrar_todo": "Show every month",
+   "tipos": {
+    "long": [
+     "The long",
+     "The long"
+    ],
+    "short": [
+     "Short",
+     "Shorts"
+    ],
+    "medium": [
+     "Medium, the week",
+     "Mediums, the week"
+    ],
+    "excerpt": [
+     "Medium, a reading",
+     "Mediums, a reading"
+    ],
+    "reading": [
+     "Full reading",
+     "Full readings"
+    ],
+    "month": [
+     "Month piece",
+     "Month pieces"
+    ],
+    "season": [
+     "Season piece",
+     "Season pieces"
+    ]
+   },
+   "plan": "Planned",
+   "salida": "Out {fecha}",
+   "ver": "Watch {nombre}",
+   "astro": "with the detailed astrology layer",
+   "vacio": "Nothing of this kind this month.",
+   "pieza": "piece",
+   "piezas": "pieces",
+   "meta": "{n} slots, {a} to {b} · {f} with a date"
+  },
+  "retrogrados": {
+   "titulo_pagina": "Retrogrades 2027 · NAOS",
+   "descripcion": "Every planetary retrograde that touches 2027, the moment each loop centres on, how far the planet is from us, and how many are retrograde at once. Computed with JPL DE440s.",
+   "titulo": "Retrogrades 2027",
+   "deck": "A retrograde planet seems to move backward because we watch it from a moving Earth, the way a slower car seems to slide back when you pass it. These are the ten retrogrades that touch 2027, the moment each loop centres on, and how far the planet is from us then.",
+   "cielo": "Sky facts are computed with JPL's DE440s ephemeris (skyfield, seen from Earth's centre, tropical zodiac). Dates are Medellín time (UTC-5). The car image is from Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Apparent_retrograde_motion\" rel=\"noopener\">Apparent retrograde motion</a>.",
+   "linea_t": "The year, planet by planet",
+   "linea_p": "Each bar is a retrograde, from the day the planet seems to stop and turn back to the day it turns forward. The dot is the middle of the loop. Tap a bar for its story.",
+   "venus": "Venus has no retrograde in 2027.",
+   "cuenta_t": "How many at once",
+   "cuenta_p": "Planets retrograde each day, Mercury to Pluto, counting a planet on any day it is retrograde for part of it.",
+   "dia_t": "Pick a day",
+   "dia": "{fecha}: {lista}",
+   "ninguno": "no planet is retrograde",
+   "uno": "1 planet is retrograde, {p}",
+   "varios": "{n} planets are retrograde: {p}",
+   "lista_t": "Each retrograde",
+   "lectura": "Our reading of Western astrology",
+   "clima": "None or one retrograde we read as a season that leans to starting; two or three, a mix; four or more, a season that leans to review.",
+   "medio": {
+    "inferior conjunction": "On {fecha} {p} passes between Earth and the Sun, {d} away. Before that it was an evening star; after it, it rises before dawn.",
+    "opposition": "On {fecha} Earth sits right between the Sun and {p}, {d} away. {p} rises at sunset, stays up all night and looks its brightest of the year.",
+    "Uranus": "On {fecha} Earth overtakes Uranus, {d} away. It's faint: binoculars find it, and only very dark skies show it to the naked eye.",
+    "Neptune": "On {fecha} Earth overtakes Neptune, {d} away. It's too faint for the eye: binoculars at best, a telescope is better.",
+    "Pluto": "On {fecha} Earth overtakes Pluto, {d} away. It's tiny and faint: only a large telescope shows it."
+   },
+   "planetas": {
+    "Mercury": {
+     "dicen": "“Mercury retrograde” is the one everyone knows. People say messages cross, plans and trips run late, devices glitch, and old friends turn up out of the blue.",
+     "porque": "A messenger walking backward, and a trickster at that: in our reading, that fits words and roads getting mixed up."
+    },
+    "Mars": {
+     "dicen": "People say effort stalls, plans stop and start, and old arguments come back up.",
+     "porque": "A warrior marching backward: we read it as drive that stalls. Mars also guarded the crops, and in our reading that suits tending what's already planted."
+    },
+    "Jupiter": {
+     "dicen": "People say growth slows down and turns inward for a while.",
+     "porque": "The king of the sky draws his gaze back in, and we read it as growth that looks inward before it reaches out again."
+    },
+    "Saturn": {
+     "dicen": "People say plans go back to the drawing board and old work asks to be checked.",
+     "porque": "The god with Father Time's sickle turns back, and we read it as time sending you back to check the work."
+    },
+    "Uranus": {
+     "dicen": "People say gadgets and power lines act up, and sudden urges to break free come and go.",
+     "porque": "Astrology made the sky father the planet of sudden change, so when it seems to turn back, in our reading, that fits sudden glitches."
+    },
+    "Neptune": {
+     "dicen": "People say the world feels hazy and they want to retreat from it for a while.",
+     "porque": "The sea god's water blurs the edges of things, and we read the retrograde as a hazy, inward stretch."
+    },
+    "Pluto": {
+     "dicen": "People say the pressure eases and it becomes a time for digging inward.",
+     "porque": "Pluto kept what lies under the ground, and we read the retrograde as a time for digging."
+    }
+   },
+   "fuentes": "Planet figures and rulerships from Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Planets_in_astrology\" rel=\"noopener\">Planets in astrology</a>. The reputations are what people say, in our words; none of it is advice.",
+   "dt_retro": "Turns back",
+   "dt_directo": "Turns forward",
+   "dt_medio": "Middle of the loop",
+   "dt_largo": "Length",
+   "dias": "{n} days",
+   "oposicion": "Opposition",
+   "conjuncion": "Inferior conjunction",
+   "en": "{fecha}, at {grado} {signo}",
+   "cruza": "It turns back in {a} and backs into {b}.",
+   "queda": "The whole loop stays in {a}.",
+   "sin": "none in 2027",
+   "sr_barra": "{p}, retrograde {a} to {b}",
+   "millones": "{n} million km",
+   "milmillones": "{n} billion km",
+   "num": [
+    "none",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight"
+   ],
+   "ninguno_res": "None from {r}.",
+   "pico_res": "{N}, the most of the year, from {r}: {lista}.",
+   "y_desde": " and from ",
+   "marca": "{N}, {r}"
+  },
+  "comun": {
+   "saltar": "Skip to the content",
+   "experimentos": "Experiments",
+   "almanaque": "Almanac 2027",
+   "volver_exp": "Back to Experiments",
+   "volver_alm": "Back to the almanac"
+  }
  },
- "calendario": {
-  "titulo_pagina": "The 2027 calendar · NAOS",
-  "descripcion": "Every piece that comes from the NAOS Almanac 2027, month by month: the full year in one video, the Shorts, the mediums, the readings, the month and season pieces.",
-  "titulo": "The 2027 calendar",
-  "deck": "Every piece that comes from the almanac, slot by slot: the full year in one video, a Short every Friday and Sunday before each week, a medium every Wednesday, a full reading each month, and a piece before every month and every season.",
-  "nota": "The first two Shorts have their dates. Every other slot is the plan, and a date can still move. Times are UTC: 23:00 UTC is 18:00 in Medellín.",
-  "meses_t": "Month",
-  "tipos_t": "Kind",
-  "todo": "Everything",
-  "mostrar_todo": "Show every month",
-  "tipos": {
-   "long": ["The long", "The long"],
-   "short": ["Short", "Shorts"],
-   "medium": ["Medium, the week", "Mediums, the week"],
-   "excerpt": ["Medium, a reading", "Mediums, a reading"],
-   "reading": ["Full reading", "Full readings"],
-   "month": ["Month piece", "Month pieces"],
-   "season": ["Season piece", "Season pieces"]
+ "es": {
+  "comun": {
+   "saltar": "Ir al contenido",
+   "experimentos": "Experimentos",
+   "almanaque": "Almanaque 2027",
+   "volver_exp": "Volver a Experimentos",
+   "volver_alm": "Volver al almanaque"
   },
-  "plan": "Planned",
-  "salida": "Out {fecha}",
-  "ver": "Watch {nombre}",
-  "astro": "with the detailed astrology layer",
-  "vacio": "Nothing of this kind this month."
- },
- "retrogrados": {
-  "titulo_pagina": "Retrogrades 2027 · NAOS",
-  "descripcion": "Every planetary retrograde that touches 2027, the moment each loop centres on, how far the planet is from us, and how many are retrograde at once. Computed with JPL DE440s.",
-  "titulo": "Retrogrades 2027",
-  "deck": "A retrograde planet seems to move backward because we watch it from a moving Earth, the way a slower car seems to slide back when you pass it. These are the ten retrogrades that touch 2027, the moment each loop centres on, and how far the planet is from us then.",
-  "cielo": "Sky facts are computed with JPL's DE440s ephemeris (skyfield, seen from Earth's centre, tropical zodiac). Dates are Medellín time (UTC-5). The car image is from Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Apparent_retrograde_motion\" rel=\"noopener\">Apparent retrograde motion</a>.",
-  "linea_t": "The year, planet by planet",
-  "linea_p": "Each bar is a retrograde, from the day the planet seems to stop and turn back to the day it turns forward. The dot is the middle of the loop. Tap a bar for its story.",
-  "venus": "Venus has no retrograde in 2027.",
-  "cuenta_t": "How many at once",
-  "cuenta_p": "Planets retrograde each day, Mercury to Pluto, counting a planet on any day it is retrograde for part of it.",
-  "dia_t": "Pick a day",
-  "dia": "{fecha}: {lista}",
-  "ninguno": "no planet is retrograde",
-  "uno": "1 planet is retrograde, {p}",
-  "varios": "{n} planets are retrograde: {p}",
-  "lista_t": "Each retrograde",
-  "lectura": "Our reading of Western astrology",
-  "clima": "None or one retrograde we read as a season that leans to starting; two or three, a mix; four or more, a season that leans to review.",
-  "medio": {
-   "inferior conjunction": "On {fecha} {p} passes between Earth and the Sun, {d} away. Before that it was an evening star; after it, it rises before dawn.",
-   "opposition": "On {fecha} Earth sits right between the Sun and {p}, {d} away. {p} rises at sunset, stays up all night and looks its brightest of the year.",
-   "Uranus": "On {fecha} Earth overtakes Uranus, {d} away. It's faint: binoculars find it, and only very dark skies show it to the naked eye.",
-   "Neptune": "On {fecha} Earth overtakes Neptune, {d} away. It's too faint for the eye: binoculars at best, a telescope is better.",
-   "Pluto": "On {fecha} Earth overtakes Pluto, {d} away. It's tiny and faint: only a large telescope shows it."
+  "rituales": {
+   "titulo_pagina": "Rituales explicados · NAOS",
+   "descripcion": "165 rituales de 32 tradiciones y prácticas laicas, para filtrar por tradición, tipo y mes. Cada uno tiene un short y un video medio con Cella, la gata de NAOS.",
+   "titulo": "Rituales explicados",
+   "deck": "Los rituales del mundo, de Janucá y el shabat a la respiración cuadrada, el yoga y la recitación del Corán. Cada uno tiene su short y su video medio, contado con sus objetos y su luz, con Cella mirando desde la ventana. Ella hace contigo las respiraciones y las posturas.",
+   "fecha": "Arrancó el 3 de diciembre de 2026",
+   "primero_t": "El primero en salir",
+   "primero_p": "Janucá, el short. Sale el viernes 4 de diciembre a las 22:00 UTC (5:00 p. m. en Medellín), la noche en que se prende la primera vela.",
+   "filtros_t": "Busca un ritual",
+   "tradicion": "Tradición",
+   "tipo": "Tipo",
+   "mes": "Mes",
+   "todas": "Todas las tradiciones",
+   "todos": "Todos los tipos",
+   "todo_mes": "Cualquier mes",
+   "sin_fecha": "Sin fecha fija",
+   "limpiar": "Ver todos",
+   "mostrando": "Mostrando {n} de {t}",
+   "vacio": "Ningún ritual cumple con las tres cosas. Prueba con otro mes o mira todos.",
+   "tipos": {
+    "dated": "Días santos y fiestas",
+    "practice": "Prácticas de cualquier día"
+   },
+   "familias": {
+    "christianity": "Cristianismo",
+    "hinduism": "Hinduismo",
+    "islam": "Islam",
+    "judaism": "Judaísmo",
+    "buddhism": "Budismo",
+    "zoroastrianism": "Zoroastrismo",
+    "taoism": "Taoísmo y religión popular china",
+    "pagan": "Neopaganismo (la Rueda del Año)",
+    "sikhism": "Sijismo",
+    "shinto": "Sintoísmo",
+    "bahai": "Fe bahá'í",
+    "indigenous": "Pueblos indígenas andinos y colombianos",
+    "jainism": "Jainismo",
+    "secular": "Prácticas y culturas laicas"
+   },
+   "pilotos_t": "Los primeros cinco",
+   "pilotos_p": "Los cinco que N escogió para arrancar, en su orden.",
+   "practicas_t": "Cualquier día",
+   "practicas_p": "Prácticas que no tienen fecha propia.",
+   "en_produccion": "En producción",
+   "salida": "En YouTube desde el {fecha}: {pieza}",
+   "ver": "Ver en YouTube",
+   "como_t": "Cómo se pusieron las fechas",
+   "como": [
+    "Fechas judías: el calendario hebreo calculado y cotejado con <a href=\"https://www.hebcal.com/\" rel=\"noopener\" hreflang=\"en\">Hebcal</a>. Los días judíos, islámicos y bahá'ís empiezan al atardecer de la víspera de la fecha que se muestra.",
+    "Fechas islámicas: el calendario Umm al-Qura, con las fechas tentativas de <a href=\"https://www.timeanddate.com/holidays/\" rel=\"noopener\" hreflang=\"en\">timeanddate.com</a>. El avistamiento de la luna puede correr una fecha un día.",
+    "Fechas hindúes: <a href=\"https://www.drikpanchang.com/\" rel=\"noopener\" hreflang=\"en\">Drik Panchang</a> para Nueva Delhi. Fechas católicas: el calendario litúrgico de la <a href=\"https://www.usccb.org/\" rel=\"noopener\" hreflang=\"en\">USCCB</a>. Fechas ortodoxas, chinas y budistas: timeanddate.com por país. Fechas bahá'ís: <a href=\"https://www.bahai.org/action/devotional-life/calendar\" rel=\"noopener\" hreflang=\"en\">bahai.org</a>.",
+    "Equinoccios y solsticios: calculados con la efeméride DE440s del JPL.",
+    "Cada línea de esta lista es un plan. Antes de grabar la voz de una pieza, sus datos se vuelven a leer contra sus fuentes."
+   ],
+   "regla_t": "Lo que muestran los dibujos",
+   "regla_p": "Objetos y luz: velas, lámparas, cuencos, campanas, agua. Sin personas, sin figuras sagradas, sin niños y sin escrituras puestas de adorno. Cella observa.",
+   "meta": "{n} rituales de {t} tradiciones y prácticas · {f} ya en YouTube",
+   "cualquier_dia": "Cualquier día",
+   "piezas": {
+    "Short": "el short"
+   },
+   "sr_ver": "{nombre}, {pieza}"
   },
-  "planetas": {
-   "Mercury": { "dicen": "“Mercury retrograde” is the one everyone knows. People say messages cross, plans and trips run late, devices glitch, and old friends turn up out of the blue.", "porque": "A messenger walking backward, and a trickster at that: in our reading, that fits words and roads getting mixed up." },
-   "Mars": { "dicen": "People say effort stalls, plans stop and start, and old arguments come back up.", "porque": "A warrior marching backward: we read it as drive that stalls. Mars also guarded the crops, and in our reading that suits tending what's already planted." },
-   "Jupiter": { "dicen": "People say growth slows down and turns inward for a while.", "porque": "The king of the sky draws his gaze back in, and we read it as growth that looks inward before it reaches out again." },
-   "Saturn": { "dicen": "People say plans go back to the drawing board and old work asks to be checked.", "porque": "The god with Father Time's sickle turns back, and we read it as time sending you back to check the work." },
-   "Uranus": { "dicen": "People say gadgets and power lines act up, and sudden urges to break free come and go.", "porque": "Astrology made the sky father the planet of sudden change, so when it seems to turn back, in our reading, that fits sudden glitches." },
-   "Neptune": { "dicen": "People say the world feels hazy and they want to retreat from it for a while.", "porque": "The sea god's water blurs the edges of things, and we read the retrograde as a hazy, inward stretch." },
-   "Pluto": { "dicen": "People say the pressure eases and it becomes a time for digging inward.", "porque": "Pluto kept what lies under the ground, and we read the retrograde as a time for digging." }
+  "calendario": {
+   "titulo_pagina": "El calendario 2027 · NAOS",
+   "descripcion": "Cada pieza que sale del Almanaque NAOS 2027, mes a mes: el año completo en un video, los shorts, los videos medios, las lecturas y las piezas de cada mes y cada estación.",
+   "titulo": "El calendario 2027",
+   "deck": "Cada pieza que sale del almanaque, fecha por fecha: el año completo en un solo video, un short cada viernes y cada domingo antes de su semana, un video medio cada miércoles, una lectura completa cada mes y una pieza antes de cada mes y de cada estación.",
+   "nota": "Los dos primeros shorts ya tienen fecha. Todo lo demás es el plan, y una fecha todavía se puede correr. Las horas van en UTC: las 23:00 UTC son las 6:00 p. m. en Medellín.",
+   "meses_t": "Mes",
+   "tipos_t": "Tipo",
+   "todo": "Todo",
+   "mostrar_todo": "Ver todos los meses",
+   "tipos": {
+    "long": [
+     "El largo",
+     "El largo"
+    ],
+    "short": [
+     "Short",
+     "Shorts"
+    ],
+    "medium": [
+     "Medio, la semana",
+     "Medios, la semana"
+    ],
+    "excerpt": [
+     "Medio, una lectura",
+     "Medios, una lectura"
+    ],
+    "reading": [
+     "Lectura completa",
+     "Lecturas completas"
+    ],
+    "month": [
+     "Pieza del mes",
+     "Piezas del mes"
+    ],
+    "season": [
+     "Pieza de la estación",
+     "Piezas de la estación"
+    ]
+   },
+   "plan": "Planeado",
+   "salida": "En YouTube el {fecha}",
+   "ver": "Ver {nombre}",
+   "astro": "con la capa de astrología detallada",
+   "vacio": "Nada de este tipo en este mes.",
+   "pieza": "pieza",
+   "piezas": "piezas",
+   "meta": "{n} piezas en el plan, del {a} al {b} · {f} con fecha"
   },
-  "fuentes": "Planet figures and rulerships from Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Planets_in_astrology\" rel=\"noopener\">Planets in astrology</a>. The reputations are what people say, in our words; none of it is advice."
+  "retrogrados": {
+   "titulo_pagina": "Retrógrados 2027 · NAOS",
+   "descripcion": "Cada retrógrado planetario que toca 2027, el momento en que se centra cada bucle, qué tan lejos está el planeta y cuántos van en reversa al mismo tiempo. Calculado con JPL DE440s.",
+   "titulo": "Retrógrados 2027",
+   "deck": "Un planeta retrógrado parece ir para atrás porque lo miramos desde una Tierra que también se mueve, como cuando adelantas un carro más lento en la autopista y parece que se fuera en reversa. Estos son los diez retrógrados que tocan 2027, el momento en que se centra cada bucle y qué tan lejos está el planeta en ese momento.",
+   "cielo": "Los datos del cielo se calculan con la efeméride DE440s del JPL (skyfield, vistos desde el centro de la Tierra, zodiaco tropical). Las fechas van en hora de Medellín (UTC-5). La imagen del carro es de Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Apparent_retrograde_motion\" rel=\"noopener\" hreflang=\"en\">Apparent retrograde motion</a>.",
+   "linea_t": "El año, planeta por planeta",
+   "linea_p": "Cada barra es un retrógrado, desde el día en que el planeta parece frenar y devolverse hasta el día en que vuelve a avanzar. El punto es la mitad del bucle. Toca una barra para ver su historia.",
+   "venus": "Venus no tiene retrógrado en 2027.",
+   "cuenta_t": "Cuántos al mismo tiempo",
+   "cuenta_p": "Planetas retrógrados cada día, de Mercurio a Plutón, contando un planeta en cualquier día en que esté retrógrado aunque sea un rato.",
+   "dia_t": "Escoge un día",
+   "dia": "{fecha}: {lista}",
+   "ninguno": "ningún planeta está retrógrado",
+   "uno": "1 planeta está retrógrado, {p}",
+   "varios": "{n} planetas están retrógrados: {p}",
+   "lista_t": "Cada retrógrado",
+   "lectura": "Nuestra lectura de la astrología occidental",
+   "clima": "Ninguno o un solo retrógrado lo leemos como una temporada que se inclina a arrancar cosas; dos o tres, una mezcla; cuatro o más, una temporada que se inclina a revisar.",
+   "medio": {
+    "inferior conjunction": "El {fecha}, {p} pasa entre la Tierra y el Sol, a {d}. Antes de eso era lucero de la tarde; después sale antes del amanecer.",
+    "opposition": "El {fecha}, la Tierra queda justo entre el Sol y {p}, a {d}. {p} sale al atardecer, se queda toda la noche y se ve más brillante que en el resto del año.",
+    "Uranus": "El {fecha}, la Tierra adelanta a Urano, a {d}. Es tenue: con binoculares se encuentra, y a simple vista solo se ve con cielos muy oscuros.",
+    "Neptune": "El {fecha}, la Tierra adelanta a Neptuno, a {d}. Es demasiado tenue para el ojo: binoculares en el mejor de los casos, y mejor un telescopio.",
+    "Pluto": "El {fecha}, la Tierra adelanta a Plutón, a {d}. Es chiquito y tenue: solo lo muestra un telescopio grande."
+   },
+   "planetas": {
+    "Mercury": {
+     "dicen": "“Mercurio retrógrado” es el que todo el mundo conoce. La gente dice que los mensajes se cruzan, los planes y los viajes se atrasan, los aparatos fallan y aparecen amigos viejos de la nada.",
+     "porque": "Un mensajero que camina para atrás, y encima tramposo: en nuestra lectura, eso cuadra con palabras y caminos que se enredan."
+    },
+    "Mars": {
+     "dicen": "La gente dice que el esfuerzo se estanca, los planes arrancan y frenan, y vuelven a salir peleas viejas.",
+     "porque": "Un guerrero que marcha para atrás: lo leemos como empuje que se estanca. Marte también cuidaba las cosechas, y en nuestra lectura eso va con cuidar lo que ya está sembrado."
+    },
+    "Jupiter": {
+     "dicen": "La gente dice que el crecimiento se frena y se vuelve hacia adentro por un tiempo.",
+     "porque": "El rey del cielo recoge la mirada, y lo leemos como un crecimiento que mira hacia adentro antes de volver a salir."
+    },
+    "Saturn": {
+     "dicen": "La gente dice que los planes vuelven a la mesa de dibujo y el trabajo viejo pide revisión.",
+     "porque": "El dios con la hoz del Padre Tiempo se devuelve, y lo leemos como el tiempo mandándote a revisar el trabajo."
+    },
+    "Uranus": {
+     "dicen": "La gente dice que los aparatos y la luz fallan, y que van y vienen ganas repentinas de soltarse.",
+     "porque": "La astrología hizo del padre cielo el planeta del cambio repentino, así que cuando parece devolverse, en nuestra lectura, eso cuadra con fallas de un momento a otro."
+    },
+    "Neptune": {
+     "dicen": "La gente dice que el mundo se siente brumoso y que dan ganas de apartarse un rato.",
+     "porque": "El agua del dios del mar desdibuja los bordes de las cosas, y leemos el retrógrado como un tramo brumoso, hacia adentro."
+    },
+    "Pluto": {
+     "dicen": "La gente dice que la presión afloja y que es un tiempo para escarbar hacia adentro.",
+     "porque": "Plutón guardaba lo que hay bajo tierra, y leemos el retrógrado como un tiempo para escarbar."
+    }
+   },
+   "fuentes": "Figuras y regencias de los planetas, de Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Planets_in_astrology\" rel=\"noopener\" hreflang=\"en\">Planets in astrology</a>. Las famas son lo que dice la gente, en nuestras palabras; nada de esto es un consejo.",
+   "dt_retro": "Se devuelve",
+   "dt_directo": "Vuelve a avanzar",
+   "dt_medio": "Mitad del bucle",
+   "dt_largo": "Duración",
+   "dias": "{n} días",
+   "oposicion": "Oposición",
+   "conjuncion": "Conjunción inferior",
+   "en": "{fecha}, a {grado} de {signo}",
+   "cruza": "Se devuelve en {a} y retrocede hasta {b}.",
+   "queda": "Todo el bucle se queda en {a}.",
+   "sin": "ninguno en 2027",
+   "sr_barra": "{p}, retrógrado del {a} al {b}",
+   "millones": "{n} millones de km",
+   "milmillones": "{n} mil millones de km",
+   "num": [
+    "ninguno",
+    "uno",
+    "dos",
+    "tres",
+    "cuatro",
+    "cinco",
+    "seis",
+    "siete",
+    "ocho"
+   ],
+   "ninguno_res": "Ninguno del {r}.",
+   "pico_res": "{N}, el máximo del año, del {r}: {lista}.",
+   "y_desde": " y del ",
+   "marca": "{N}, {r}",
+   "nombres": {
+    "Mercury": "Mercurio",
+    "Venus": "Venus",
+    "Mars": "Marte",
+    "Jupiter": "Júpiter",
+    "Saturn": "Saturno",
+    "Uranus": "Urano",
+    "Neptune": "Neptuno",
+    "Pluto": "Plutón"
+   },
+   "signos": {
+    "Aries": "Aries",
+    "Taurus": "Tauro",
+    "Gemini": "Géminis",
+    "Cancer": "Cáncer",
+    "Leo": "Leo",
+    "Virgo": "Virgo",
+    "Libra": "Libra",
+    "Scorpio": "Escorpio",
+    "Sagittarius": "Sagitario",
+    "Capricorn": "Capricornio",
+    "Aquarius": "Acuario",
+    "Pisces": "Piscis"
+   }
+  }
  }
 }

@@ -27,9 +27,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { importar, cuerpoTema } from "./cuerpo-temas.mjs";
+import { BASE } from "./sitio.mjs";
 
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const BASE = "https://hardlypythonnmr.github.io/naos/";
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3);
 const leerJSON = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -694,7 +694,7 @@ export function construirTemas({ silencio = false } = {}) {
     if (dir !== "es" || !fs.existsSync(path.join(V, "es"))) { fs.rmSync(path.join(V, dir), { recursive: true, force: true }); continue; }
     for (const n of fs.readdirSync(path.join(V, "es"))) if (n !== "experimentos") fs.rmSync(path.join(V, "es", n), { recursive: true, force: true });
   }
-  const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/", "experimentos/rituals/", "experimentos/almanac-2027/calendar/", "experimentos/almanac-2027/retrogrades/"];
+  const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/", "experimentos/rituals/", "experimentos/almanac-2027/calendar/", "experimentos/almanac-2027/retrogrades/", "es/experimentos/rituals/", "es/experimentos/almanac-2027/calendar/", "es/experimentos/almanac-2027/retrogrades/"];
   for (const L of [ED.en, ED.es]) {
     if (L.lang === "es") {
       if (portadaEsTxt == null) throw new Error("falta es/index.html: correr taller/build.py --sitio v3 (D-284)");
