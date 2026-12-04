@@ -689,10 +689,12 @@ export function construirTemas({ silencio = false } = {}) {
   // lo generado antes y que ya no existe se borra (solo dentro de temas/, es/ y s/, que son de este script)
   // es/index.html ya no se genera aquí (D-284): lo escribe taller/build.py --sitio de la misma fuente que index.html; se conserva tal cual
   const portadaEs = path.join(V, "es/index.html"), portadaEsTxt = fs.existsSync(portadaEs) ? fs.readFileSync(portadaEs, "utf8") : null;
-  // es/experimentos/ (la sección Experimentos, 3-dic-2026) es de scripts/construir-experimentos.mjs: se conserva
+  // es/experimentos/ (la sección Experimentos, 3-dic-2026) es de scripts/construir-experimentos.mjs y es/invita/ (las invitaciones
+  // vivas, D-317) de scripts/construir-invita.mjs: se conservan
+  const ajenos = new Set(["experimentos", "invita"]);
   for (const dir of ["temas", "es", "s"]) {
     if (dir !== "es" || !fs.existsSync(path.join(V, "es"))) { fs.rmSync(path.join(V, dir), { recursive: true, force: true }); continue; }
-    for (const n of fs.readdirSync(path.join(V, "es"))) if (n !== "experimentos") fs.rmSync(path.join(V, "es", n), { recursive: true, force: true });
+    for (const n of fs.readdirSync(path.join(V, "es"))) if (!ajenos.has(n)) fs.rmSync(path.join(V, "es", n), { recursive: true, force: true });
   }
   const urls = ["", "agenda.html", "experimentos/", "experimentos/almanac-2027/", "es/experimentos/", "es/experimentos/almanac-2027/", "experimentos/rituals/", "experimentos/almanac-2027/calendar/", "experimentos/almanac-2027/retrogrades/", "es/experimentos/rituals/", "es/experimentos/almanac-2027/calendar/", "es/experimentos/almanac-2027/retrogrades/"];
   for (const L of [ED.en, ED.es]) {
