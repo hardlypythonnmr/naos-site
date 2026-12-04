@@ -19,9 +19,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 12:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-03-18
- -bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not finan
- cial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 03-18-bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not 
+ financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom

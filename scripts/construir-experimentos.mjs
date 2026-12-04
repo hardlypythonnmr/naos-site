@@ -14,9 +14,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { vistas, RUTAS_VISTAS } from "./vistas-experimentos.mjs";
+import { BASE } from "./sitio.mjs";
 
 const V = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const BASE = "https://hardlypythonnmr.github.io/naos/";
 const D = JSON.parse(fs.readFileSync(path.join(V, "data/experimentos.json"), "utf8"));
 // N, 3-dic-2026: approved pieces show only after they go out ("After they go out"). Set estado to "live" when published, then rebuild.
 for (const c of D.capitulos) c.piezas = c.piezas.filter((p) => p.estado !== "approved");
@@ -209,7 +209,7 @@ ${tarjetas}
 </ul>
 </section>
 <section class="x-sec" aria-labelledby="salen-h"><h2 id="salen-h">${A.salen_t}</h2><p>${esc(A.salen_p)}</p>
-<p class="x-enlaces">${Object.values(SAL.calendario).map((x, i) => `<a href="${esc(x.url)}" rel="noopener">${esc(A.salen_short[i].replace("{fecha}", fecha(x.sale_utc.slice(0, 10), L).replace(/ (de )?\d{4}$/, "")))}</a>`).join("")}<a href="${ir(desde, "experimentos/almanac-2027/calendar/")}"${L === "es" ? ' hreflang="en"' : ""}>${A.salen_cal}</a><a href="${ir(desde, "experimentos/almanac-2027/retrogrades/")}"${L === "es" ? ' hreflang="en"' : ""}>${A.salen_ret}</a></p>
+<p class="x-enlaces">${Object.values(SAL.calendario).map((x, i) => `<a href="${esc(x.url)}" rel="noopener">${esc(A.salen_short[i].replace("{fecha}", fecha(x.sale_utc.slice(0, 10), L).replace(/ (de )?\d{4}$/, "")))}</a>`).join("")}<a href="${ir(desde, (L === "es" ? "es/" : "") + "experimentos/almanac-2027/calendar/")}">${A.salen_cal}</a><a href="${ir(desde, (L === "es" ? "es/" : "") + "experimentos/almanac-2027/retrogrades/")}">${A.salen_ret}</a></p>
 </section>
 <section class="x-sec" aria-labelledby="seq-h"><h2 id="seq-h">${A.secuencia_t}</h2><p>${esc(A.secuencia_p)}</p>
 <figure class="x-media"><div class="x-marco" style="--ar:960 / 540">${video(desde, { src: "assets/experimentos/almanaque/seq-W01-W02.mp4", poster: "assets/experimentos/almanaque/card-2027-W01.webp", ancho: 960, alto: 540, pixel: true }, L, "seq", " data-bucle muted loop")}</div></figure>

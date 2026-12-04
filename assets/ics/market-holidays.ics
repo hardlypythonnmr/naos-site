@@ -18,9 +18,9 @@ SUMMARY:NYSE and Nasdaq closed: Thanksgiving
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026
- -11-26-nyse-and-nasdaq-closed-thanksgiving\n\nDescriptive\, not financial 
- advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2026-11-26-nyse-and-nasdaq-closed-thanksgiving\n\nDescriptive\, not finan
+ cial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -41,9 +41,9 @@ SUMMARY:NYSE early close 13:00 ET (day after Thanksgiving\, Black Friday)
 DESCRIPTION:Half-day session\; retail spending reads start with Black Frida
  y.\n\nTime: 18:00 UTC\, 13:00 America/New_York.\n\nSource: NYSE\, holidays
   and trading hours. https://www.nyse.com/markets/hours-calendars\n\nNAOS U
- pcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-11-27-nys
- e-early-close-13-00-et-day-after-thanksgiving\n\nDescriptive\, not financi
- al advice.
+ pcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-11-2
+ 7-nyse-early-close-13-00-et-day-after-thanksgiving\n\nDescriptive\, not fi
+ nancial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -65,8 +65,8 @@ SUMMARY:NYSE early close 13:00 ET (Christmas Eve)
 DESCRIPTION:Half-day session before Christmas.\n\nTime: 18:00 UTC\, 13:00 A
  merica/New_York.\n\nSource: NYSE\, holidays and trading hours. https://www
  .nyse.com/markets/hours-calendars\n\nNAOS Upcoming: https://hardlypythonnm
- r.github.io/naos/agenda.html#2026-12-24-nyse-early-close-13-00-et-christma
- s-eve\n\nDescriptive\, not financial advice.
+ r.github.io/naos-site/agenda.html#2026-12-24-nyse-early-close-13-00-et-chr
+ istmas-eve\n\nDescriptive\, not financial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -88,9 +88,9 @@ SUMMARY:NYSE and Nasdaq closed: Christmas Day
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026
- -12-25-nyse-and-nasdaq-closed-christmas-day\n\nDescriptive\, not financial
-  advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2026-12-25-nyse-and-nasdaq-closed-christmas-day\n\nDescriptive\, not fina
+ ncial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -114,8 +114,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2026-12-25-london-stock-exchange-closed-christm
- as-day\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2026-12-25-london-stock-exchange-closed-ch
+ ristmas-day\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -139,8 +139,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2026-12-28-london-stock-exchange-closed-boxing-
- day-substitu\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2026-12-28-london-stock-exchange-closed-bo
+ xing-day-substitu\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -162,9 +162,9 @@ SUMMARY:Japan Exchange Group closed for year end (31 Dec to 3 Jan)
 DESCRIPTION:Tokyo shut over New Year\; yen liquidity thins.\n\nTime not set
   by the source\; listed as an all-day event.\n\nSource: JPX\, market holid
  ays 2026 and 2027. https://www.jpx.co.jp/english/corporate/about-jpx/calen
- dar/index.html\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/ag
- enda.html#2026-12-31-japan-exchange-group-closed-for-year-end-31-dec\n\nDe
- scriptive\, not financial advice.
+ dar/index.html\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-si
+ te/agenda.html#2026-12-31-japan-exchange-group-closed-for-year-end-31-dec\
+ n\nDescriptive\, not financial advice.
 URL:https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html
 CATEGORIES:Market holidays
 LOCATION:Japan
@@ -186,9 +186,9 @@ SUMMARY:NYSE and Nasdaq closed: New Year's Day
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -01-01-nyse-and-nasdaq-closed-new-year-s-day\n\nDescriptive\, not financia
- l advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-01-01-nyse-and-nasdaq-closed-new-year-s-day\n\nDescriptive\, not fin
+ ancial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -212,8 +212,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-01-01-london-stock-exchange-closed-new-yea
- r-s-day\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-01-01-london-stock-exchange-closed-ne
+ w-year-s-day\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -235,9 +235,9 @@ SUMMARY:NYSE and Nasdaq closed: Martin Luther King Jr. Day
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -01-18-nyse-and-nasdaq-closed-martin-luther-king-jr-day\n\nDescriptive\, n
- ot financial advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-01-18-nyse-and-nasdaq-closed-martin-luther-king-jr-day\n\nDescriptiv
+ e\, not financial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -259,9 +259,9 @@ SUMMARY:NYSE and Nasdaq closed: Washington's Birthday
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -02-15-nyse-and-nasdaq-closed-washington-s-birthday\n\nDescriptive\, not f
- inancial advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-02-15-nyse-and-nasdaq-closed-washington-s-birthday\n\nDescriptive\, 
+ not financial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -283,9 +283,9 @@ SUMMARY:NYSE and Nasdaq closed: Good Friday
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -03-26-nyse-and-nasdaq-closed-good-friday\n\nDescriptive\, not financial a
- dvice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-03-26-nyse-and-nasdaq-closed-good-friday\n\nDescriptive\, not financ
+ ial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -309,8 +309,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-03-26-london-stock-exchange-closed-good-fr
- iday\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-03-26-london-stock-exchange-closed-go
+ od-friday\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -334,8 +334,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-03-29-london-stock-exchange-closed-easter-
- monday\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-03-29-london-stock-exchange-closed-ea
+ ster-monday\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -359,8 +359,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-05-03-london-stock-exchange-closed-early-m
- ay-bank-holi\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-05-03-london-stock-exchange-closed-ea
+ rly-may-bank-holi\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -382,9 +382,9 @@ SUMMARY:NYSE and Nasdaq closed: Memorial Day
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -05-31-nyse-and-nasdaq-closed-memorial-day\n\nDescriptive\, not financial 
- advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-05-31-nyse-and-nasdaq-closed-memorial-day\n\nDescriptive\, not finan
+ cial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -408,8 +408,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-05-31-london-stock-exchange-closed-spring-
- bank-holiday\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-05-31-london-stock-exchange-closed-sp
+ ring-bank-holiday\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -431,9 +431,9 @@ SUMMARY:NYSE and Nasdaq closed: Juneteenth (observed)
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -06-18-nyse-and-nasdaq-closed-juneteenth-observed\n\nDescriptive\, not fin
- ancial advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-06-18-nyse-and-nasdaq-closed-juneteenth-observed\n\nDescriptive\, no
+ t financial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -455,9 +455,9 @@ SUMMARY:NYSE and Nasdaq closed: Independence Day (observed)
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -07-05-nyse-and-nasdaq-closed-independence-day-observed\n\nDescriptive\, n
- ot financial advice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-07-05-nyse-and-nasdaq-closed-independence-day-observed\n\nDescriptiv
+ e\, not financial advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States
@@ -481,8 +481,8 @@ DESCRIPTION:UK markets shut\; thinner European liquidity.\n\nTime not set b
  and and Wales bank holidays\; its own business-days page did not render fo
  r automated access.\n\nSource: GOV.UK\, England and Wales bank holidays. h
  ttps://www.gov.uk/bank-holidays\n\nNAOS Upcoming: https://hardlypythonnmr.
- github.io/naos/agenda.html#2027-08-30-london-stock-exchange-closed-summer-
- bank-holiday\n\nDescriptive\, not financial advice.
+ github.io/naos-site/agenda.html#2027-08-30-london-stock-exchange-closed-su
+ mmer-bank-holiday\n\nDescriptive\, not financial advice.
 URL:https://www.gov.uk/bank-holidays
 CATEGORIES:Market holidays
 LOCATION:United Kingdom
@@ -504,9 +504,9 @@ SUMMARY:NYSE and Nasdaq closed: Labor Day
 DESCRIPTION:US cash markets shut\; thin global liquidity.\n\nTime not set b
  y the source\; listed as an all-day event.\n\nSource: NYSE\, holidays and 
  trading hours (2026 to 2028). https://www.nyse.com/markets/hours-calendars
- \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027
- -09-06-nyse-and-nasdaq-closed-labor-day\n\nDescriptive\, not financial adv
- ice.
+ \n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html
+ #2027-09-06-nyse-and-nasdaq-closed-labor-day\n\nDescriptive\, not financia
+ l advice.
 URL:https://www.nyse.com/markets/hours-calendars
 CATEGORIES:Market holidays
 LOCATION:United States

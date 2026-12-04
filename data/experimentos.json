@@ -1081,13 +1081,13 @@
       },
       {
        "ruta": "experimentos/almanac-2027/calendar/",
-       "solo_en": true,
+       "ruta_es": "es/experimentos/almanac-2027/calendar/",
        "en": "The 2027 calendar",
        "es": "El calendario 2027"
       },
       {
        "ruta": "experimentos/almanac-2027/retrogrades/",
-       "solo_en": true,
+       "ruta_es": "es/experimentos/almanac-2027/retrogrades/",
        "en": "Retrogrades 2027",
        "es": "Retrógrados 2027"
       },
@@ -1164,7 +1164,7 @@
      "enlaces": [
       {
        "ruta": "experimentos/rituals/",
-       "solo_en": true,
+       "ruta_es": "es/experimentos/rituals/",
        "en": "The list of 165 rituals",
        "es": "La lista de 165 rituales"
       },

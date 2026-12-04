@@ -1,0 +1,2082 @@
+{
+ "nota": "The Spanish (Colombian register) of each ritual in data/rituales.json, keyed by id, written by hand on 4-dic-2026 (N's pick \"Spanish pages and the link fix\"). 'en' is the English it translates: when the import changes that English, scripts/vistas-experimentos.mjs stops until the Spanish is redone here. 'dia' is the big label of a weekly or daily practice.",
+ "filas": {
+  "hanukkah": {
+   "nombre": "Janucá",
+   "tradicion": "Judaísmo",
+   "que": "La fiesta de las luces, que recuerda la nueva consagración del Templo después de la revuelta de los macabeos.",
+   "en": {
+    "nombre": "Hanukkah",
+    "tradicion": "Judaism",
+    "que": "The festival of lights that remembers the rededication of the Temple after the Maccabean revolt.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "sabbath": {
+   "nombre": "Shabat (sábado judío)",
+   "tradicion": "Judaísmo",
+   "que": "Un día de descanso cada semana, del atardecer del viernes a la noche del sábado, que se abre con velas y se cierra con la Havdalá.",
+   "cuando": "cada semana: el próximo va del atardecer del vie. 4 de dic. de 2026 a la noche del sáb. 5 de dic.",
+   "dia": "Cada semana",
+   "en": {
+    "nombre": "Sabbath (Shabbat)",
+    "tradicion": "Judaism",
+    "que": "A weekly day of rest from sundown Friday to nightfall Saturday, opened with candles and closed with Havdalah.",
+    "cuando": "weekly: next from sundown Fri 4 Dec 2026 to nightfall Sat 5 Dec",
+    "nota": ""
+   }
+  },
+  "box-breathing": {
+   "nombre": "Respiración cuadrada",
+   "tradicion": "Práctica laica (respiración)",
+   "que": "Respirar en cuatro tiempos iguales: tomar aire, sostener, soltar, sostener, muchas veces de cuatro segundos cada uno.",
+   "cuando": "",
+   "en": {
+    "nombre": "Box breathing",
+    "tradicion": "Secular practice (breathwork)",
+    "que": "Breathing in four equal counts: in, hold, out, hold, often four seconds each.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "yoga-cat-cow": {
+   "nombre": "Yoga: el gato y la vaca (marjaryasana, bitilasana)",
+   "tradicion": "Hinduismo y yoga postural moderno",
+   "que": "Un estiramiento de la columna en cuatro apoyos, redondeando la espalda como un gato y hundiéndola como una vaca, al ritmo de la respiración.",
+   "cuando": "cualquier día. Se cuenta alrededor del Día Internacional del Yoga, el 21 de junio",
+   "en": {
+    "nombre": "Yoga: cat and cow (marjaryasana, bitilasana)",
+    "tradicion": "Hinduism and modern postural yoga",
+    "que": "A spine stretch on hands and knees, rounding like a cat and dipping like a cow, with the breath.",
+    "cuando": "any day. Told around International Day of Yoga, 21 June",
+    "nota": ""
+   }
+  },
+  "quran-recitation": {
+   "nombre": "Recitar y memorizar el Corán (tilawa, tajwid, hifz)",
+   "tradicion": "Islam",
+   "que": "El Corán se recita en voz alta con reglas de sonido (tajwid) y mucha gente se lo aprende de memoria completo (hifz).",
+   "cuando": "a diario. Se cuenta alrededor del Ramadán, desde más o menos el 8 de feb. de 2027, y de Laylat al-Qadr en sus últimas diez noches",
+   "dia": "A diario",
+   "en": {
+    "nombre": "Quran recitation and memorisation (tilawa, tajwid, hifz)",
+    "tradicion": "Islam",
+    "que": "The Quran is recited aloud by rules of sound (tajwid) and many learn it entirely by heart (hifz).",
+    "cuando": "daily. Told around Ramadan, from about 8 Feb 2027, and Laylat al-Qadr in its last ten nights",
+    "nota": ""
+   }
+  },
+  "nativity-fast": {
+   "nombre": "Ayuno de Navidad (ayuno de Felipe)",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "Cuarenta días de abstinencia antes de Navidad en las iglesias ortodoxas que siguen el calendario juliano.",
+   "nota": "Las iglesias que siguen el calendario juliano revisado (Grecia, Rumania, Antioquía) lo guardan del 15 de nov. al 24 de dic.",
+   "en": {
+    "nombre": "Nativity Fast (Philip's Fast)",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Forty days of abstinence before Christmas in Julian-calendar Orthodox churches.",
+    "cuando": null,
+    "nota": "Churches on the Revised Julian calendar (Greece, Romania, Antioch) keep 15 Nov to 24 Dec"
+   }
+  },
+  "advent": {
+   "nombre": "Adviento",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Las cuatro semanas de espera antes de Navidad. El tiempo empezó el 29 de noviembre de 2026 y va hasta la Nochebuena.",
+   "nota": "El tiempo empezó el 29 de noviembre de 2026, antes del rango",
+   "en": {
+    "nombre": "Advent",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The four weeks of waiting before Christmas. The season began on 29 November 2026 and runs to Christmas Eve.",
+    "cuando": null,
+    "nota": "The season began on 29 November 2026, before the range"
+   }
+  },
+  "velitas": {
+   "nombre": "Día de las Velitas",
+   "tradicion": "Cristianismo (católico)",
+   "que": "En Colombia se prenden velas y faroles de papel la noche antes de la Inmaculada Concepción, y con eso arranca la temporada de Navidad.",
+   "en": {
+    "nombre": "Day of the Little Candles",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Colombians light candles and paper lanterns on the night before the Immaculate Conception, which opens the Christmas season.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "bodhi-day": {
+   "nombre": "Día del Bodhi (Rohatsu)",
+   "tradicion": "Budismo",
+   "que": "Recuerda la iluminación del Buda bajo el árbol Bodhi.",
+   "en": {
+    "nombre": "Bodhi Day (Rohatsu)",
+    "tradicion": "Buddhism",
+    "que": "Remembers the Buddha's enlightenment under the Bodhi tree.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "immaculate-conception": {
+   "nombre": "Inmaculada Concepción de la Santísima Virgen María",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La enseñanza de la Iglesia de que María fue preservada del pecado original desde el primer momento de su vida; en Estados Unidos es fiesta de precepto.",
+   "en": {
+    "nombre": "Immaculate Conception of the Blessed Virgin Mary",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The Church's teaching that Mary was preserved from original sin from the first moment of her life; a holyday of obligation in the United States.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "guadalupe": {
+   "nombre": "Nuestra Señora de Guadalupe",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La fiesta de las apariciones a Juan Diego en 1531 cerca de Ciudad de México, la patrona de las Américas.",
+   "en": {
+    "nombre": "Our Lady of Guadalupe",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Feast of the apparitions to Juan Diego in 1531 near Mexico City, the patroness of the Americas.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "novena-aguinaldos": {
+   "nombre": "Novena de Aguinaldos",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Nueve noches de oración, villancicos y lecturas en las casas colombianas, contando los días que faltan para la Nochebuena.",
+   "en": {
+    "nombre": "Novena de Aguinaldos",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Nine nights of prayer, carols (villancicos) and readings that count down to Christmas Eve in Colombian homes.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "sema": {
+   "nombre": "Sema, la ceremonia giratoria mevleví",
+   "tradicion": "Islam (sufí, orden mevleví)",
+   "que": "Una ceremonia de música y giro de la orden mevleví; el Seb-i Arus del 17 de diciembre recuerda a Rumi.",
+   "cuando": "se cuenta alrededor del Seb-i Arus, el 17 de diciembre, en Konya",
+   "en": {
+    "nombre": "Sema, the Mevlevi whirling ceremony",
+    "tradicion": "Islam (Sufi, Mevlevi order)",
+    "que": "A ceremony of music and turning, held by the Mevlevi order; the Seb-i Arus on 17 December remembers Rumi.",
+    "cuando": ". Told around Seb-i Arus, 17 December, Konya",
+    "nota": ""
+   }
+  },
+  "yalda": {
+   "nombre": "Noche de Yalda (Shab-e Chelleh)",
+   "tradicion": "Zoroastrismo",
+   "que": "Fiesta persa, con raíces zoroastrianas, de la noche más larga, cuando se espera que vuelva la luz.",
+   "nota": "Se celebra la noche que empieza al atardecer del 21 de diciembre (30 de Azar en el calendario persa)",
+   "en": {
+    "nombre": "Yalda Night (Shab-e Chelleh)",
+    "tradicion": "Zoroastrianism",
+    "que": "Persian and Zoroastrian-rooted festival of the longest night, when light is expected to return.",
+    "cuando": null,
+    "nota": "Observed on the night starting the evening of 21 December (Persian date 30 Azar)"
+   }
+  },
+  "yule": {
+   "nombre": "Yule (solsticio de invierno)",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "Pleno invierno, el regreso de la luz: el solsticio del 21 de diciembre de 2026 en hora de Medellín.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Yule (winter solstice)",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "Midwinter, the return of light: the solstice of 21 December 2026 in Medellín local time.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "meditation": {
+   "nombre": "Meditación (zazen, vipassana, mindfulness)",
+   "tradicion": "Budismo y práctica laica",
+   "que": "Quedarse quieto y poner atención a la respiración o a lo que va apareciendo, en muchas escuelas.",
+   "cuando": "cualquier día. Se cuenta alrededor del Día Mundial de la Meditación, el 21 de diciembre",
+   "en": {
+    "nombre": "Meditation (zazen, vipassana, mindfulness)",
+    "tradicion": "Buddhism and secular practice",
+    "que": "Sitting still and paying attention to the breath or to what arises, in many schools.",
+    "cuando": "any day. Told around World Meditation Day, 21 December",
+    "nota": ""
+   }
+  },
+  "dongzhi": {
+   "nombre": "Dongzhi, el solsticio de invierno",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "La noche más larga del año, cuando el yang empieza a volver; empanaditas (jiaozi) en el norte y tangyuan en el sur.",
+   "en": {
+    "nombre": "Dongzhi, Winter Solstice",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The longest night of the year, when yang begins to return; dumplings in the north and tangyuan in the south.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "christmas": {
+   "nombre": "Navidad, el Nacimiento del Señor",
+   "tradicion": "Cristianismo (católico)",
+   "que": "El nacimiento de Jesús de Nazaret en Belén; el tiempo de Navidad va hasta el Bautismo del Señor.",
+   "en": {
+    "nombre": "Christmas, the Nativity of the Lord",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Birth of Jesus of Nazareth in Bethlehem; the Christmas season runs to the Baptism of the Lord.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "christmas-season": {
+   "nombre": "Tiempo de Navidad",
+   "tradicion": "Cristianismo (católico)",
+   "que": "El tiempo después de Navidad, con las fiestas de la Sagrada Familia, Santa María Madre de Dios, la Epifanía y el Bautismo del Señor.",
+   "en": {
+    "nombre": "Christmastide",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The season after Christmas, with the feasts of the Holy Family, Mary Mother of God, Epiphany and the Baptism of the Lord.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "omisoka-harae": {
+   "nombre": "Gran Purificación de fin de año (Toshikoshi no Harae) y Omisoka",
+   "tradicion": "Sintoísmo",
+   "que": "Los santuarios purifican la segunda mitad del año; las familias comen toshikoshi soba y los templos tocan la campana 108 veces (joya no kane).",
+   "en": {
+    "nombre": "Great Purification of the Year's End (Toshikoshi no Harae) and Omisoka",
+    "tradicion": "Shinto",
+    "que": "Shrines purify the second half of the year; families eat toshikoshi soba and temples ring the bell 108 times (joya no kane).",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "hatsumode": {
+   "nombre": "Hatsumode, la primera visita del año al santuario",
+   "tradicion": "Sintoísmo",
+   "que": "La primera visita del año nuevo a un santuario o a un templo, con millones de personas en el santuario Meiji y en otros.",
+   "en": {
+    "nombre": "Hatsumode, first shrine visit of the year",
+    "tradicion": "Shinto",
+    "que": "The first visit to a shrine or temple in the new year, with millions at Meiji Shrine and others.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "pasto-carnival": {
+   "nombre": "Carnaval de Negros y Blancos, Pasto",
+   "tradicion": "Pueblos indígenas andinos y colombianos",
+   "que": "El carnaval andino, afrocolombiano e indígena de Pasto, inscrito por la UNESCO en 2009 como patrimonio inmaterial, donde la gente se pinta la cara de negro el 5 de enero y de blanco el 6 de enero.",
+   "en": {
+    "nombre": "Carnival of Blacks and Whites, Pasto",
+    "tradicion": "Indigenous Andean and Colombian",
+    "que": "Andean, Afro-Colombian and Indigenous carnival of Pasto, inscribed by UNESCO in 2009 as intangible heritage, where people paint their faces black on 5 January and white on 6 January.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "epiphany": {
+   "nombre": "Epifanía del Señor",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La visita de los Reyes Magos y la manifestación de Cristo a las naciones.",
+   "nota": "La fecha depende del país: 3 de ene. (domingo en Estados Unidos), 6 de ene. (fija), 11 de ene. (festivo en Colombia)",
+   "en": {
+    "nombre": "Epiphany of the Lord",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The visit of the Magi and the manifestation of Christ to the nations.",
+    "cuando": null,
+    "nota": "Date depends on the country: 3 Jan (US Sunday), 6 Jan (fixed), 11 Jan (Colombian holiday)"
+   }
+  },
+  "isra-miraj": {
+   "nombre": "Isra y Miraj (el Viaje Nocturno)",
+   "tradicion": "Islam",
+   "que": "Recuerda el viaje nocturno del Profeta de La Meca a Jerusalén y su ascenso.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Isra and Mi'raj (Night Journey)",
+    "tradicion": "Islam",
+    "que": "Remembers the Prophet's night journey from Mecca to Jerusalem and his ascent.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "tea-ceremony": {
+   "nombre": "Ceremonia japonesa del té (chanoyu, sado)",
+   "tradicion": "Japón (con influencia zen)",
+   "que": "Preparar y servir té verde en polvo con movimientos fijos para los invitados.",
+   "cuando": "cualquier día. Se cuenta alrededor del hatsugama, el primer té del año, a comienzos de enero",
+   "en": {
+    "nombre": "Japanese tea ceremony (chanoyu, sado)",
+    "tradicion": "Japan (Zen-influenced)",
+    "que": "Preparing and serving powdered green tea by set movements for guests.",
+    "cuando": "any day. Told around hatsugama, the first tea of the year, early January",
+    "nota": ""
+   }
+  },
+  "orthodox-christmas": {
+   "nombre": "Navidad ortodoxa",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "El Nacimiento de Cristo para las iglesias rusa, serbia, georgiana, de Jerusalén, etíope y copta.",
+   "en": {
+    "nombre": "Orthodox Christmas",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Nativity of Christ for the Russian, Serbian, Georgian, Jerusalem, Ethiopian and Coptic churches.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "pongal": {
+   "nombre": "Makar Sankranti y Pongal",
+   "tradicion": "Hinduismo",
+   "que": "El sol empieza su camino hacia el norte; fiesta de la cosecha que se llama Pongal en Tamil Nadu, Lohri en el Punyab y Magh Bihu en Assam.",
+   "nota": "El 14 o el 15 de enero, según el calendario de cada región",
+   "en": {
+    "nombre": "Makar Sankranti and Pongal",
+    "tradicion": "Hinduism",
+    "que": "The sun begins its northward journey; harvest festival named Pongal in Tamil Nadu, Lohri in Punjab, Magh Bihu in Assam.",
+    "cuando": null,
+    "nota": "14 or 15 January depending on the regional calendar"
+   }
+  },
+  "guru-gobind-singh-jayanti": {
+   "nombre": "Guru Gobind Singh Jayanti",
+   "tradicion": "Sijismo",
+   "que": "El nacimiento del décimo gurú sij, fundador de la Khalsa.",
+   "nota": "15 de ene. según el calendario lunisolar, 5 de ene. según el calendario Nanakshahi",
+   "en": {
+    "nombre": "Guru Gobind Singh Jayanti",
+    "tradicion": "Sikhism",
+    "que": "Birth of the tenth Sikh Guru, founder of the Khalsa.",
+    "cuando": null,
+    "nota": "15 Jan per the lunisolar calendar, 5 Jan per the Nanakshahi calendar"
+   }
+  },
+  "theophany": {
+   "nombre": "Teofanía (Epifanía) y Timkat",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "El bautismo de Cristo en el Jordán; la Gran Bendición de las Aguas.",
+   "en": {
+    "nombre": "Theophany (Epiphany) and Timkat",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Baptism of Christ in the Jordan; the Great Blessing of the Waters.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "sadeh": {
+   "nombre": "Sadeh",
+   "tradicion": "Zoroastrismo",
+   "que": "Fiesta zoroastriana del fuego a mitad del invierno, que celebra el descubrimiento del fuego y el triunfo de la luz sobre el frío.",
+   "nota": "Unas comunidades la guardan el 30 de enero, otras el 10 de Bahman según los calendarios zoroastrianos fasli o qadimi",
+   "en": {
+    "nombre": "Sadeh",
+    "tradicion": "Zoroastrianism",
+    "que": "Zoroastrian midwinter fire festival that celebrates the discovery of fire and the triumph of light over cold.",
+    "cuando": null,
+    "nota": "Some communities keep 30 January, others 10 Bahman by the Zoroastrian Fasli or Qadimi calendars"
+   }
+  },
+  "imbolc": {
+   "nombre": "Imbolc",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "Día a mitad de camino entre el pleno invierno y el equinoccio, ligado a Brígida y a los primeros corderos.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Imbolc",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "Cross-quarter day between midwinter and the equinox, linked to Brigid and early lambs.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "candlemas": {
+   "nombre": "Presentación del Señor (la Candelaria)",
+   "tradicion": "Cristianismo (católico)",
+   "que": "María y José presentan al niño Jesús en el Templo; se bendicen las velas.",
+   "en": {
+    "nombre": "Presentation of the Lord (Candlemas)",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Mary and Joseph present the infant Jesus in the Temple; candles are blessed.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "setsubun": {
+   "nombre": "Setsubun",
+   "tradicion": "Sintoísmo",
+   "que": "La fiesta en la que se tiran fríjoles para sacar la mala suerte antes de que empiece la primavera en el calendario antiguo.",
+   "en": {
+    "nombre": "Setsubun",
+    "tradicion": "Shinto",
+    "que": "The bean-throwing festival that drives out misfortune before the start of spring in the old calendar.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "lunar-new-year": {
+   "nombre": "Año Nuevo chino (Fiesta de la Primavera), año de la Cabra",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "La fiesta más grande del mundo chino: el año nuevo del calendario lunisolar; 2027 es el año de la Cabra (Ding-Wei).",
+   "nota": "Los calendarios vietnamita y coreano pueden diferir en un día",
+   "en": {
+    "nombre": "Chinese New Year (Spring Festival), Year of the Goat",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The biggest festival in the Chinese world: the new year of the lunisolar calendar, 2027 the year of the Goat (Ding-Wei).",
+    "cuando": null,
+    "nota": "Vietnamese and Korean calendars can differ by a day"
+   }
+  },
+  "losar": {
+   "nombre": "Losar, el Año Nuevo tibetano",
+   "tradicion": "Budismo",
+   "que": "El Año Nuevo budista del Tíbet y del Himalaya, con tres días de purificación y de banquete.",
+   "en": {
+    "nombre": "Losar, Tibetan New Year",
+    "tradicion": "Buddhism",
+    "que": "The Tibetan and Himalayan Buddhist New Year, with three days of purification and feasting.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ramadan": {
+   "nombre": "Ramadán",
+   "tradicion": "Islam",
+   "que": "Un mes de ayuno diario del amanecer a la puesta del sol, de oración y de caridad.",
+   "nota": "Puede empezar el 8 o el 9 de febrero de 2027 y terminar el 9 o el 10 de marzo, según el avistamiento. La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Ramadan",
+    "tradicion": "Islam",
+    "que": "A month of daily fasting from dawn to sunset, prayer and charity.",
+    "cuando": null,
+    "nota": "Start can be 8 or 9 February 2027 and end 9 or 10 March by sighting; Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "lent": {
+   "nombre": "Cuaresma",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Cuarenta días de oración, ayuno y limosna antes de la Pascua; los domingos no cuentan dentro de los cuarenta.",
+   "en": {
+    "nombre": "Lent",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Forty days of prayer, fasting and almsgiving before Easter; Sundays are not counted in the forty.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ash-wednesday": {
+   "nombre": "Miércoles de Ceniza",
+   "tradicion": "Cristianismo (católico)",
+   "que": "El primer día de la Cuaresma; se marca la frente con ceniza.",
+   "en": {
+    "nombre": "Ash Wednesday",
+    "tradicion": "Christianity (Catholic)",
+    "que": "First day of Lent; ashes are marked on the forehead.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "vasant-panchami": {
+   "nombre": "Vasant Panchami (Saraswati Puja)",
+   "tradicion": "Hinduismo",
+   "que": "El primer día de la primavera, dedicado a Saraswati, diosa del saber.",
+   "en": {
+    "nombre": "Vasant Panchami (Saraswati Puja)",
+    "tradicion": "Hinduism",
+    "que": "The first day of spring, devoted to Saraswati, goddess of learning.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "lantern-festival": {
+   "nombre": "Fiesta de los Faroles",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "La primera luna llena del año, que cierra la Fiesta de la Primavera; también es el día taoísta Shangyuan del Funcionario Celestial.",
+   "en": {
+    "nombre": "Lantern Festival",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The first full moon of the year, which ends the Spring Festival; also the Taoist Shangyuan day of the Heavenly Official.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "magha-puja": {
+   "nombre": "Magha Puja (Makha Bucha)",
+   "tradicion": "Budismo",
+   "que": "Recuerda la reunión de 1.250 arahants que llegaron sin ponerse de acuerdo y la enseñanza en resumen del Buda.",
+   "nota": "Tailandia el 21 de febrero y Sri Lanka el 20 de febrero, por la misma luna llena",
+   "en": {
+    "nombre": "Magha Puja (Makha Bucha)",
+    "tradicion": "Buddhism",
+    "que": "Remembers a gathering of 1,250 arahants who came together unplanned and the Buddha's summary teaching.",
+    "cuando": null,
+    "nota": "Thailand 21 February, Sri Lanka 20 February for the same full moon"
+   }
+  },
+  "ayyam-i-ha": {
+   "nombre": "Ayyám-i-Há (días intercalares)",
+   "tradicion": "Fe bahá'í",
+   "que": "Días de hospitalidad, caridad y regalos antes del Ayuno.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Ayyám-i-Há (Intercalary Days)",
+    "tradicion": "Bahá'í Faith",
+    "que": "Days of hospitality, charity and gifts before the Fast.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "bahai-fast": {
+   "nombre": "Ayuno bahá'í",
+   "tradicion": "Fe bahá'í",
+   "que": "Diecinueve días de ayuno de la salida a la puesta del sol para los bahá'ís de 15 a 70 años, para renovarse por dentro.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Bahá'í Fast",
+    "tradicion": "Bahá'í Faith",
+    "que": "Nineteen days of fasting from sunrise to sunset for Bahá'ís aged 15 to 70, for spiritual renewal.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "maha-shivaratri": {
+   "nombre": "Maha Shivaratri",
+   "tradicion": "Hinduismo",
+   "que": "La gran noche de Shiva, que se guarda con ayuno y una vigilia de toda la noche.",
+   "en": {
+    "nombre": "Maha Shivaratri",
+    "tradicion": "Hinduism",
+    "que": "The great night of Shiva, kept with fasting and a night vigil.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "laylat-al-qadr": {
+   "nombre": "Laylat al-Qadr (la Noche del Decreto)",
+   "tradicion": "Islam",
+   "que": "La noche en que el Corán se reveló por primera vez, 'mejor que mil meses'.",
+   "nota": "La escritura no fija la fecha: los musulmanes la buscan en las noches impares de las últimas diez; la 27 es la más escogida, así que el día que se muestra es una convención. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Laylat al-Qadr (Night of Decree)",
+    "tradicion": "Islam",
+    "que": "The night the Quran was first revealed, 'better than a thousand months'.",
+    "cuando": null,
+    "nota": "The date is not fixed by scripture: Muslims seek it on the odd nights of the last ten; the 27th is a popular choice, so the day shown is a convention. Begins at sundown the evening before."
+   }
+  },
+  "eid-al-fitr": {
+   "nombre": "Eid al-Fitr",
+   "tradicion": "Islam",
+   "que": "La fiesta que cierra el Ramadán, con la oración especial del Eid y la caridad.",
+   "nota": "Umm al-Qura da el 9 de marzo de 2027; timeanddate.com, tentativo, el 10 de marzo; el avistamiento de la luna puede dar el 10 de marzo. La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Eid al-Fitr",
+    "tradicion": "Islam",
+    "que": "The feast that ends Ramadan, with the special Eid prayer and charity.",
+    "cuando": null,
+    "nota": "Umm al-Qura gives 9 March 2027; timeanddate.com tentative 10 March; moon sighting can give 10 March. Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "great-lent": {
+   "nombre": "Gran Cuaresma (ortodoxa)",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "Siete semanas de ayuno antes de la Semana Santa en la Iglesia ortodoxa.",
+   "en": {
+    "nombre": "Great Lent (Orthodox)",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Seven weeks of fasting before Holy Week in the Orthodox Church.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "chaharshanbe-suri": {
+   "nombre": "Chaharshanbe Suri",
+   "tradicion": "Zoroastrismo",
+   "que": "Los iraníes saltan sobre fogatas pequeñas la víspera del último miércoles del año para dejar atrás la mala suerte.",
+   "en": {
+    "nombre": "Chaharshanbe Suri",
+    "tradicion": "Zoroastrianism",
+    "que": "Iranians jump over small bonfires on the last Wednesday eve of the year to leave bad luck behind.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ostara": {
+   "nombre": "Ostara (equinoccio de primavera)",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "El equinoccio de primavera en el hemisferio norte, un tiempo de equilibrio.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Ostara (spring equinox)",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "The spring equinox in the northern hemisphere, a time of balance.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "holi": {
+   "nombre": "Holi",
+   "tradicion": "Hinduismo",
+   "que": "La fiesta de los colores: la hoguera de la noche marca el triunfo de Prahlada sobre Holika; la mañana es para el color y el juego.",
+   "en": {
+    "nombre": "Holi",
+    "tradicion": "Hinduism",
+    "que": "The festival of colours: the night bonfire marks the triumph of Prahlada over Holika; the morning is for colour and play.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "holy-week": {
+   "nombre": "Semana Santa",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La semana de la Pasión, la muerte y la sepultura de Jesús, que termina en la Vigilia Pascual.",
+   "en": {
+    "nombre": "Holy Week",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The week of the Passion, death and burial of Jesus, ending in the Easter Vigil.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "nowruz": {
+   "nombre": "Nouruz, el Año Nuevo persa",
+   "tradicion": "Zoroastrismo",
+   "que": "El año nuevo de Irán, Afganistán, Asia Central y los zoroastrianos, en el equinoccio de marzo; la ONU celebra el Día Internacional del Nouruz el 21 de marzo.",
+   "nota": "El equinoccio cae cerca de la medianoche en Teherán: Irán fijó el 21 de marzo de 2027; algunas comunidades de la diáspora lo guardan el 20 de marzo",
+   "en": {
+    "nombre": "Nowruz, the Persian New Year",
+    "tradicion": "Zoroastrianism",
+    "que": "The new year of Iran, Afghanistan, Central Asia and Zoroastrians, at the March equinox; UN International Day of Nowruz on 21 March.",
+    "cuando": null,
+    "nota": "Equinox falls close to midnight in Tehran: Iran fixed 21 March 2027; some communities in the diaspora keep 20 March"
+   }
+  },
+  "naw-ruz-bahai": {
+   "nombre": "Año Nuevo bahá'í (Naw-Rúz)",
+   "tradicion": "Fe bahá'í",
+   "que": "El primer día del año badí 184 y uno de los nueve Días Sagrados en que se suspende el trabajo.",
+   "nota": "bahai.org todavía no publica la tabla del 184 E. B.; el Ayuno bahá'í que termina el 20 de marzo en la tabla del 183 E. B. da el 21 de marzo. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Bahá'í New Year (Naw-Rúz)",
+    "tradicion": "Bahá'í Faith",
+    "que": "The first day of the Badí' year 184 and one of the nine Holy Days on which work is suspended.",
+    "cuando": null,
+    "nota": "184 B.E. table not yet published by bahai.org; the Bahá'í Fast ending 20 March in the 183 B.E. table implies 21 March. Begins at sundown the evening before."
+   }
+  },
+  "palm-sunday": {
+   "nombre": "Domingo de Ramos",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Jesús entra en Jerusalén y se lee la Pasión; abre la Semana Santa.",
+   "en": {
+    "nombre": "Palm Sunday",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Jesus enters Jerusalem and the Passion is read; opens Holy Week.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "hola-mohalla": {
+   "nombre": "Hola Mohalla",
+   "tradicion": "Sijismo",
+   "que": "Fiesta sij de batallas fingidas y artes marciales, fundada por Guru Gobind Singh.",
+   "nota": "El rango es una feria (mela) de tres días que arranca con el Holi; el Hola Mohalla como tal cae el 23 de marzo",
+   "en": {
+    "nombre": "Hola Mohalla",
+    "tradicion": "Sikhism",
+    "que": "Sikh festival of mock battles and martial arts founded by Guru Gobind Singh.",
+    "cuando": null,
+    "nota": "Span is a three-day mela starting at Holi; Hola Mohalla itself falls on 23 March"
+   }
+  },
+  "purim": {
+   "nombre": "Purim",
+   "tradicion": "Judaísmo",
+   "que": "Recuerda cómo los judíos de Persia se salvaron de Amán, en el Libro de Ester.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Purim",
+    "tradicion": "Judaism",
+    "que": "Remembers the saving of the Jews of Persia from Haman in the Book of Esther.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "holy-thursday": {
+   "nombre": "Jueves Santo",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La Última Cena, el lavatorio de los pies y la institución de la Eucaristía.",
+   "en": {
+    "nombre": "Holy Thursday, Maundy Thursday",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The Last Supper, the washing of the feet and the institution of the Eucharist.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "good-friday": {
+   "nombre": "Viernes Santo",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Se recuerdan la crucifixión y la muerte de Jesús; no se celebra misa.",
+   "en": {
+    "nombre": "Good Friday",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Remembrance of the crucifixion and death of Jesus; no Mass is celebrated.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "holy-saturday": {
+   "nombre": "Sábado Santo y Vigilia Pascual",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Silencio ante el sepulcro, y luego la Vigilia de la noche con el fuego nuevo, el cirio pascual y los bautizos.",
+   "en": {
+    "nombre": "Holy Saturday and Easter Vigil",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Silence at the tomb, then the night Vigil with the new fire, the Easter candle and baptisms.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "easter": {
+   "nombre": "Pascua, la Resurrección del Señor",
+   "tradicion": "Cristianismo (católico)",
+   "que": "La Resurrección de Jesús, el centro del año cristiano.",
+   "en": {
+    "nombre": "Easter, the Resurrection of the Lord",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The Resurrection of Jesus, the centre of the Christian year.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "eastertide": {
+   "nombre": "Tiempo de Pascua",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Cincuenta días de alegría pascual, de la Pascua a Pentecostés.",
+   "en": {
+    "nombre": "Easter season",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Fifty days of Easter joy from Easter to Pentecost.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "qingming": {
+   "nombre": "Qingming (día de barrer las tumbas)",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "Las familias limpian las tumbas de los antepasados y les llevan ofrendas de comida, papel e incienso.",
+   "en": {
+    "nombre": "Qingming (Tomb-Sweeping Day)",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "Families clean ancestral graves and make offerings of food, paper and incense.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "chaitra-navratri": {
+   "nombre": "Chaitra Navratri",
+   "tradicion": "Hinduismo",
+   "que": "Nueve días de culto a la diosa Durga que terminan en Rama Navami.",
+   "en": {
+    "nombre": "Chaitra Navratri",
+    "tradicion": "Hinduism",
+    "que": "Nine days of worship of the goddess Durga ending on Rama Navami.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ugadi": {
+   "nombre": "Ugadi y Gudi Padwa",
+   "tradicion": "Hinduismo",
+   "que": "El Año Nuevo del calendario lunisolar en Karnataka, Andhra Pradesh, Telangana y Maharashtra.",
+   "en": {
+    "nombre": "Ugadi and Gudi Padwa",
+    "tradicion": "Hinduism",
+    "que": "New Year in the lunisolar calendar for Karnataka, Andhra Pradesh, Telangana and Maharashtra.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "vaisakhi": {
+   "nombre": "Vaisakhi",
+   "tradicion": "Sijismo",
+   "que": "La fundación de la Khalsa por Guru Gobind Singh en 1699 y la fiesta de la cosecha del Punyab.",
+   "en": {
+    "nombre": "Vaisakhi",
+    "tradicion": "Sikhism",
+    "que": "The founding of the Khalsa by Guru Gobind Singh in 1699 and the harvest festival of Punjab.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "rama-navami": {
+   "nombre": "Rama Navami",
+   "tradicion": "Hinduismo",
+   "que": "El nacimiento de Rama, el séptimo avatar de Vishnu.",
+   "en": {
+    "nombre": "Rama Navami",
+    "tradicion": "Hinduism",
+    "que": "The birth of Rama, the seventh avatar of Vishnu.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "mahavir-jayanti": {
+   "nombre": "Mahavir Jayanti",
+   "tradicion": "Jainismo",
+   "que": "El nacimiento de Mahavira, el 24.º Tirthankara.",
+   "en": {
+    "nombre": "Mahavir Jayanti",
+    "tradicion": "Jainism",
+    "que": "Birth of Mahavira, the 24th Tirthankara.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "hanuman-jayanti": {
+   "nombre": "Hanuman Jayanti",
+   "tradicion": "Hinduismo",
+   "que": "El nacimiento de Hanuman, devoto de Rama.",
+   "en": {
+    "nombre": "Hanuman Jayanti",
+    "tradicion": "Hinduism",
+    "que": "The birth of Hanuman, devotee of Rama.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ridvan": {
+   "nombre": "Primer día de Riḍván",
+   "tradicion": "Fe bahá'í",
+   "que": "Los doce días (del 21 de abril al 2 de mayo) en que Bahá'u'lláh declaró Su misión en el Jardín de Riḍván; tres de ellos son Días Sagrados.",
+   "nota": "La tabla del 184 E. B. todavía no se publica; las fechas gregorianas se mantienen fijas desde la tabla del 183 E. B. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "First Day of Riḍván",
+    "tradicion": "Bahá'í Faith",
+    "que": "The twelve days (21 April to 2 May) when Bahá'u'lláh declared His mission in the Garden of Riḍván; three are Holy Days.",
+    "cuando": null,
+    "nota": "184 B.E. table not yet published; Gregorian dates held fixed from the 183 B.E. table. Begins at sundown the evening before."
+   }
+  },
+  "passover": {
+   "nombre": "Pésaj (la Pascua judía)",
+   "tradicion": "Judaísmo",
+   "que": "Recuerda la salida de Egipto; durante la semana no se come pan con levadura.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Passover (Pesach)",
+    "tradicion": "Judaism",
+    "que": "Remembers the Exodus from Egypt; no leavened bread for the week.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "omer": {
+   "nombre": "Cuenta del Ómer",
+   "tradicion": "Judaísmo",
+   "que": "Cuarenta y nueve días de cuenta entre Pésaj y Shavuot; en muchas comunidades es un tiempo de duelo a medias.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Counting of the Omer",
+    "tradicion": "Judaism",
+    "que": "Forty-nine days of counting between Passover and Shavuot; a time of partial mourning in many communities.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "tai-chi": {
+   "nombre": "Tai chi (taijiquan)",
+   "tradicion": "Taoísmo y artes marciales chinas",
+   "que": "Movimiento lento y fluido que se practica como ejercicio y como arte marcial; patrimonio inmaterial de la UNESCO desde 2020.",
+   "cuando": "cualquier día. Se cuenta alrededor del Día Mundial del Tai Chi y el Qigong, el último sábado de abril",
+   "en": {
+    "nombre": "Tai chi (taijiquan)",
+    "tradicion": "Taoism and Chinese martial arts",
+    "que": "Slow, flowing movement practised as exercise and martial art; UNESCO intangible heritage since 2020.",
+    "cuando": "any day. Told around World Tai Chi and Qigong Day, last Saturday of April",
+    "nota": ""
+   }
+  },
+  "holy-week-orth": {
+   "nombre": "Semana Santa (ortodoxa)",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "La semana de la Pasión antes de la Pascua ortodoxa.",
+   "en": {
+    "nombre": "Holy Week (Orthodox)",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "The week of the Passion before Pascha.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "holy-friday-orth": {
+   "nombre": "Viernes Santo (ortodoxo)",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "La sepultura de Cristo, con el Epitafios llevado en procesión.",
+   "en": {
+    "nombre": "Holy Friday (Orthodox)",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Burial of Christ with the Epitaphios carried in procession.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "beltane": {
+   "nombre": "Beltane",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "Día a mitad de camino, de fuego y de flores, en la primavera del norte; el comienzo del verano en el año gaélico.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Beltane",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "Cross-quarter day of fire and flowers in the northern spring, the start of summer in the Gaelic year.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "pascha": {
+   "nombre": "Pascua ortodoxa",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "La Resurrección de Cristo, la fiesta más grande del año ortodoxo.",
+   "en": {
+    "nombre": "Orthodox Pascha",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Resurrection of Christ, the greatest feast of the Orthodox year.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "yom-hashoah": {
+   "nombre": "Yom HaShoá",
+   "tradicion": "Judaísmo",
+   "que": "El Día del Recuerdo del Holocausto en Israel y en las comunidades judías.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Yom HaShoah",
+    "tradicion": "Judaism",
+    "que": "Holocaust Remembrance Day in Israel and among Jewish communities.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "ascension": {
+   "nombre": "Ascensión del Señor",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Jesús sube al cielo cuarenta días después de la Pascua.",
+   "nota": "Jueves o domingo, según el país",
+   "en": {
+    "nombre": "Ascension of the Lord",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Jesus ascends into heaven forty days after Easter.",
+    "cuando": null,
+    "nota": "Thursday or Sunday depending on country"
+   }
+  },
+  "dhul-hijjah-ten": {
+   "nombre": "Los primeros diez días de Dhu al-Hijjah",
+   "tradicion": "Islam",
+   "que": "Los mejores días del año para las buenas obras; terminan en el Eid al-Adha.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "First ten days of Dhu al-Hijjah",
+    "tradicion": "Islam",
+    "que": "The best days of the year for good deeds, ending on Eid al-Adha.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "akshaya-tritiya": {
+   "nombre": "Akshaya Tritiya",
+   "tradicion": "Hinduismo",
+   "que": "Un día de buen augurio para arrancar cosas nuevas y para dar.",
+   "en": {
+    "nombre": "Akshaya Tritiya",
+    "tradicion": "Hinduism",
+    "que": "An auspicious day for new beginnings and for giving.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "co-mothers-day": {
+   "nombre": "Día de la Madre (Colombia)",
+   "tradicion": "Colombia (cívica y laica)",
+   "que": "En Colombia el Día de la Madre es el segundo domingo de mayo.",
+   "en": {
+    "nombre": "Mother's Day (Colombia)",
+    "tradicion": "Colombia (secular-civic)",
+    "que": "Colombia keeps Mother's Day on the second Sunday of May.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "buddha-birthday": {
+   "nombre": "Cumpleaños de Buda (Corea, China)",
+   "tradicion": "Budismo",
+   "que": "La celebración mahayana del nacimiento del Buda.",
+   "en": {
+    "nombre": "Buddha's Birthday (Korea, China)",
+    "tradicion": "Buddhism",
+    "que": "Mahayana celebration of the Buddha's birth.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "hajj": {
+   "nombre": "La peregrinación del Hach",
+   "tradicion": "Islam",
+   "que": "La peregrinación a La Meca que todo musulmán que pueda debe hacer una vez en la vida.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Hajj pilgrimage",
+    "tradicion": "Islam",
+    "que": "The pilgrimage to Mecca required once in a lifetime of every Muslim who is able.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "arafah": {
+   "nombre": "Día de Arafa",
+   "tradicion": "Islam",
+   "que": "El día central del Hach, cuando los peregrinos se quedan de pie en la llanura de Arafa; los demás musulmanes ayunan.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Day of Arafah",
+    "tradicion": "Islam",
+    "que": "The central day of Hajj, when pilgrims stand on the plain of Arafah; other Muslims fast.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "eid-al-adha": {
+   "nombre": "Eid al-Adha",
+   "tradicion": "Islam",
+   "que": "La Fiesta del Sacrificio, que recuerda que Ibrahim estuvo dispuesto a sacrificar a su hijo.",
+   "nota": "Umm al-Qura da el 16 de mayo de 2027; timeanddate.com, tentativo, el 17 de mayo. La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Eid al-Adha",
+    "tradicion": "Islam",
+    "que": "The Feast of Sacrifice, remembering Ibrahim's willingness to sacrifice his son.",
+    "cuando": null,
+    "nota": "Umm al-Qura gives 16 May 2027; timeanddate.com tentative 17 May. Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "pentecost": {
+   "nombre": "Pentecostés",
+   "tradicion": "Cristianismo (católico)",
+   "que": "El Espíritu Santo baja sobre los apóstoles; el cumpleaños de la Iglesia.",
+   "en": {
+    "nombre": "Pentecost",
+    "tradicion": "Christianity (Catholic)",
+    "que": "The Holy Spirit comes on the apostles; the birthday of the Church.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "vesak": {
+   "nombre": "Vesak (Buda Purnima, Visakha Bucha)",
+   "tradicion": "Budismo",
+   "que": "El día budista que más se celebra, que recuerda el nacimiento, la iluminación y la muerte del Buda.",
+   "nota": "Varios días dentro de una misma semana, según el país; los países mahayana celebran el cumpleaños del Buda el día 8 del cuarto mes lunar",
+   "en": {
+    "nombre": "Vesak (Buddha Purnima, Visakha Bucha)",
+    "tradicion": "Buddhism",
+    "que": "The most widely observed Buddhist day, remembering the birth, enlightenment and passing of the Buddha.",
+    "cuando": null,
+    "nota": "Several days within a week depending on the country; Mahayana countries keep the Buddha's birthday on the 8th of the 4th lunar month"
+   }
+  },
+  "qoyllur-ritti": {
+   "nombre": "La peregrinación del Qoyllur Rit'i",
+   "tradicion": "Pueblos indígenas andinos y colombianos",
+   "que": "Una peregrinación de comunidades quechuas al santuario del Señor de Qoyllur Rit'i, junto al glaciar a 4.700 m, inscrita por la UNESCO en 2011.",
+   "en": {
+    "nombre": "Qoyllur Rit'i pilgrimage",
+    "tradicion": "Indigenous Andean and Colombian",
+    "que": "A pilgrimage of Quechua communities to the glacier shrine of the Lord of Qoyllur Rit'i at 4,700 m, inscribed by UNESCO in 2011.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "declaration-bab": {
+   "nombre": "Declaración del Báb",
+   "tradicion": "Fe bahá'í",
+   "que": "Marca la noche de 1844 en que el Báb anunció la llegada de una nueva Manifestación de Dios.",
+   "nota": "La tabla del 184 E. B. todavía no se publica. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Declaration of the Báb",
+    "tradicion": "Bahá'í Faith",
+    "que": "Marks the evening in 1844 when the Báb announced the coming of a new Manifestation of God.",
+    "cuando": null,
+    "nota": "184 B.E. table not yet published. Begins at sundown the evening before."
+   }
+  },
+  "corpus-christi": {
+   "nombre": "Corpus Christi",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Honra la presencia real de Cristo en la Eucaristía.",
+   "nota": "Jueves o domingo, según el país",
+   "en": {
+    "nombre": "Corpus Christi",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Honours the Real Presence of Christ in the Eucharist.",
+    "cuando": null,
+    "nota": "Thursday or Sunday depending on country"
+   }
+  },
+  "khordad-sal": {
+   "nombre": "Khordad Sal (cumpleaños de Zaratustra)",
+   "tradicion": "Zoroastrismo",
+   "que": "El nacimiento de Zaratustra para los zoroastrianos de Irán.",
+   "nota": "Los zoroastrianos parsis que siguen el calendario shahenshahi lo guardan en otra fecha",
+   "en": {
+    "nombre": "Khordad Sal (Zarathustra's birthday)",
+    "tradicion": "Zoroastrianism",
+    "que": "Birth of Zarathustra for Iranian Zoroastrians.",
+    "cuando": null,
+    "nota": "Parsi Zoroastrians on the Shahenshahi calendar keep a different date"
+   }
+  },
+  "islamic-new-year": {
+   "nombre": "Año Nuevo islámico",
+   "tradicion": "Islam",
+   "que": "El primer día del año de la Hégira, contado desde la Hégira a Medina.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Islamic New Year",
+    "tradicion": "Islam",
+    "que": "The first day of the Hijri year, counted from the Hijra to Medina.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "dragon-boat": {
+   "nombre": "Fiesta del Bote del Dragón",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "Recuerda al poeta Qu Yuan, que se ahogó en protesta, y espanta las enfermedades con carreras de botes y zongzi.",
+   "en": {
+    "nombre": "Dragon Boat Festival",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "Remembers the poet Qu Yuan, who drowned himself in protest, and drives away disease with boat races and zongzi.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "shavuot": {
+   "nombre": "Shavuot",
+   "tradicion": "Judaísmo",
+   "que": "La fiesta de las semanas, que marca la entrega de la Torá y la cosecha del trigo.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Shavuot",
+    "tradicion": "Judaism",
+    "que": "The festival of weeks, which marks the giving of the Torah and the wheat harvest.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "ashura": {
+   "nombre": "Ashura",
+   "tradicion": "Islam",
+   "que": "Para los musulmanes suníes, un día de ayuno que recuerda cómo se salvó Musa; para los chiíes, el día de duelo por el martirio de Husáin en Kerbala en el año 680.",
+   "nota": "La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día; Irán da el 15 de jun. de 2027. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Ashura",
+    "tradicion": "Islam",
+    "que": "For Sunni Muslims a day of fasting that remembers Musa's salvation; for Shia Muslims the day of mourning for the martyrdom of Husayn at Karbala in 680.",
+    "cuando": null,
+    "nota": "Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day; Iran gives 15 Jun 2027. Begins at sundown the evening before."
+   }
+  },
+  "willkakuti": {
+   "nombre": "Willka Kuti, el Año Nuevo andino (Machaq Mara)",
+   "tradicion": "Pueblos indígenas andinos y colombianos",
+   "que": "El año nuevo aimara y quechua en el solsticio de invierno: el regreso del sol; Bolivia declaró el 21 de junio fiesta nacional en 2010.",
+   "en": {
+    "nombre": "Willka Kuti, Andean New Year (Machaq Mara)",
+    "tradicion": "Indigenous Andean and Colombian",
+    "que": "Aymara and Quechua new year at the winter solstice: the return of the sun; Bolivia declared 21 June a national holiday in 2010.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "litha": {
+   "nombre": "Litha (solsticio de verano)",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "El solsticio de junio, el día más largo en el hemisferio norte.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Litha (summer solstice)",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "The June solstice, the longest day in the northern hemisphere.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "pranayama": {
+   "nombre": "Pranayama (respiración alterna, nadi shodhana)",
+   "tradicion": "Hinduismo y yoga",
+   "que": "El control yóguico de la respiración; en nadi shodhana se tapa una fosa nasal mientras se respira por la otra, y después se cambia.",
+   "cuando": "",
+   "en": {
+    "nombre": "Pranayama (alternate-nostril breathing, nadi shodhana)",
+    "tradicion": "Hinduism and yoga",
+    "que": "Yogic breath control; in nadi shodhana one nostril is closed while breathing through the other, then they switch.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "inti-raymi": {
+   "nombre": "Inti Raymi, la Fiesta del Sol",
+   "tradicion": "Pueblos indígenas andinos y colombianos",
+   "que": "La fiesta inca del sol, revivida en Cusco en 1944 como una ceremonia escenificada en Sacsayhuamán.",
+   "nota": "La fiesta escenificada de hoy es una reconstrucción; las comunidades andinas marcan el solsticio a su manera",
+   "en": {
+    "nombre": "Inti Raymi, Festival of the Sun",
+    "tradicion": "Indigenous Andean and Colombian",
+    "que": "The Inca festival of the sun, revived in Cusco in 1944 as a staged ceremony at Sacsayhuamán.",
+    "cuando": null,
+    "nota": "The modern staged festival is a reconstruction; Andean communities mark the solstice in their own way"
+   }
+  },
+  "gion-matsuri": {
+   "nombre": "Gion Matsuri",
+   "tradicion": "Sintoísmo",
+   "que": "Una de las fiestas de santuario más grandes de Japón; empezó como un rito de purificación contra la peste en el año 869.",
+   "en": {
+    "nombre": "Gion Matsuri",
+    "tradicion": "Shinto",
+    "que": "One of Japan's biggest shrine festivals; it began as a purification rite against plague in 869.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "tirgan": {
+   "nombre": "Tirgan",
+   "tradicion": "Zoroastrismo",
+   "que": "Una fiesta iraní del agua en verano, ligada a la estrella Tishtrya y a la lluvia.",
+   "en": {
+    "nombre": "Tirgan",
+    "tradicion": "Zoroastrianism",
+    "que": "A summer water festival of Iranians, linked to the star Tishtrya and rain.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "rath-yatra": {
+   "nombre": "Jagannath Rath Yatra",
+   "tradicion": "Hinduismo",
+   "que": "El Señor Jagannath, Balabhadra y Subhadra recorren Puri en carrozas enormes.",
+   "en": {
+    "nombre": "Jagannath Rath Yatra",
+    "tradicion": "Hinduism",
+    "que": "Lord Jagannath, Balabhadra and Subhadra ride in great chariots through Puri.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "tanabata": {
+   "nombre": "Tanabata",
+   "tradicion": "Sintoísmo",
+   "que": "Dos estrellas, Orihime (Vega) e Hikoboshi (Altair), se encuentran una vez al año; la gente cuelga sus deseos en el bambú.",
+   "nota": "Sendai y otras ciudades lo guardan el 7 de agosto",
+   "en": {
+    "nombre": "Tanabata",
+    "tradicion": "Shinto",
+    "que": "Two stars, Orihime (Vega) and Hikoboshi (Altair), meet once a year; people hang wishes on bamboo.",
+    "cuando": null,
+    "nota": "Sendai and others keep 7 August"
+   }
+  },
+  "simhastha-nashik": {
+   "nombre": "Simhastha Kumbh Mela, Nashik",
+   "tradicion": "Hinduismo",
+   "que": "La Kumbh Mela de Nashik, a orillas del Godavari, una de las reuniones de gente más grandes del planeta; los días de baño (shahi snan) los fijan las akharas.",
+   "nota": "Las fechas de los días de baño principales las fijan las akharas; este rango es el periodo de Drik Panchang",
+   "en": {
+    "nombre": "Simhastha Kumbh Mela, Nashik",
+    "tradicion": "Hinduism",
+    "que": "The Kumbh Mela at Nashik on the Godavari, one of the largest gatherings of people on earth; the bathing days (shahi snan) are set by the akharas.",
+    "cuando": null,
+    "nota": "Dates of the main bathing days are set by the akharas; this span is Drik Panchang's period"
+   }
+  },
+  "asalha-puja": {
+   "nombre": "Asalha Puja (Día del Dharma)",
+   "tradicion": "Budismo",
+   "que": "Recuerda el primer sermón del Buda (Dhammacakkappavattana Sutta) en Sarnath.",
+   "en": {
+    "nombre": "Asalha Puja (Dharma Day)",
+    "tradicion": "Buddhism",
+    "que": "Remembers the Buddha's first sermon (Dhammacakkappavattana Sutta) at Sarnath.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "guru-purnima": {
+   "nombre": "Guru Purnima",
+   "tradicion": "Hinduismo",
+   "que": "Un día para honrar a los maestros; los budistas lo guardan como Asalha Puja.",
+   "en": {
+    "nombre": "Guru Purnima",
+    "tradicion": "Hinduism",
+    "que": "A day to honour teachers; Buddhists keep it as Asalha Puja.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "vassa": {
+   "nombre": "Vassa, el retiro de las lluvias",
+   "tradicion": "Budismo",
+   "que": "Tres meses en que los monjes se quedan en un solo monasterio y mucha gente laica asume una disciplina.",
+   "nota": "La fecha final, el 15 de oct. de 2027, es el Vap Poya de Sri Lanka según timeanddate.com; el Ok Phansa de Tailandia sigue la misma luna llena",
+   "en": {
+    "nombre": "Vassa, the Rains Retreat",
+    "tradicion": "Buddhism",
+    "que": "Three months in which monks stay in one monastery and many lay people take on a discipline.",
+    "cuando": null,
+    "nota": "End date 15 Oct 2027 is Sri Lanka's Vap Poya per timeanddate.com; Thailand's Ok Phansa follows the same full moon"
+   }
+  },
+  "arbaeen": {
+   "nombre": "Arbaín",
+   "tradicion": "Islam",
+   "que": "Cuarenta días después de la muerte de Husáin, marcados por la peregrinación a pie más grande del año, hacia Kerbala.",
+   "nota": "Irán da el 25 de jul. de 2027; el comienzo de Safar depende del avistamiento. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Arbaeen",
+    "tradicion": "Islam",
+    "que": "Forty days after Husayn's death, marked by the largest annual pedestrian pilgrimage to Karbala.",
+    "cuando": null,
+    "nota": "Iran gives 25 Jul 2027; Safar's start depends on sighting. Begins at sundown the evening before."
+   }
+  },
+  "pachamama": {
+   "nombre": "Día de la Pachamama",
+   "tradicion": "Pueblos indígenas andinos y colombianos",
+   "que": "Ofrendas andinas a la Pachamama (la Madre Tierra) al empezar la temporada de siembra.",
+   "en": {
+    "nombre": "Pachamama Day",
+    "tradicion": "Indigenous Andean and Colombian",
+    "que": "Andean offerings to Pachamama (Mother Earth) at the start of the sowing season.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "lughnasadh": {
+   "nombre": "Lughnasadh (Lammas)",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "La primera fiesta de la cosecha del año gaélico, con el primer pan horneado.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Lughnasadh (Lammas)",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "The first harvest festival of the Gaelic year, with the first loaf baked.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "ghost-month": {
+   "nombre": "Fiesta de los Fantasmas (Zhongyuan) y Mes de los Fantasmas",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "Se dice que las puertas del inframundo se abren y los espíritus vienen de visita; las familias les dan de comer a los fantasmas con hambre y honran a sus antepasados. Los taoístas guardan el día 15 como Zhongyuan y los budistas como Yulanpen.",
+   "nota": "La Fiesta de los Fantasmas como tal cae el día 15 (16 de ago. de 2027)",
+   "en": {
+    "nombre": "Ghost Festival (Zhongyuan) and Ghost Month",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The gates of the underworld are said to open and spirits visit; families feed hungry ghosts and honour ancestors. Taoists keep the 15th as Zhongyuan, Buddhists as Yulanpen.",
+    "cuando": null,
+    "nota": "The Ghost Festival itself falls on the 15th (16 Aug 2027)"
+   }
+  },
+  "medellin-flores": {
+   "nombre": "Feria de las Flores",
+   "tradicion": "Colombia (cívica y laica)",
+   "que": "La feria de las flores de Medellín, con los silleteros cargando arreglos de flores en la espalda.",
+   "en": {
+    "nombre": "Feria de las Flores",
+    "tradicion": "Colombia (secular-civic)",
+    "que": "Medellín's flower fair, with the silleteros carrying flower arrangements on their backs.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "qixi": {
+   "nombre": "Fiesta de Qixi",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "El Pastor y la Tejedora, dos estrellas (Altair y Vega), se encuentran una vez al año en un puente de urracas; el San Valentín chino.",
+   "en": {
+    "nombre": "Qixi Festival",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The Cowherd and Weaver Girl, two stars (Altair and Vega), meet on a bridge of magpies once a year; Chinese Valentine's Day.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "tisha-bav": {
+   "nombre": "Tishá b'Av",
+   "tradicion": "Judaísmo",
+   "que": "Un ayuno de veinticinco horas que llora la destrucción del Primer y del Segundo Templo y otras desgracias de la historia judía.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Tisha B'Av",
+    "tradicion": "Judaism",
+    "que": "A twenty-five-hour fast that mourns the destruction of the First and Second Temples and other disasters of Jewish history.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "obon": {
+   "nombre": "Obon",
+   "tradicion": "Budismo",
+   "que": "Fiesta budista japonesa que recibe en casa a los espíritus de los antepasados, mezclada con costumbres sintoístas.",
+   "nota": "En julio en las regiones de Tokio y Hokkaido, en agosto en el resto",
+   "en": {
+    "nombre": "Obon",
+    "tradicion": "Buddhism",
+    "que": "Japanese Buddhist festival that welcomes the spirits of ancestors home; mixed with Shinto custom.",
+    "cuando": null,
+    "nota": "July in Tokyo and Hokkaido regions, August elsewhere"
+   }
+  },
+  "mawlid": {
+   "nombre": "Mawlid al-Nabi",
+   "tradicion": "Islam",
+   "que": "El nacimiento del profeta Mahoma, que conmemoran muchos suníes y chiíes y que algunos rechazan por considerarlo una innovación.",
+   "nota": "Arabia Saudita no lo celebra; timeanddate.com, tentativo, da el 15 de ago. de 2027 (Sri Lanka, Etiopía, Israel); La costumbre suní y chií de avistar la luna y las autoridades de Arabia Saudita, Turquía, Indonesia y Norteamérica pueden diferir en un día. Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Mawlid al-Nabi",
+    "tradicion": "Islam",
+    "que": "The birth of the Prophet Muhammad, commemorated by many Sunnis and Shia and rejected by some as an innovation.",
+    "cuando": null,
+    "nota": "Saudi Arabia does not observe it; timeanddate.com tentative 15 Aug 2027 (Sri Lanka, Ethiopia, Israel); Sunni and Shia moon-sighting practice and Saudi, Turkish, Indonesian and North American authorities can differ by a day. Begins at sundown the evening before."
+   }
+  },
+  "assumption": {
+   "nombre": "Asunción de María",
+   "tradicion": "Cristianismo (católico)",
+   "que": "María es llevada en cuerpo y alma al cielo.",
+   "en": {
+    "nombre": "Assumption of Mary",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Mary is taken up body and soul into heaven.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "parsi-new-year": {
+   "nombre": "Año Nuevo parsi (Navroz, shahenshahi)",
+   "tradicion": "Zoroastrismo",
+   "que": "El Año Nuevo de los parsis de la India, en un calendario sin años bisiestos, por eso cae en agosto.",
+   "nota": "Los zoroastrianos que siguen el calendario fasli celebran el Nouruz en marzo; timeanddate.com para la India da el 15 de ago. de 2027",
+   "en": {
+    "nombre": "Parsi New Year (Navroz, Shahenshahi)",
+    "tradicion": "Zoroastrianism",
+    "que": "New Year of the Parsis of India on a calendar without leap days, so it falls in August.",
+    "cuando": null,
+    "nota": "Zoroastrians on the Fasli calendar keep Nowruz in March; timeanddate.com India gives 15 Aug 2027"
+   }
+  },
+  "raksha-bandhan": {
+   "nombre": "Raksha Bandhan",
+   "tradicion": "Hinduismo",
+   "que": "Las hermanas les amarran a los hermanos un hilo rakhi en la muñeca y ellos les prometen protección.",
+   "en": {
+    "nombre": "Raksha Bandhan",
+    "tradicion": "Hinduism",
+    "que": "Sisters tie a rakhi thread on brothers' wrists and brothers promise protection.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "janmashtami": {
+   "nombre": "Krishna Janmashtami",
+   "tradicion": "Hinduismo",
+   "que": "El nacimiento de Krishna a la medianoche.",
+   "nota": "Las tradiciones smarta y vaisnava pueden guardarlo en días seguidos distintos",
+   "en": {
+    "nombre": "Krishna Janmashtami",
+    "tradicion": "Hinduism",
+    "que": "The birth of Krishna at midnight.",
+    "cuando": null,
+    "nota": "Smartha and Vaishnava traditions can keep adjacent days"
+   }
+  },
+  "paryushana": {
+   "nombre": "Paryushana y Samvatsari",
+   "tradicion": "Jainismo",
+   "que": "El periodo jainista principal de ayuno, estudio y confesión, que termina con 'Micchami Dukkadam' (que se me perdone todo el daño que hice).",
+   "en": {
+    "nombre": "Paryushana and Samvatsari",
+    "tradicion": "Jainism",
+    "que": "The main Jain period of fasting, study and confession, ending with 'Micchami Dukkadam' (may all the harm I did be forgiven).",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "dormition": {
+   "nombre": "Dormición de la Theotokos",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "El dormirse de María; el Ayuno de la Dormición va del 1 al 14 de agosto.",
+   "en": {
+    "nombre": "Dormition of the Theotokos",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "The falling asleep of Mary; the Dormition Fast runs 1 to 14 August.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "ganesh-chaturthi": {
+   "nombre": "Ganesh Chaturthi",
+   "tradicion": "Hinduismo",
+   "que": "Diez días que honran a Ganesha, el que quita los obstáculos, y que terminan sumergiendo imágenes de barro.",
+   "en": {
+    "nombre": "Ganesh Chaturthi",
+    "tradicion": "Hinduism",
+    "que": "Ten days that honour Ganesha, the remover of obstacles, ending with the immersion of clay images.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "onam": {
+   "nombre": "Onam",
+   "tradicion": "Hinduismo",
+   "que": "La fiesta de la cosecha de Kerala, que recibe el regreso del rey Mahabali.",
+   "en": {
+    "nombre": "Onam",
+    "tradicion": "Hinduism",
+    "que": "Kerala's harvest festival that welcomes the return of King Mahabali.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "mid-autumn": {
+   "nombre": "Fiesta de Medio Otoño",
+   "tradicion": "Taoísmo y religión popular china",
+   "que": "La luna llena de la cosecha, un día para reunir a la familia y mirar la luna; también es el Chuseok en Corea y el Tet Trung Thu en Vietnam.",
+   "en": {
+    "nombre": "Mid-Autumn Festival",
+    "tradicion": "Taoism and Chinese folk religion",
+    "que": "The harvest full moon, a day for family reunion and moon-gazing; also Chuseok in Korea and Tet Trung Thu in Vietnam.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "pitrupaksha": {
+   "nombre": "Pitrupaksha (la quincena del Shraddha)",
+   "tradicion": "Hinduismo",
+   "que": "Una quincena de ofrendas a los antepasados.",
+   "nota": "La fecha de inicio es el primer tithi (Pratipada) de Drik; el rango va hasta la última luna nueva antes de Navratri",
+   "en": {
+    "nombre": "Pitrupaksha (Shraddha fortnight)",
+    "tradicion": "Hinduism",
+    "que": "A fortnight for offerings to ancestors.",
+    "cuando": null,
+    "nota": "Start date is Drik's first tithi (Pratipada), the span runs to the last new moon before Navratri"
+   }
+  },
+  "mabon": {
+   "nombre": "Mabon (equinoccio de otoño)",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "El equinoccio de otoño en el hemisferio norte, un tiempo para dar gracias por la cosecha.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Mabon (autumn equinox)",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "The autumn equinox in the northern hemisphere, a time of thanks for the harvest.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "exaltation-cross": {
+   "nombre": "Exaltación de la Santa Cruz",
+   "tradicion": "Cristianismo (ortodoxo)",
+   "que": "Honra la Cruz y su hallazgo; los etíopes celebran el Meskel ese mismo día.",
+   "en": {
+    "nombre": "Exaltation of the Holy Cross",
+    "tradicion": "Christianity (Orthodox)",
+    "que": "Honours the Cross and its discovery; Ethiopians keep Meskel the same day.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "navratri": {
+   "nombre": "Sharad Navratri y Durga Puja",
+   "tradicion": "Hinduismo",
+   "que": "Nueve noches para la diosa Durga; en Bengala, una Durga Puja de cinco días con pandales enormes; en Guyarat se baila el garba.",
+   "en": {
+    "nombre": "Sharad Navratri and Durga Puja",
+    "tradicion": "Hinduism",
+    "que": "Nine nights for the goddess Durga; in Bengal a five-day Durga Puja with large pandals; Gujarat dances Garba.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "rosh-hashanah": {
+   "nombre": "Rosh Hashaná",
+   "tradicion": "Judaísmo",
+   "que": "El Año Nuevo judío y Día del Juicio, con el toque del shofar.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Rosh Hashanah",
+    "tradicion": "Judaism",
+    "que": "The Jewish New Year and Day of Judgement, with the sounding of the shofar.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "rosary": {
+   "nombre": "El rosario",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Una oración que se cuenta con las cuentas, por decenas, mientras se piensa en escenas de la vida de Jesús y de María.",
+   "cuando": "a diario para algunos; octubre es su mes",
+   "dia": "A diario, para algunos",
+   "en": {
+    "nombre": "The Rosary",
+    "tradicion": "Christianity (Catholic)",
+    "que": "A prayer counted on beads, in decades, while thinking of scenes from the life of Jesus and Mary.",
+    "cuando": "daily for some; October is its month",
+    "nota": ""
+   }
+  },
+  "mehregan": {
+   "nombre": "Mehregan",
+   "tradicion": "Zoroastrismo",
+   "que": "Fiesta de otoño de la amistad, el sol y la cosecha, ligada al yazata Mitra.",
+   "en": {
+    "nombre": "Mehregan",
+    "tradicion": "Zoroastrianism",
+    "que": "Autumn festival of friendship, the sun and the harvest, linked to the yazata Mithra.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "dussehra": {
+   "nombre": "Dussehra (Vijayadashami)",
+   "tradicion": "Hinduismo",
+   "que": "La victoria de Rama sobre Ravana y de Durga sobre Mahishasura.",
+   "en": {
+    "nombre": "Dussehra (Vijayadashami)",
+    "tradicion": "Hinduism",
+    "que": "Victory of Rama over Ravana and of Durga over Mahishasura.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "yom-kippur": {
+   "nombre": "Yom Kipur",
+   "tradicion": "Judaísmo",
+   "que": "El Día de la Expiación, veinticinco horas de ayuno y oración.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Yom Kippur",
+    "tradicion": "Judaism",
+    "que": "The Day of Atonement, a twenty-five-hour fast and prayer.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "sukkot": {
+   "nombre": "Sucot",
+   "tradicion": "Judaísmo",
+   "que": "La fiesta de las cabañas, que recuerda el paso por el desierto y la cosecha.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Sukkot",
+    "tradicion": "Judaism",
+    "que": "The festival of booths that remembers the desert wanderings and the harvest.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "simchat-torah": {
+   "nombre": "Sheminí Atzéret y Simjat Torá",
+   "tradicion": "Judaísmo",
+   "que": "Cierra la lectura de la Torá del año y la vuelve a empezar.",
+   "nota": "Empieza al atardecer de la víspera.",
+   "en": {
+    "nombre": "Shemini Atzeret and Simchat Torah",
+    "tradicion": "Judaism",
+    "que": "Closes the year's Torah reading and starts it again.",
+    "cuando": null,
+    "nota": "Begins at sundown the evening before."
+   }
+  },
+  "diwali": {
+   "nombre": "Diwali (Deepavali)",
+   "tradicion": "Hinduismo",
+   "que": "La fiesta de las luces: la victoria de la luz sobre la oscuridad, con el culto a Lakshmi en la noche principal.",
+   "nota": "29 de oct. en la India, 28 de oct. en Singapur: por el huso horario y la hora en que cae la luna nueva",
+   "en": {
+    "nombre": "Diwali (Deepavali)",
+    "tradicion": "Hinduism",
+    "que": "The festival of lights: the victory of light over darkness, with the worship of Lakshmi on the main night.",
+    "cuando": null,
+    "nota": "29 Oct in India, 28 Oct in Singapore: timezone and when the new moon falls"
+   }
+  },
+  "bandi-chhor": {
+   "nombre": "Bandi Chhor Divas",
+   "tradicion": "Sijismo",
+   "que": "Recuerda la liberación de Guru Hargobind del fuerte de Gwalior junto con 52 príncipes presos.",
+   "en": {
+    "nombre": "Bandi Chhor Divas",
+    "tradicion": "Sikhism",
+    "que": "Remembers Guru Hargobind's release from Gwalior fort together with 52 imprisoned princes.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "mahavir-nirvana": {
+   "nombre": "Mahavir Nirvana (el Diwali jainista)",
+   "tradicion": "Jainismo",
+   "que": "Recuerda la liberación de Mahavira, y al día siguiente el Año Nuevo jainista.",
+   "en": {
+    "nombre": "Mahavir Nirvana (Jain Diwali)",
+    "tradicion": "Jainism",
+    "que": "Remembers the liberation of Mahavira and the Jain New Year the next day.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "twin-birthdays": {
+   "nombre": "Nacimiento del Báb",
+   "tradicion": "Fe bahá'í",
+   "que": "El nacimiento del Báb en 1819 en Shiraz, el primero de los Natalicios Gemelos.",
+   "en": {
+    "nombre": "Birth of the Báb",
+    "tradicion": "Bahá'í Faith",
+    "que": "Birth of the Báb in 1819 in Shiraz, the first of the Twin Birthdays.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "day-of-dead": {
+   "nombre": "Día de Muertos",
+   "tradicion": "Sincretismo mesoamericano y católico (México)",
+   "que": "Tradición mexicana, indígena y católica, de recibir de vuelta a las almas de los muertos, inscrita por la UNESCO en 2008.",
+   "en": {
+    "nombre": "Day of the Dead (Día de Muertos)",
+    "tradicion": "Mesoamerican-Catholic syncretic (Mexico)",
+    "que": "Mexican Indigenous and Catholic tradition of welcoming back the souls of the dead, inscribed by UNESCO in 2008.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "samhain": {
+   "nombre": "Samhain",
+   "tradicion": "Neopaganismo (la Rueda del Año)",
+   "que": "La fiesta gaélica del fin de la cosecha y el comienzo de la mitad oscura del año, con los muertos cerca.",
+   "nota": "Fechas del hemisferio norte; los paganos del hemisferio sur corren la rueda seis meses",
+   "en": {
+    "nombre": "Samhain",
+    "tradicion": "Neo-Pagan (Wheel of the Year)",
+    "que": "Gaelic end-of-harvest festival and the start of the dark half of the year, with the dead close.",
+    "cuando": null,
+    "nota": "Northern-hemisphere dates; Southern Hemisphere pagans turn the wheel six months"
+   }
+  },
+  "all-saints": {
+   "nombre": "Todos los Santos",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Honra a todos los santos, los conocidos y los desconocidos.",
+   "en": {
+    "nombre": "All Saints",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Honours all the saints, known and unknown.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "all-souls": {
+   "nombre": "Día de los Fieles Difuntos",
+   "tradicion": "Cristianismo (católico)",
+   "que": "Oración por los muertos.",
+   "en": {
+    "nombre": "All Souls",
+    "tradicion": "Christianity (Catholic)",
+    "que": "Prayer for the dead.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "chhath-puja": {
+   "nombre": "Chhath Puja",
+   "tradicion": "Hinduismo",
+   "que": "Cuatro días de acción de gracias al dios sol Surya y a Chhathi Maiya, sobre todo en Bihar, Jharkhand y el oriente de Uttar Pradesh.",
+   "nota": "El rango sale de la fecha de Shashthi de Drik (4 de nov. de 2027) con la estructura de cuatro días",
+   "en": {
+    "nombre": "Chhath Puja",
+    "tradicion": "Hinduism",
+    "que": "Four days of thanksgiving to the sun god Surya and Chhathi Maiya, mainly in Bihar, Jharkhand and eastern Uttar Pradesh.",
+    "cuando": null,
+    "nota": "The span is derived from Drik's Shashthi date (4 Nov 2027) by the four-day structure"
+   }
+  },
+  "guru-nanak-gurpurab": {
+   "nombre": "Guru Nanak Gurpurab",
+   "tradicion": "Sijismo",
+   "que": "El nacimiento de Guru Nanak, el primer gurú sij; el día sij que más se celebra.",
+   "en": {
+    "nombre": "Guru Nanak Gurpurab",
+    "tradicion": "Sikhism",
+    "que": "Birth of Guru Nanak, first Sikh Guru, the most widely kept Sikh day.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "kartika-purnima": {
+   "nombre": "Kartika Purnima y Dev Deepawali",
+   "tradicion": "Hinduismo",
+   "que": "La luna llena de Kartika, con baños en el Ganges y lámparas en Benarés; ese mismo día es el Guru Nanak Gurpurab para los sijs.",
+   "en": {
+    "nombre": "Kartika Purnima and Dev Deepawali",
+    "tradicion": "Hinduism",
+    "que": "The full moon of Kartika, with bathing at the Ganges and lamps at Varanasi; the same day is Guru Nanak Gurpurab for Sikhs.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "shichi-go-san": {
+   "nombre": "Shichi-Go-San",
+   "tradicion": "Sintoísmo",
+   "que": "A los niños de 3, 5 y 7 años los llevan a un santuario para dar gracias y pedir que crezcan bien.",
+   "en": {
+    "nombre": "Shichi-Go-San",
+    "tradicion": "Shinto",
+    "que": "Children aged 3, 5 and 7 are taken to a shrine to give thanks and pray for growth.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "sahibzade": {
+   "nombre": "Días del martirio de los Sahibzade (Poh)",
+   "tradicion": "Sijismo",
+   "que": "Una semana de duelo por los cuatro hijos de Guru Gobind Singh y por Mata Gujri; los hijos menores fueron emparedados vivos en Sirhind el 26 o el 27 de diciembre.",
+   "en": {
+    "nombre": "Sahibzade Shaheedi days (Poh)",
+    "tradicion": "Sikhism",
+    "que": "A week of mourning for the four sons of Guru Gobind Singh and Mata Gujri; the younger sons were bricked up alive at Sirhind on 26 or 27 December.",
+    "cuando": null,
+    "nota": ""
+   }
+  },
+  "four-seven-eight": {
+   "nombre": "Respiración 4-7-8",
+   "tradicion": "Práctica laica (respiración, a partir del pranayama)",
+   "que": "Tomar aire en cuatro tiempos, sostener siete y soltar en ocho.",
+   "cuando": "",
+   "en": {
+    "nombre": "4-7-8 breathing",
+    "tradicion": "Secular practice (breathwork, from pranayama)",
+    "que": "Breathe in for four counts, hold for seven, breathe out for eight.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "aarti": {
+   "nombre": "Aarti y puja diaria",
+   "tradicion": "Hinduismo",
+   "que": "El culto de cada día en la casa o en el templo: lámparas que se mueven en círculos, flores, incienso, campanas y cantos.",
+   "cuando": "a diario",
+   "dia": "A diario",
+   "en": {
+    "nombre": "Aarti and daily puja",
+    "tradicion": "Hinduism",
+    "que": "Daily worship at home or in a temple: lamps waved in circles, flowers, incense, bells and songs.",
+    "cuando": "daily",
+    "nota": ""
+   }
+  },
+  "coffee-ceremony": {
+   "nombre": "Ceremonia etíope del café (buna)",
+   "tradicion": "Etiopía y Eritrea",
+   "que": "Tostar, moler y preparar el café en una olla de barro, servido en tres rondas con incienso.",
+   "cuando": "a diario o cuando hay visita",
+   "dia": "A diario o con visita",
+   "en": {
+    "nombre": "Ethiopian coffee ceremony (buna)",
+    "tradicion": "Ethiopia and Eritrea",
+    "que": "Roasting, grinding and brewing coffee in a clay pot, served in three rounds with incense.",
+    "cuando": "daily or for guests",
+    "nota": ""
+   }
+  },
+  "shinrin-yoku": {
+   "nombre": "Baño de bosque (shinrin-yoku)",
+   "tradicion": "Japón (práctica laica)",
+   "que": "Caminar despacio por un bosque para recibirlo con los sentidos.",
+   "cuando": "",
+   "en": {
+    "nombre": "Forest bathing (shinrin-yoku)",
+    "tradicion": "Japan (secular practice)",
+    "que": "Walking slowly in a forest to take it in with the senses.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "havdalah": {
+   "nombre": "Havdalá",
+   "tradicion": "Judaísmo",
+   "que": "La ceremonia corta que cierra el shabat el sábado en la noche, con vino, especias y una vela trenzada.",
+   "cuando": "cada semana, el sábado al anochecer",
+   "dia": "Cada semana",
+   "en": {
+    "nombre": "Havdalah",
+    "tradicion": "Judaism",
+    "que": "The short ceremony that ends the Sabbath on Saturday night with wine, spices and a braided candle.",
+    "cuando": "weekly, Saturday nightfall",
+    "nota": ""
+   }
+  },
+  "japa": {
+   "nombre": "Japa, el rosario de cuentas (mala)",
+   "tradicion": "Hinduismo y budismo",
+   "que": "Repetir un mantra o un nombre mientras se pasa una cuenta a la vez, muchas veces 108 cuentas.",
+   "cuando": "",
+   "en": {
+    "nombre": "Japa, prayer beads (mala)",
+    "tradicion": "Hinduism and Buddhism",
+    "que": "Repeating a mantra or name while moving one bead at a time, often 108 beads.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "jumuah": {
+   "nombre": "Yumu'a, la oración comunitaria del viernes",
+   "tradicion": "Islam",
+   "que": "La oración del mediodía del viernes, rezada en grupo en una mezquita, con sermón.",
+   "cuando": "cada semana, el viernes al mediodía",
+   "dia": "Cada semana",
+   "en": {
+    "nombre": "Jumu'ah, Friday congregational prayer",
+    "tradicion": "Islam",
+    "que": "The Friday midday prayer, said together in a mosque with a sermon.",
+    "cuando": "weekly, Friday noon",
+    "nota": ""
+   }
+  },
+  "langar": {
+   "nombre": "Langar, la cocina comunitaria",
+   "tradicion": "Sijismo",
+   "que": "Una comida gratis y compartida que se sirve en cada gurdwara a quien llegue, todos sentados juntos.",
+   "cuando": "a diario",
+   "dia": "A diario",
+   "en": {
+    "nombre": "Langar, the community kitchen",
+    "tradicion": "Sikhism",
+    "que": "A free shared meal served in every gurdwara to anyone, all seated together.",
+    "cuando": "daily",
+    "nota": ""
+   }
+  },
+  "liturgy-of-hours": {
+   "nombre": "Liturgia de las Horas (las horas monásticas)",
+   "tradicion": "Cristianismo (católico, ortodoxo, anglicano)",
+   "que": "Oración a horas fijas del día y de la noche, cantada o rezada por monjes, monjas y mucha gente laica.",
+   "cuando": "a diario",
+   "dia": "A diario",
+   "en": {
+    "nombre": "Liturgy of the Hours (the monastic hours)",
+    "tradicion": "Christianity (Catholic, Orthodox, Anglican)",
+    "que": "Prayer at set hours of the day and night, sung or said by monks, nuns and many lay people.",
+    "cuando": "daily",
+    "nota": ""
+   }
+  },
+  "salah": {
+   "nombre": "Salat, las cinco oraciones del día",
+   "tradicion": "Islam",
+   "que": "Oración cinco veces al día, a horas que marca el Sol: al amanecer, al mediodía, en la tarde, al atardecer y en la noche.",
+   "cuando": "a diario",
+   "dia": "A diario",
+   "en": {
+    "nombre": "Salah, the five daily prayers",
+    "tradicion": "Islam",
+    "que": "Prayer five times a day at times set by the Sun: dawn, noon, afternoon, sunset and night.",
+    "cuando": "daily",
+    "nota": ""
+   }
+  },
+  "sauna": {
+   "nombre": "Sauna",
+   "tradicion": "Finlandia (cultura laica)",
+   "que": "Bañarse en un cuarto caliente con el vapor del agua que se echa sobre piedras, y después refrescarse; patrimonio de la UNESCO desde 2020.",
+   "cuando": "",
+   "en": {
+    "nombre": "Sauna",
+    "tradicion": "Finland (secular culture)",
+    "que": "Bathing in a hot room with steam from water thrown on stones, then cooling off; UNESCO heritage since 2020.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "mate": {
+   "nombre": "Compartir el mate",
+   "tradicion": "Argentina, Uruguay, Paraguay y el sur de Brasil (cultura laica)",
+   "que": "Un solo mate de yerba que pasa de mano en mano en una ronda; lo vuelve a llenar quien ceba.",
+   "cuando": "",
+   "en": {
+    "nombre": "Sharing mate",
+    "tradicion": "Argentina, Uruguay, Paraguay, southern Brazil (secular culture)",
+    "que": "One gourd of yerba mate passed around a circle, refilled by the person who serves.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "sound-bath": {
+   "nombre": "Cuencos tibetanos y baños de sonido",
+   "tradicion": "Práctica laica (cuencos del Himalaya)",
+   "que": "Cuencos que se golpean o se frotan por el borde para que suenen mientras la gente descansa y escucha.",
+   "cuando": "",
+   "en": {
+    "nombre": "Singing bowls and sound baths",
+    "tradicion": "Secular practice (Himalayan bowls)",
+    "que": "Bowls struck or rimmed to ring while people rest and listen.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "uposatha": {
+   "nombre": "Uposatha, los días de luna",
+   "tradicion": "Budismo",
+   "que": "Días de observancia en la luna nueva, la llena y los cuartos, cuando los budistas laicos pueden guardar preceptos de más y visitar los templos.",
+   "cuando": "cuatro veces por mes lunar",
+   "en": {
+    "nombre": "Uposatha, the moon days",
+    "tradicion": "Buddhism",
+    "que": "Observance days at the new, full and quarter moons, when lay Buddhists may keep extra precepts and visit temples.",
+    "cuando": "four times a lunar month",
+    "nota": ""
+   }
+  },
+  "labyrinth": {
+   "nombre": "Caminar un laberinto",
+   "tradicion": "Cristianismo (medieval) y laico",
+   "que": "Recorrer despacio un solo camino que da vueltas hasta el centro y de regreso, como oración o reflexión.",
+   "cuando": "",
+   "en": {
+    "nombre": "Walking a labyrinth",
+    "tradicion": "Christianity (medieval) and secular",
+    "que": "Walking a single winding path to the centre and back, slowly, as prayer or reflection.",
+    "cuando": "anytime",
+    "nota": ""
+   }
+  },
+  "wudu": {
+   "nombre": "Wudu, la ablución antes de orar",
+   "tradicion": "Islam",
+   "que": "Lavarse las manos, la boca, la nariz, la cara, los brazos, la cabeza y los pies en un orden fijo antes de la oración.",
+   "cuando": "antes de cada oración",
+   "en": {
+    "nombre": "Wudu, washing before prayer",
+    "tradicion": "Islam",
+    "que": "Washing hands, mouth, nose, face, arms, head and feet in a set order before prayer.",
+    "cuando": "before each prayer",
+    "nota": ""
+   }
+  }
+ }
+}

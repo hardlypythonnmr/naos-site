@@ -20,9 +20,9 @@ DESCRIPTION:Sets China's benchmark lending rates\; read for credit easing a
  glish.www.gov.cn 2019)\; the 2019 notice said 9:30 Beijing\, the listing s
  ays 9:00. Time not confirmed by the PBoC.\n\nSource: FinanceCalendar listi
  ng (PBoC LPR October 2026). https://www.financecalendar.com/?p=2301\n\nNAO
- S Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-10-20-
- pboc-loan-prime-rates-1y-5y-for-october\n\nDescriptive\, not financial adv
- ice.
+ S Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-1
+ 0-20-pboc-loan-prime-rates-1y-5y-for-october\n\nDescriptive\, not financia
+ l advice.
 URL:https://www.financecalendar.com/?p=2301
 CATEGORIES:Central banks
 LOCATION:China
@@ -44,8 +44,8 @@ DESCRIPTION:Hints on the franc and the December SNB decision (no rate decis
  ion in this window).\n\nTime: 07:30 UTC\, 09:30 Europe/Zurich.\n\nSource: 
  Swiss National Bank\, event schedule. https://www.snb.ch/en/services-event
  s/digital-services/event-schedule\n\nNAOS Upcoming: https://hardlypythonnm
- r.github.io/naos/agenda.html#2026-10-22-snb-summary-of-monetary-policy-dis
- cussion\n\nDescriptive\, not financial advice.
+ r.github.io/naos-site/agenda.html#2026-10-22-snb-summary-of-monetary-polic
+ y-discussion\n\nDescriptive\, not financial advice.
 URL:https://www.snb.ch/en/services-events/digital-services/event-schedule
 CATEGORIES:Central banks
 LOCATION:Switzerland
@@ -66,8 +66,9 @@ SUMMARY:Bank of Canada rate announcement and Monetary Policy Report
 DESCRIPTION:Moves the Canadian dollar and Canadian yields.\n\nTime: 13:45 U
  TC\, 09:45 America/New_York.\n\nSource: Bank of Canada\, upcoming events. 
  https://www.bankofcanada.ca/press/upcoming-events/\n\nNAOS Upcoming: https
- ://hardlypythonnmr.github.io/naos/agenda.html#2026-10-28-bank-of-canada-ra
- te-announcement-and-monetary-po\n\nDescriptive\, not financial advice.
+ ://hardlypythonnmr.github.io/naos-site/agenda.html#2026-10-28-bank-of-cana
+ da-rate-announcement-and-monetary-po\n\nDescriptive\, not financial advice
+ .
 URL:https://www.bankofcanada.ca/press/upcoming-events/
 CATEGORIES:Central banks
 LOCATION:Canada
@@ -89,8 +90,8 @@ DESCRIPTION:The fed funds path sets the tone for the dollar\, Treasuries\,
  equities and crypto.\n\nTime: 18:00 UTC\, 14:00 America/New_York.\n\nSourc
  e: Federal Reserve\, October 2026 calendar. https://www.federalreserve.gov
  /newsevents/2026-october.htm\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2026-10-28-fomc-statement-press-conference-14-30-e
- t-chair-k\n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2026-10-28-fomc-statement-press-conference-14
+ -30-et-chair-k\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/newsevents/2026-october.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -115,8 +116,8 @@ DESCRIPTION:Moves the euro and euro-area bonds.\n\nTime: 13:45 UTC\, 14:45
  or the 10 Sep meeting\; the 29 Oct time is not posted yet.\n\nSource: ECB\
  , Governing Council meeting calendar. https://www.ecb.europa.eu/press/cale
  ndars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.g
- ithub.io/naos/agenda.html#2026-10-29-ecb-rate-decision-and-press-conferenc
- e-president\n\nDescriptive\, not financial advice.
+ ithub.io/naos-site/agenda.html#2026-10-29-ecb-rate-decision-and-press-conf
+ erence-president\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -140,9 +141,9 @@ DESCRIPTION:Moves the yen and JGB yields\; carry trades are sensitive to it
  .\n\nTime not set by the source\; listed as an all-day event.\n\nNote: Dec
  ision time not fixed in advance (released when the meeting ends).\n\nSourc
  e: Bank of Japan\, MPM schedule. https://www.boj.or.jp/en/mopo/mpmsche_min
- u/index.htm\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agend
- a.html#2026-10-30-bank-of-japan-policy-decision-and-outlook-report\n\nDesc
- riptive\, not financial advice.
+ u/index.htm\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/
+ agenda.html#2026-10-30-bank-of-japan-policy-decision-and-outlook-report\n\
+ nDescriptive\, not financial advice.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -168,8 +169,8 @@ DESCRIPTION:Moves the peso and TES\; policy rate is 12.25% after September'
  2026 decision calendar. https://www.portafolio.co/economia/gobierno/estas-
  son-las-fechas-clave-en-2026-para-las-decisiones-sobre-la-tasa-de-interes-
  del-banco-de-la-republica-487296\n\nNAOS Upcoming: https://hardlypythonnmr
- .github.io/naos/agenda.html#2026-10-30-banco-de-la-republica-colombia-rate
- -decision\n\nDescriptive\, not financial advice.
+ .github.io/naos-site/agenda.html#2026-10-30-banco-de-la-republica-colombia
+ -rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.portafolio.co/economia/gobierno/estas-son-las-fechas-clave-
  en-2026-para-las-decisiones-sobre-la-tasa-de-interes-del-banco-de-la-repub
  lica-487296
@@ -194,8 +195,8 @@ DESCRIPTION:Moves the Australian dollar and local rates.\n\nTime: 03:30 UTC
  schedule (SMP 2.30 pm\, 3 Nov\; Board meets 2 to 3 Nov). https://www.rba.g
  ov.au/schedules-events/\n\nAlso: https://www.rba.gov.au/schedules-events/b
  oard-meeting-schedules.html\n\nNAOS Upcoming: https://hardlypythonnmr.gith
- ub.io/naos/agenda.html#2026-11-03-rba-decision-and-statement-on-monetary-p
- olicy\n\nDescriptive\, not financial advice.
+ ub.io/naos-site/agenda.html#2026-11-03-rba-decision-and-statement-on-monet
+ ary-policy\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -221,9 +222,9 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  noticias/copom-em-2026-tera-oito-reunioes-veja-o-cronograma-divulgado-pelo
  -bc-113749/\n\nAlso: https://borainvestir.b3.com.br/noticias/copom-tera-8-
  reunioes-em-2026-veja-calendario-e-projecao-para-a-selic/\n\nNAOS Upcoming
- : https://hardlypythonnmr.github.io/naos/agenda.html#2026-11-04-brazil-cop
- om-selic-decision-meeting-3-to-4-nov\n\nDescriptive\, not financial advice
- .
+ : https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-11-04-brazi
+ l-copom-selic-decision-meeting-3-to-4-nov\n\nDescriptive\, not financial a
+ dvice.
 URL:https://investidor10.com.br/amp/noticias/copom-em-2026-tera-oito-reunio
  es-veja-o-cronograma-divulgado-pelo-bc-113749/
 CATEGORIES:Central banks
@@ -247,8 +248,8 @@ DESCRIPTION:Moves sterling and gilts.\n\nTime: 12:00 UTC\, 12:00 Europe/Lon
  don.\n\nSource: Bank of England\, November 2026 Monetary Policy Summary (t
  o be published at 12pm). https://www.bankofengland.co.uk/monetary-policy-s
  ummary-and-minutes/2026/november-2026\n\nNAOS Upcoming: https://hardlypyth
- onnmr.github.io/naos/agenda.html#2026-11-05-bank-of-england-bank-rate-deci
- sion-and-monetary\n\nDescriptive\, not financial advice.
+ onnmr.github.io/naos-site/agenda.html#2026-11-05-bank-of-england-bank-rate
+ -decision-and-monetary\n\nDescriptive\, not financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/202
  6/november-2026
 CATEGORIES:Central banks
@@ -270,8 +271,8 @@ DESCRIPTION:Moves the peso and Mexican rates.\n\nTime: 19:00 UTC\, 13:00 Am
  erica/Mexico_City.\n\nSource: BBVA Research\, Agenda Económica 2026 (Banx
  ico calendar\; 13:00 Mexico City). https://www.bbvaresearch.com/wp-content
  /uploads/2026/03/AgendaEconomica_2026.pdf\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2026-11-05-banxico-rate-decision\n\nD
- escriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2026-11-05-banxico-rate-decision
+ \n\nDescriptive\, not financial advice.
 URL:https://www.bbvaresearch.com/wp-content/uploads/2026/03/AgendaEconomica
  _2026.pdf
 CATEGORIES:Central banks
@@ -293,8 +294,8 @@ SUMMARY:Bank of Canada Summary of Deliberations
 DESCRIPTION:Detail behind the 28 Oct decision.\n\nTime: 18:30 UTC\, 13:30 A
  merica/Toronto.\n\nSource: Bank of Canada\, upcoming events. https://www.b
  ankofcanada.ca/press/upcoming-events/\n\nNAOS Upcoming: https://hardlypyth
- onnmr.github.io/naos/agenda.html#2026-11-10-bank-of-canada-summary-of-deli
- berations\n\nDescriptive\, not financial advice.
+ onnmr.github.io/naos-site/agenda.html#2026-11-10-bank-of-canada-summary-of
+ -deliberations\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/press/upcoming-events/
 CATEGORIES:Central banks
 LOCATION:Canada
@@ -317,8 +318,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 6-12-08-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2026-12-08-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -344,8 +345,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2026-12-09-fomc-statement-and-s
- ummary-of-economic-projectio\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2026-12-09-fomc-statement-
+ and-summary-of-economic-projectio\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -369,8 +370,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2026-12-09-bank-of-canada-rate-announ
- cement\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2026-12-09-bank-of-canada-rate-a
+ nnouncement\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -395,8 +396,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  timentos / Investidor10\, on the BCB Copom calendar. https://investidor10.
  com.br/amp/noticias/copom-em-2026-tera-oito-reunioes-veja-o-cronograma-div
  ulgado-pelo-bc-113749/\n\nNAOS Upcoming: https://hardlypythonnmr.github.io
- /naos/agenda.html#2026-12-09-brazil-copom-selic-decision\n\nDescriptive\, 
- not financial advice.
+ /naos-site/agenda.html#2026-12-09-brazil-copom-selic-decision\n\nDescripti
+ ve\, not financial advice.
 URL:https://investidor10.com.br/amp/noticias/copom-em-2026-tera-oito-reunio
  es-veja-o-cronograma-divulgado-pelo-bc-113749/
 CATEGORIES:Central banks
@@ -418,9 +419,9 @@ SUMMARY:SNB monetary policy assessment
 DESCRIPTION:Sets Swiss rates\; moves the franc\, a haven gauge.\n\nTime: 08
  :30 UTC\, 09:30 Europe/Zurich.\n\nSource: Swiss National Bank\, event sche
  dule. https://www.snb.ch/en/services-events/digital-services/event-schedul
- e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 6-12-10-snb-monetary-policy-assessment\n\nDescriptive\, not financial advi
- ce.
+ e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2026-12-10-snb-monetary-policy-assessment\n\nDescriptive\, not financial
+  advice.
 URL:https://www.snb.ch/en/services-events/digital-services/event-schedule
 CATEGORIES:Central banks
 LOCATION:Switzerland
@@ -444,8 +445,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2026-12-17-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2026-12-17-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -468,9 +469,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 12:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-12-17
- -bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not finan
- cial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-
+ 12-17-bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not 
+ financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -491,8 +492,8 @@ DESCRIPTION:Moves the peso and Mexican rates.\n\nTime: 19:00 UTC\, 13:00 Am
  erica/Mexico_City.\n\nSource: Banco de México\, Calendario 2026 de anunci
  os de política monetaria (13:00 hours). https://www.banxico.org.mx/politi
  ca-monetaria/d/%7B3B4BDA5B-E7E8-E414-2066-DA0CB3F7C36F%7D.pdf\n\nNAOS Upco
- ming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-12-17-banxic
- o-rate-decision\n\nDescriptive\, not financial advice.
+ ming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2026-12-17-b
+ anxico-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.banxico.org.mx/politica-monetaria/d/%7B3B4BDA5B-E7E8-E414-2
  066-DA0CB3F7C36F%7D.pdf
 CATEGORIES:Central banks
@@ -516,8 +517,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2026-12
- -18-bank-of-japan-policy-decision\n\nDescriptive\, not financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 26-12-18-bank-of-japan-policy-decision\n\nDescriptive\, not financial advi
+ ce.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -542,8 +544,8 @@ DESCRIPTION:Moves the peso and TES.\n\nTime not set by the source\; listed
  , BanRep 2026 decision calendar. https://www.portafolio.co/economia/gobier
  no/estas-son-las-fechas-clave-en-2026-para-las-decisiones-sobre-la-tasa-de
  -interes-del-banco-de-la-republica-487296\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2026-12-18-banco-de-la-republica-colo
- mbia-rate-decision\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2026-12-18-banco-de-la-republica
+ -colombia-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.portafolio.co/economia/gobierno/estas-son-las-fechas-clave-
  en-2026-para-las-decisiones-sobre-la-tasa-de-interes-del-banco-de-la-repub
  lica-487296
@@ -569,9 +571,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-01
- -22-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\, not 
- financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-01-22-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\,
+  not financial advice.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -596,8 +598,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-01-27-fomc-statement-press
- -conference-14-30-et\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-01-27-fomc-statement-
+ press-conference-14-30-et\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -620,8 +622,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-01-27-bank-of-canada-rate-announ
- cement-and-monetary-po\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-01-27-bank-of-canada-rate-a
+ nnouncement-and-monetary-po\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -645,8 +647,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-01-27-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-01-27-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -670,8 +672,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-02-04-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-02-04-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -695,9 +697,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 12:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-02-04
- -bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, not fin
- ancial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 02-04-bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, no
+ t financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -721,8 +723,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-02-09-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-02-09-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -745,8 +747,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-03-03-bank-of-canada-rate-announ
- cement\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-03-03-bank-of-canada-rate-a
+ nnouncement\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -773,8 +775,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-03-17-fomc-statement-and-s
- ummary-of-economic-projectio\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-03-17-fomc-statement-
+ and-summary-of-economic-projectio\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -798,8 +800,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-03-17-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-03-17-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -823,8 +825,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-03-18-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-03-18-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -847,9 +849,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 12:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-03-18
- -bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not finan
- cial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 03-18-bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not 
+ financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -872,8 +874,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-03
- -18-bank-of-japan-policy-decision\n\nDescriptive\, not financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-03-18-bank-of-japan-policy-decision\n\nDescriptive\, not financial advi
+ ce.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -894,9 +897,9 @@ SUMMARY:SNB monetary policy assessment
 DESCRIPTION:Sets Swiss rates\; moves the franc\, a haven gauge.\n\nTime: 08
  :30 UTC\, 09:30 Europe/Zurich.\n\nSource: Swiss National Bank\, event sche
  dule. https://www.snb.ch/en/services-events/digital-services/event-schedul
- e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-03-18-snb-monetary-policy-assessment\n\nDescriptive\, not financial advi
- ce.
+ e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-03-18-snb-monetary-policy-assessment\n\nDescriptive\, not financial
+  advice.
 URL:https://www.snb.ch/en/services-events/digital-services/event-schedule
 CATEGORIES:Central banks
 LOCATION:Switzerland
@@ -919,8 +922,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-03-23-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-03-23-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -945,8 +948,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-04-28-fomc-statement-press
- -conference-14-30-et\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-04-28-fomc-statement-
+ press-conference-14-30-et\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -970,9 +973,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-04
- -28-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\, not 
- financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-04-28-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\,
+  not financial advice.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -995,8 +998,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-04-28-bank-of-canada-rate-announ
- cement-and-monetary-po\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-04-28-bank-of-canada-rate-a
+ nnouncement-and-monetary-po\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -1020,8 +1023,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-04-28-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-04-28-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -1045,8 +1048,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-04-29-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-04-29-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -1070,9 +1073,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 11:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-04-29
- -bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, not fin
- ancial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 04-29-bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, no
+ t financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -1096,8 +1099,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-05-04-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-05-04-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -1120,8 +1123,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-06-02-bank-of-canada-rate-announ
- cement\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-06-02-bank-of-canada-rate-a
+ nnouncement\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -1148,8 +1151,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-06-09-fomc-statement-and-s
- ummary-of-economic-projectio\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-06-09-fomc-statement-
+ and-summary-of-economic-projectio\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -1174,8 +1177,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-06-10-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-06-10-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -1198,8 +1201,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-06
- -11-bank-of-japan-policy-decision\n\nDescriptive\, not financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-06-11-bank-of-japan-policy-decision\n\nDescriptive\, not financial advi
+ ce.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -1222,8 +1226,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-06-16-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-06-16-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -1246,9 +1250,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 11:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-06-17
- -bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not finan
- cial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 06-17-bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not 
+ financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -1271,8 +1275,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-06-22-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-06-22-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -1293,9 +1297,9 @@ SUMMARY:SNB monetary policy assessment
 DESCRIPTION:Sets Swiss rates\; moves the franc\, a haven gauge.\n\nTime: 07
  :30 UTC\, 09:30 Europe/Zurich.\n\nSource: Swiss National Bank\, event sche
  dule. https://www.snb.ch/en/services-events/digital-services/event-schedul
- e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-06-24-snb-monetary-policy-assessment\n\nDescriptive\, not financial advi
- ce.
+ e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-06-24-snb-monetary-policy-assessment\n\nDescriptive\, not financial
+  advice.
 URL:https://www.snb.ch/en/services-events/digital-services/event-schedule
 CATEGORIES:Central banks
 LOCATION:Switzerland
@@ -1318,8 +1322,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-07-21-bank-of-canada-rate-announ
- cement-and-monetary-po\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-07-21-bank-of-canada-rate-a
+ nnouncement-and-monetary-po\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -1344,8 +1348,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-07-22-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-07-22-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -1369,9 +1373,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-07
- -22-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\, not 
- financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-07-22-bank-of-japan-policy-decision-and-outlook-report\n\nDescriptive\,
+  not financial advice.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -1396,8 +1400,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-07-28-fomc-statement-press
- -conference-14-30-et\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-07-28-fomc-statement-
+ press-conference-14-30-et\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -1421,9 +1425,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 11:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-07-29
- -bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, not fin
- ancial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 07-29-bank-of-england-bank-rate-decision-and-minutes-w\n\nDescriptive\, no
+ t financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -1447,8 +1451,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-08-04-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-08-04-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -1471,8 +1475,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-08-10-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-08-10-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
@@ -1495,8 +1499,8 @@ DESCRIPTION:Sets Canadian rates\; moves the loonie and Canadian bonds.\n\nT
  schedule press release (Jul 2026\; reconfirms Dec 2026). https://www.banko
  fcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rat
  e-announcements-other-major-publications/\n\nNAOS Upcoming: https://hardly
- pythonnmr.github.io/naos/agenda.html#2027-09-08-bank-of-canada-rate-announ
- cement\n\nDescriptive\, not financial advice.
+ pythonnmr.github.io/naos-site/agenda.html#2027-09-08-bank-of-canada-rate-a
+ nnouncement\n\nDescriptive\, not financial advice.
 URL:https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule
  -policy-interest-rate-announcements-other-major-publications/
 CATEGORIES:Central banks
@@ -1521,8 +1525,8 @@ DESCRIPTION:Sets euro area rates\; moves the euro\, Bunds and periphery spr
  conference)\; 14:15 CET/CEST is the usual decision time.\n\nSource: ECB\, 
  Governing Council meeting calendar. https://www.ecb.europa.eu/press/calend
  ars/mgcgc/html/index.en.html\n\nNAOS Upcoming: https://hardlypythonnmr.git
- hub.io/naos/agenda.html#2027-09-09-ecb-rate-decision-and-press-conference\
- n\nDescriptive\, not financial advice.
+ hub.io/naos-site/agenda.html#2027-09-09-ecb-rate-decision-and-press-confer
+ ence\n\nDescriptive\, not financial advice.
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 CATEGORIES:Central banks
 LOCATION:Euro area
@@ -1548,8 +1552,8 @@ DESCRIPTION:Sets the federal funds rate\; reprices Treasuries\, the dollar
   dates are tentative until confirmed at the preceding meeting.\n\nSource: 
  Federal Reserve\, FOMC meeting calendars (2026 and 2027). https://www.fede
  ralreserve.gov/monetarypolicy/fomccalendars.htm\n\nNAOS Upcoming: https://
- hardlypythonnmr.github.io/naos/agenda.html#2027-09-15-fomc-statement-and-s
- ummary-of-economic-projectio\n\nDescriptive\, not financial advice.
+ hardlypythonnmr.github.io/naos-site/agenda.html#2027-09-15-fomc-statement-
+ and-summary-of-economic-projectio\n\nDescriptive\, not financial advice.
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 CATEGORIES:Central banks
 LOCATION:United States
@@ -1573,9 +1577,9 @@ DESCRIPTION:Sets UK rates\; moves sterling and gilts.\n\nTime: 11:00 UTC\,
  e confirmed by the BoE\; 12:00 UK is the usual announcement time\, not sta
  ted on that page.\n\nSource: Bank of England\, MPC dates for 2026 and 2027
  . https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates\n\nNA
- OS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-09-16
- -bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not finan
- cial advice.
+ OS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#2027-
+ 09-16-bank-of-england-bank-rate-decision-and-minutes\n\nDescriptive\, not 
+ financial advice.
 URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 CATEGORIES:Central banks
 LOCATION:United Kingdom
@@ -1598,8 +1602,9 @@ DESCRIPTION:Sets Japanese rates\; moves the yen\, JGBs and global carry tra
  Second day of a two-day meeting\; the BoJ announces when the meeting ends\
  , no fixed time.\n\nSource: Bank of Japan\, Monetary Policy Meetings sched
  ule (2026\, 2027). https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm\n\
- nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#2027-09
- -22-bank-of-japan-policy-decision\n\nDescriptive\, not financial advice.
+ nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.html#20
+ 27-09-22-bank-of-japan-policy-decision\n\nDescriptive\, not financial advi
+ ce.
 URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 CATEGORIES:Central banks
 LOCATION:Japan
@@ -1622,8 +1627,8 @@ DESCRIPTION:Moves the real and Brazilian rates.\n\nTime: 21:30 UTC\, 18:30
  not load). 18:30 Brasília is the usual release time.\n\nSource: EQI Inves
  timentos / Investidor10\, on the BCB Copom calendar. https://euqueroinvest
  ir.com/economia/copom-tera-oito-reunioes-em-2027\n\nNAOS Upcoming: https:/
- /hardlypythonnmr.github.io/naos/agenda.html#2027-09-22-brazil-copom-selic-
- decision\n\nDescriptive\, not financial advice.
+ /hardlypythonnmr.github.io/naos-site/agenda.html#2027-09-22-brazil-copom-s
+ elic-decision\n\nDescriptive\, not financial advice.
 URL:https://euqueroinvestir.com/economia/copom-tera-oito-reunioes-em-2027
 CATEGORIES:Central banks
 LOCATION:Brazil
@@ -1644,9 +1649,9 @@ SUMMARY:SNB monetary policy assessment
 DESCRIPTION:Sets Swiss rates\; moves the franc\, a haven gauge.\n\nTime: 07
  :30 UTC\, 09:30 Europe/Zurich.\n\nSource: Swiss National Bank\, event sche
  dule. https://www.snb.ch/en/services-events/digital-services/event-schedul
- e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-09-23-snb-monetary-policy-assessment\n\nDescriptive\, not financial advi
- ce.
+ e\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-09-23-snb-monetary-policy-assessment\n\nDescriptive\, not financial
+  advice.
 URL:https://www.snb.ch/en/services-events/digital-services/event-schedule
 CATEGORIES:Central banks
 LOCATION:Switzerland
@@ -1669,8 +1674,8 @@ DESCRIPTION:Sets Australian rates\; moves the Aussie dollar\, a China and c
   14:30 Sydney is the usual release time\, not stated on the schedule page.
  \n\nSource: Reserve Bank of Australia\, Monetary Policy Board meeting sche
  dules. https://www.rba.gov.au/schedules-events/board-meeting-schedules.htm
- l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos/agenda.html#202
- 7-09-28-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
+ l\n\nNAOS Upcoming: https://hardlypythonnmr.github.io/naos-site/agenda.htm
+ l#2027-09-28-rba-cash-rate-decision\n\nDescriptive\, not financial advice.
 URL:https://www.rba.gov.au/schedules-events/board-meeting-schedules.html
 CATEGORIES:Central banks
 LOCATION:Australia
