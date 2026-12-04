@@ -1,0 +1,11 @@
+{
+ "nota": "What has a public date, edited by hand (4-dic-2026). Only YouTube links of pieces with a public time go here: no video or audio file of an unreleased piece is ever put on the site. construir-experimentos.mjs shows a link only when url is a YouTube link and sale_utc is set. 'en_produccion' lists rituals being made, shown as text only.",
+ "rituales": {
+  "hanukkah": { "pieza": "Short", "url": "https://www.youtube.com/shorts/BGTllO3MbYU", "sale_utc": "2026-12-04T22:00:00Z" }
+ },
+ "en_produccion": { "rituales": ["sabbath"] },
+ "calendario": {
+  "S26-W50-fri": { "nombre": "S01", "url": "https://www.youtube.com/shorts/SlE3p0burMU", "sale_utc": "2026-12-04T23:00:00Z" },
+  "S26-W50-sun": { "nombre": "S02", "url": "https://www.youtube.com/shorts/YBC_QLXkNUY", "sale_utc": "2026-12-06T23:00:00Z" }
+ }
+}

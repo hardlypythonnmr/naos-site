@@ -1,0 +1,270 @@
+{
+ "nota": "Imported by scripts/importar-experimentos.mjs from n-system almanac-2027/signs/sky_retro.json (2026-12-04T00:37:30Z). Method: skyfield, JPL DE440s, geocentric apparent ecliptic longitude of date (tropical); stations by speed sign change, middle by elongation 0 or 180, bisection. Local dates are Medellín (UTC-5). mkm is million km from Earth at the middle event. Do not edit by hand.",
+ "generado": "2026-12-04T00:37:30Z",
+ "retros": [
+  {
+   "planeta": "Mercury",
+   "retro": {
+    "utc": "2027-02-09T17:35:37Z",
+    "local": "2027-02-09",
+    "signo": "Pisces",
+    "grado": 5.98
+   },
+   "directo": {
+    "utc": "2027-03-03T12:34:55Z",
+    "local": "2027-03-03",
+    "signo": "Aquarius",
+    "grado": 20.92
+   },
+   "medio": {
+    "tipo": "inferior conjunction",
+    "utc": "2027-02-18T16:39:01Z",
+    "local": "2027-02-18",
+    "signo": "Aquarius",
+    "mkm": 96.3
+   },
+   "dias": 21.8,
+   "signos": [
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  {
+   "planeta": "Mercury",
+   "retro": {
+    "utc": "2027-06-10T18:16:14Z",
+    "local": "2027-06-10",
+    "signo": "Cancer",
+    "grado": 6.36
+   },
+   "directo": {
+    "utc": "2027-07-04T19:37:41Z",
+    "local": "2027-07-04",
+    "signo": "Gemini",
+    "grado": 27.47
+   },
+   "medio": {
+    "tipo": "inferior conjunction",
+    "utc": "2027-06-23T07:59:34Z",
+    "local": "2027-06-23",
+    "signo": "Cancer",
+    "mkm": 83.2
+   },
+   "dias": 24.1,
+   "signos": [
+    "Gemini",
+    "Cancer"
+   ]
+  },
+  {
+   "planeta": "Mercury",
+   "retro": {
+    "utc": "2027-10-07T14:33:24Z",
+    "local": "2027-10-07",
+    "signo": "Scorpio",
+    "grado": 4.93
+   },
+   "directo": {
+    "utc": "2027-10-28T14:12:32Z",
+    "local": "2027-10-28",
+    "signo": "Libra",
+    "grado": 19.31
+   },
+   "medio": {
+    "tipo": "inferior conjunction",
+    "utc": "2027-10-19T15:30:38Z",
+    "local": "2027-10-19",
+    "signo": "Libra",
+    "mkm": 99.9
+   },
+   "dias": 21,
+   "signos": [
+    "Libra",
+    "Scorpio"
+   ]
+  },
+  {
+   "planeta": "Mars",
+   "retro": {
+    "utc": "2027-01-10T12:58:37Z",
+    "local": "2027-01-10",
+    "signo": "Virgo",
+    "grado": 10.43
+   },
+   "directo": {
+    "utc": "2027-04-01T14:08:53Z",
+    "local": "2027-04-01",
+    "signo": "Leo",
+    "grado": 20.93
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-02-19T15:50:55Z",
+    "local": "2027-02-19",
+    "signo": "Virgo",
+    "mkm": 101.4
+   },
+   "dias": 81,
+   "signos": [
+    "Leo",
+    "Virgo"
+   ]
+  },
+  {
+   "planeta": "Jupiter",
+   "retro": {
+    "utc": "2026-12-13T00:56:33Z",
+    "local": "2026-12-12",
+    "signo": "Leo",
+    "grado": 27.02
+   },
+   "directo": {
+    "utc": "2027-04-13T02:11:42Z",
+    "local": "2027-04-12",
+    "signo": "Leo",
+    "grado": 17
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-02-11T00:28:48Z",
+    "local": "2027-02-10",
+    "signo": "Leo",
+    "mkm": 652.4
+   },
+   "dias": 121.1,
+   "signos": [
+    "Leo"
+   ]
+  },
+  {
+   "planeta": "Saturn",
+   "retro": {
+    "utc": "2027-08-09T18:06:08Z",
+    "local": "2027-08-09",
+    "signo": "Aries",
+    "grado": 27.88
+   },
+   "directo": {
+    "utc": "2027-12-24T02:46:26Z",
+    "local": "2027-12-23",
+    "signo": "Aries",
+    "grado": 21.02
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-10-18T00:35:33Z",
+    "local": "2027-10-17",
+    "signo": "Aries",
+    "mkm": 1245.6
+   },
+   "dias": 136.4,
+   "signos": [
+    "Aries"
+   ]
+  },
+  {
+   "planeta": "Uranus",
+   "retro": {
+    "utc": "2026-09-10T18:27:45Z",
+    "local": "2026-09-10",
+    "signo": "Gemini",
+    "grado": 5.7
+   },
+   "directo": {
+    "utc": "2027-02-08T12:29:10Z",
+    "local": "2027-02-08",
+    "signo": "Gemini",
+    "grado": 1.68
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2026-11-25T22:41:17Z",
+    "local": "2026-11-25",
+    "signo": "Gemini",
+    "mkm": 2759.2
+   },
+   "dias": 150.8,
+   "signos": [
+    "Gemini"
+   ]
+  },
+  {
+   "planeta": "Uranus",
+   "retro": {
+    "utc": "2027-09-15T09:09:29Z",
+    "local": "2027-09-15",
+    "signo": "Gemini",
+    "grado": 9.96
+   },
+   "directo": {
+    "utc": "2028-02-12T23:48:39Z",
+    "local": "2028-02-12",
+    "signo": "Gemini",
+    "grado": 5.93
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-11-30T09:21:53Z",
+    "local": "2027-11-30",
+    "signo": "Gemini",
+    "mkm": 2749.1
+   },
+   "dias": 150.6,
+   "signos": [
+    "Gemini"
+   ]
+  },
+  {
+   "planeta": "Neptune",
+   "retro": {
+    "utc": "2027-07-09T22:42:17Z",
+    "local": "2027-07-09",
+    "signo": "Aries",
+    "grado": 6.66
+   },
+   "directo": {
+    "utc": "2027-12-15T09:07:58Z",
+    "local": "2027-12-15",
+    "signo": "Aries",
+    "grado": 3.85
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-09-28T14:18:50Z",
+    "local": "2027-09-28",
+    "signo": "Aries",
+    "mkm": 4318.6
+   },
+   "dias": 158.4,
+   "signos": [
+    "Aries"
+   ]
+  },
+  {
+   "planeta": "Pluto",
+   "retro": {
+    "utc": "2027-05-08T12:55:10Z",
+    "local": "2027-05-08",
+    "signo": "Aquarius",
+    "grado": 7.18
+   },
+   "directo": {
+    "utc": "2027-10-18T03:50:22Z",
+    "local": "2027-10-17",
+    "signo": "Aquarius",
+    "grado": 4.75
+   },
+   "medio": {
+    "tipo": "opposition",
+    "utc": "2027-07-29T06:47:39Z",
+    "local": "2027-07-29",
+    "signo": "Aquarius",
+    "mkm": 5207.2
+   },
+   "dias": 162.6,
+   "signos": [
+    "Aquarius"
+   ]
+  }
+ ]
+}
