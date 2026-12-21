@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviewer page · n system</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap wide">
+<header><a href="index.html">Our app</a></header>
+<h1>Reviewer page</h1>
+<p class="lead">Sign in with a Facebook account that manages a Page, then read and answer that Page’s messages and comments. Replies sent here are real.</p>
+
+<details open>
+  <summary>Before you start</summary>
+  <ul>
+    <li>Use an account that manages a Facebook Page with an Instagram professional account linked to it.</li>
+    <li>To test messages, first send that Instagram account or Page a message from a second account. A reply can be sent for 24 hours after it.</li>
+    <li>In the Instagram app, allow access to messages: Settings, Messages and story replies, Message controls, Connected tools, Allow access to messages.</li>
+    <li>To test comments, comment on one of the account’s posts from a second account.</li>
+  </ul>
+</details>
+
+<noscript><p>This page needs JavaScript.</p></noscript>
+<div id="setup-status" class="msg" role="status"></div>
+
+<section class="step" aria-labelledby="h-signin">
+  <h2 id="h-signin">1. Sign in</h2>
+  <p><button type="button" id="login" disabled>Continue with Facebook</button> <button type="button" id="logout" class="secondary" hidden>Sign out</button></p>
+  <div id="login-status" class="msg" role="status"></div>
+  <div id="granted" hidden>
+    <h3>Permissions on this sign-in</h3>
+    <ul id="perm-list" class="plain perms"></ul>
+    <button type="button" id="reallow" class="secondary" hidden>Ask for the missing permissions</button>
+  </div>
+</section>
+
+<section class="step" id="step-page" aria-labelledby="h-page" hidden>
+  <div class="row"><h2 id="h-page">2. Choose a Page</h2> <button type="button" class="secondary" id="refresh-pages" aria-label="Refresh Pages">Refresh</button></div>
+  <div id="pages-status" class="msg" role="status"></div>
+  <ul id="pages" class="plain choices"></ul>
+</section>
+
+<section class="step" id="step-messages" aria-labelledby="h-messages" hidden>
+  <div class="row"><h2 id="h-messages">3. Read and answer messages</h2> <button type="button" class="secondary" id="refresh-messages" aria-label="Refresh messages">Refresh</button></div>
+  <div class="switch" role="group" aria-label="Message source">
+    <button type="button" id="p-instagram" aria-pressed="true">Instagram Direct</button>
+    <button type="button" id="p-messenger" aria-pressed="false">Messenger</button>
+  </div>
+  <div id="conversations-status" class="msg" role="status"></div>
+  <div class="inbox">
+    <ul id="conversations" class="plain choices"></ul>
+    <div class="thread" id="thread" hidden>
+      <h3 id="thread-title"></h3>
+      <div id="thread-status" class="msg" role="status"></div>
+      <ul id="messages" class="messages"></ul>
+      <form id="reply-form" hidden>
+        <label for="reply-text">Your reply</label>
+        <textarea id="reply-text" rows="3" maxlength="1000"></textarea>
+        <button type="submit" id="send">Send</button>
+        <div id="send-status" class="msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-ig" aria-labelledby="h-ig" hidden>
+  <div class="row"><h2 id="h-ig">4. Reply to an Instagram comment</h2> <button type="button" class="secondary" id="refresh-ig" aria-label="Refresh Instagram comments">Refresh</button></div>
+  <div id="ig-status" class="msg" role="status"></div>
+  <div id="ig-posts"></div>
+</section>
+
+<section class="step" id="step-fb" aria-labelledby="h-fb" hidden>
+  <div class="row"><h2 id="h-fb">5. Reply to a Facebook Page comment</h2> <button type="button" class="secondary" id="refresh-fb" aria-label="Refresh Page comments">Refresh</button></div>
+  <div id="fb-status" class="msg" role="status"></div>
+  <div id="fb-posts"></div>
+</section>
+
+<footer>
+  <a href="index.html">Our app</a>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="terms.html">Terms</a>
+  <a href="privacy.html#delete">Delete your data</a>
+</footer>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var APP_ID = '2035194800523532';
+  /* Paste the Facebook Login for Business configuration ID between the quotes. Digits only. */
+  var CONFIG_ID = '[CONFIG_ID]';
+  var API_VERSION = 'v27.0';
+  var SDK_URL = 'https://connect.facebook.net/en_US/sdk.js';
+  var PERMISSIONS = [
+    'pages_show_list', 'business_management', 'pages_manage_metadata',
+    'pages_read_engagement', 'pages_read_user_content', 'pages_manage_engagement', 'pages_messaging',
+    'instagram_basic', 'instagram_manage_messages', 'instagram_manage_comments'
+  ];
+
+  /* Tokens live only in this object. Nothing is written to storage, cookies or the address bar. */
+  var state = { userToken: null, page: null, platform: 'instagram', conversation: null };
+  var turn = { session: 0, pages: 0, conversations: 0, opened: 0, thread: 0, ig: 0, fb: 0 };
+
+  function $(id) { return document.getElementById(id); }
+
+  function el(tag, attrs, text) {
+    var node = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (key) { node.setAttribute(key, attrs[key]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+
+  function say(node, kind, text, retry) {
+    clear(node);
+    node.className = 'msg' + (kind ? ' ' + kind : '');
+    if (!text) return;
+    node.appendChild(el('p', {}, text));
+    if (retry) {
+      var button = el('button', { type: 'button', 'class': 'secondary' }, 'Try again');
+      button.addEventListener('click', retry);
+      node.appendChild(button);
+    }
+  }
+
+  function explain(err) {
+    var message = String((err && (err.error_user_msg || err.message)) || 'Unknown error')
+      .replace(/EAA[\w-]+/g, '[hidden]').replace(/\.\s*$/, '');
+    var code = err && err.code;
+    var sub = err && err.error_subcode;
+    var hint = '';
+    if (code === 190) hint = ' The sign-in has expired. Sign out and sign in again.';
+    else if (sub === 2018278) hint = ' The 24 hour reply window has closed. Ask the person to send a new message.';
+    else if (code === 3 || code === 10 || code === 200 || code === 230) hint = ' A permission is missing, or this account is not allowed to do that.';
+    else if (code === 4 || code === 17 || code === 32 || code === 613) hint = ' Too many requests. Wait a few minutes.';
+    var tag = code ? ' (Meta code ' + code + (sub ? '.' + sub : '') + ')' : '';
+    return message + tag + '.' + hint;
+  }
+
+  function api(path, params, token, method) {
+    return new Promise(function (resolve, reject) {
+      var done = false;
+      var timer = setTimeout(function () {
+        done = true;
+        reject({ message: 'Meta did not answer in 30 seconds' });
+      }, 30000);
+      var query = Object.assign({}, params || {});
+      if (token) query.access_token = token;
+      window.FB.api(path, method || 'get', query, function (res) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        if (!res) reject({ message: 'Meta returned an empty answer' });
+        else if (res.error) reject(res.error);
+        else resolve(res);
+      });
+    });
+  }
+
+  function when(value) {
+    if (!value) return '';
+    var date = new Date(String(value).replace(/([+-]\d{2})(\d{2})$/, '$1:$2'));
+    if (isNaN(date.getTime())) return '';
+    return date.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+  }
+
+  function shorten(text, size) {
+    var clean = String(text || '').replace(/\s+/g, ' ').trim();
+    return clean.length > size ? clean.slice(0, size - 1) + '…' : clean;
+  }
+
+  /* A reply box. send(text) returns a promise; the typed text stays until Meta accepts it.
+     stamp() names what the box belongs to, so a late answer never touches another conversation. */
+  function wireReply(form, box, button, out, send, after, stamp) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (button.disabled) return;
+      var text = box.value.trim();
+      if (!text) {
+        say(out, 'error', 'Write a reply first.');
+        box.focus();
+        return;
+      }
+      var key = function () { return turn.session + '/' + (stamp ? stamp() : ''); };
+      var mine = key();
+      button.disabled = true;
+      box.readOnly = true;
+      say(out, 'wait', 'Sending…');
+      send(text).then(function (res) {
+        if (mine !== key()) return;
+        box.value = '';
+        say(out, 'ok', 'Sent. Meta accepted the reply.');
+        if (after) after(text, res);
+      }, function (err) {
+        if (mine !== key()) return;
+        say(out, 'error', 'Not confirmed as sent. ' + explain(err));
+      }).then(function () {
+        if (mine !== key()) return;
+        button.disabled = false;
+        box.readOnly = false;
+      });
+    });
+  }
+
+  function replyForm(id, label, send, after) {
+    var form = el('form', {});
+    var boxId = 'r-' + id;
+    var box = el('textarea', { id: boxId, rows: '2', maxlength: '1000' });
+    var button = el('button', { type: 'submit' }, 'Send');
+    var out = el('div', { 'class': 'msg', role: 'status' });
+    form.appendChild(el('label', { 'for': boxId }, label));
+    form.appendChild(box);
+    form.appendChild(button);
+    form.appendChild(out);
+    wireReply(form, box, button, out, send, after);
+    return form;
+  }
+
+  /* Step 1: sign in */
+
+  function login(rerequest) {
+    var options = { config_id: CONFIG_ID };
+    if (rerequest) options.auth_type = 'rerequest';
+    say($('login-status'), 'wait', 'Waiting for the Facebook window…');
+    window.FB.login(function (response) {
+      var auth = response && response.authResponse;
+      if (auth && auth.accessToken) {
+        state.userToken = auth.accessToken;
+        signedIn();
+      } else if (auth && auth.code) {
+        say($('login-status'), 'error', 'This configuration returned a code instead of a token. In the app dashboard, set its access token type to “User access token”.');
+      } else {
+        say($('login-status'), 'error', 'Sign-in was not completed. Press “Continue with Facebook” to try again.');
+      }
+    }, options);
+  }
+
+  function signedIn() {
+    say($('login-status'), 'ok', 'Signed in. The sign-in is kept only while this page stays open.');
+    $('login').hidden = true;
+    $('logout').hidden = false;
+    $('step-page').hidden = false;
+    loadPermissions();
+    loadPages();
+  }
+
+  function loadPermissions() {
+    var session = turn.session;
+    var list = $('perm-list');
+    $('granted').hidden = false;
+    clear(list);
+    list.appendChild(el('li', {}, 'Checking…'));
+    api('/me/permissions', {}, state.userToken).then(function (res) {
+      if (session !== turn.session) return;
+      var granted = {};
+      (res.data || []).forEach(function (p) { if (p.status === 'granted') granted[p.permission] = true; });
+      var missing = 0;
+      clear(list);
+      PERMISSIONS.forEach(function (name) {
+        var item = el('li', granted[name] ? {} : { 'class': 'missing' });
+        item.appendChild(el('code', {}, name));
+        item.appendChild(document.createTextNode(granted[name] ? ': granted' : ': not granted'));
+        list.appendChild(item);
+        if (!granted[name]) missing += 1;
+      });
+      $('reallow').hidden = missing === 0;
+    }, function (err) {
+      if (session !== turn.session) return;
+      clear(list);
+      list.appendChild(el('li', { 'class': 'missing' }, 'Could not read the permissions. ' + explain(err)));
+    });
+  }
+
+  function signOut() {
+    turn.session += 1;
+    turn.pages += 1; turn.conversations += 1; turn.thread += 1; turn.ig += 1; turn.fb += 1;
+    var had = state.userToken;
+    state.userToken = null;
+    state.page = null;
+    state.conversation = null;
+    ['pages', 'conversations', 'messages', 'ig-posts', 'fb-posts', 'perm-list'].forEach(function (id) { clear($(id)); });
+    ['pages-status', 'conversations-status', 'thread-status', 'send-status', 'ig-status', 'fb-status'].forEach(function (id) { say($(id)); });
+    $('reply-text').value = '';
+    $('reply-text').readOnly = false;
+    $('send').disabled = false;
+    ['step-page', 'step-messages', 'step-ig', 'step-fb', 'granted', 'thread', 'logout', 'reallow'].forEach(function (id) { $(id).hidden = true; });
+    $('login').hidden = false;
+    say($('login-status'), 'info', 'Signed out. This page no longer holds any sign-in.');
+    if (had) {
+      try { window.FB.logout(function () {}); } catch (e) { /* already signed out */ }
+    }
+  }
+
+  /* Step 2: Pages */
+
+  function loadPages() {
+    var mine = ++turn.pages;
+    var list = $('pages');
+    clear(list);
+    say($('pages-status'), 'wait', 'Loading your Pages…');
+    api('/me/accounts', { fields: 'id,name,access_token,instagram_business_account{id,username}', limit: 100 }, state.userToken).then(function (res) {
+      if (mine !== turn.pages) return;
+      var pages = res.data || [];
+      if (!pages.length) {
+        say($('pages-status'), 'info', 'No Pages came back. Check that you picked a Page in the Facebook window. A Page owned by a business portfolio also needs the business_management permission.', loadPages);
+        return;
+      }
+      say($('pages-status'));
+      pages.forEach(function (page) {
+        var item = el('li', {});
+        var button = el('button', { type: 'button', 'aria-pressed': state.page && state.page.id === page.id ? 'true' : 'false' }, page.name || page.id);
+        var ig = page.instagram_business_account;
+        button.appendChild(el('span', {}, ig ? 'Instagram: @' + (ig.username || ig.id) : 'No Instagram account linked'));
+        button.addEventListener('click', function () {
+          Array.prototype.forEach.call(list.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', 'false'); });
+          button.setAttribute('aria-pressed', 'true');
+          selectPage(page);
+        });
+        item.appendChild(button);
+        list.appendChild(item);
+      });
+    }, function (err) {
+      if (mine !== turn.pages) return;
+      say($('pages-status'), 'error', 'Could not load your Pages. ' + explain(err), loadPages);
+    });
+  }
+
+  function selectPage(page) {
+    state.page = page;
+    $('step-messages').hidden = false;
+    $('step-ig').hidden = false;
+    $('step-fb').hidden = false;
+    loadConversations();
+    loadInstagramComments();
+    loadPageComments();
+  }
+
+  /* Step 3: messages */
+
+  function setPlatform(platform) {
+    state.platform = platform;
+    $('p-instagram').setAttribute('aria-pressed', String(platform === 'instagram'));
+    $('p-messenger').setAttribute('aria-pressed', String(platform === 'messenger'));
+    loadConversations();
+  }
+
+  function otherPerson(conversation) {
+    var page = state.page;
+    var ig = page.instagram_business_account || {};
+    var people = (conversation.participants && conversation.participants.data) || [];
+    var others = people.filter(function (p) {
+      return p.id !== page.id && p.id !== ig.id && !(p.username && p.username === ig.username);
+    });
+    return others[0] || null;
+  }
+
+  function personName(person) {
+    if (!person) return 'Unknown person';
+    return person.username ? '@' + person.username : (person.name || person.id);
+  }
+
+  function loadConversations() {
+    var mine = ++turn.conversations;
+    turn.thread += 1;
+    state.conversation = null;
+    var list = $('conversations');
+    var out = $('conversations-status');
+    clear(list);
+    $('thread').hidden = true;
+    if (state.platform === 'instagram' && !state.page.instagram_business_account) {
+      say(out, 'info', 'This Page has no linked Instagram professional account. Choose Messenger or another Page.');
+      return;
+    }
+    say(out, 'wait', 'Loading conversations…');
+    api('/' + state.page.id + '/conversations', { platform: state.platform, fields: 'id,updated_time,participants', limit: 25 }, state.page.access_token).then(function (res) {
+      if (mine !== turn.conversations) return;
+      var conversations = res.data || [];
+      if (!conversations.length) {
+        say(out, 'info', 'No conversations yet. Send this account a message from a second account, then press “Refresh”.');
+        return;
+      }
+      say(out);
+      conversations.forEach(function (conversation) {
+        var person = otherPerson(conversation);
+        var item = el('li', {});
+        var button = el('button', { type: 'button', 'aria-current': 'false' }, personName(person));
+        button.appendChild(el('span', {}, when(conversation.updated_time)));
+        button.addEventListener('click', function () {
+          Array.prototype.forEach.call(list.querySelectorAll('button'), function (b) { b.setAttribute('aria-current', 'false'); });
+          button.setAttribute('aria-current', 'true');
+          openConversation(conversation.id, person);
+        });
+        item.appendChild(button);
+        list.appendChild(item);
+      });
+    }, function (err) {
+      if (mine !== turn.conversations) return;
+      say(out, 'error', 'Could not load conversations. ' + explain(err), loadConversations);
+    });
+  }
+
+  function openConversation(id, person) {
+    turn.opened += 1;
+    state.conversation = { id: id, person: person };
+    $('thread').hidden = false;
+    $('thread-title').textContent = personName(person);
+    $('reply-text').value = '';
+    $('reply-text').readOnly = false;
+    $('send').disabled = false;
+    say($('send-status'));
+    loadThread();
+  }
+
+  function fromUs(message) {
+    var page = state.page;
+    var ig = page.instagram_business_account || {};
+    var from = message.from || {};
+    return from.id === page.id || from.id === ig.id || Boolean(from.username && from.username === ig.username);
+  }
+
+  function loadThread(keepForm) {
+    var mine = ++turn.thread;
+    var current = state.conversation;
+    var list = $('messages');
+    var out = $('thread-status');
+    clear(list);
+    if (keepForm !== true) $('reply-form').hidden = true;
+    say(out, 'wait', 'Loading messages…');
+    api('/' + current.id, { fields: 'messages.limit(20){id,created_time,from,message}' }, state.page.access_token).then(function (res) {
+      if (mine !== turn.thread) return;
+      var messages = ((res.messages && res.messages.data) || []).slice().reverse();
+      say(out, messages.length ? '' : 'info', messages.length ? '' : 'No messages to show.');
+      messages.forEach(function (message) {
+        var ours = fromUs(message);
+        var item = el('li', ours ? { 'class': 'mine' } : {});
+        var who = ours ? 'You' : personName(message.from || current.person);
+        item.appendChild(el('span', { 'class': 'who' }, who + ' · ' + when(message.created_time)));
+        item.appendChild(el('span', { 'class': 'bubble' }, message.message || '(no text, for example an image)'));
+        list.appendChild(item);
+        if (!ours && !current.person && message.from) current.person = message.from;
+      });
+      $('reply-form').hidden = !current.person;
+    }, function (err) {
+      if (mine !== turn.thread) return;
+      say(out, 'error', 'Could not load messages. ' + explain(err), function () { loadThread(keepForm); });
+    });
+  }
+
+  wireReply($('reply-form'), $('reply-text'), $('send'), $('send-status'), function (text) {
+    return api('/' + state.page.id + '/messages', {
+      recipient: JSON.stringify({ id: state.conversation.person.id }),
+      messaging_type: 'RESPONSE',
+      message: JSON.stringify({ text: text })
+    }, state.page.access_token, 'post');
+  }, function () {
+    loadThread(true);
+  }, function () {
+    return turn.opened;
+  });
+
+  /* Steps 4 and 5: comments */
+
+  function commentBlock(name, time, text) {
+    var block = el('div', { 'class': 'comment' });
+    block.appendChild(el('span', { 'class': 'who' }, name + (time ? ' · ' + time : '')));
+    block.appendChild(el('p', {}, text || '(no text)'));
+    return block;
+  }
+
+  function postCard(title, time, link) {
+    var card = el('article', { 'class': 'post' });
+    card.appendChild(el('h3', {}, shorten(title, 90) || 'Post without text'));
+    var meta = el('p', { 'class': 'small' }, time + ' ');
+    if (link && /^https:\/\//.test(link)) meta.appendChild(el('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Open the post'));
+    card.appendChild(meta);
+    return card;
+  }
+
+  function loadInstagramComments() {
+    var mine = ++turn.ig;
+    var target = $('ig-posts');
+    var out = $('ig-status');
+    var ig = state.page.instagram_business_account;
+    var token = state.userToken;
+    clear(target);
+    if (!ig) {
+      say(out, 'info', 'This Page has no linked Instagram professional account.');
+      return;
+    }
+    say(out, 'wait', 'Loading Instagram comments…');
+    api('/' + ig.id + '/media', { fields: 'id,caption,permalink,timestamp,comments_count', limit: 25 }, token).then(function (res) {
+      if (mine !== turn.ig) return;
+      var posts = (res.data || []).filter(function (p) { return p.comments_count > 0; }).slice(0, 8);
+      if (!posts.length) {
+        say(out, 'info', 'No comments on recent posts. Comment from a second account, then press “Refresh”.');
+        return;
+      }
+      say(out);
+      posts.forEach(function (post) {
+        var card = postCard(post.caption, when(post.timestamp), post.permalink);
+        var holder = el('div', {});
+        card.appendChild(holder);
+        target.appendChild(card);
+        loadMediaComments(post.id, holder, mine, token);
+      });
+    }, function (err) {
+      if (mine !== turn.ig) return;
+      say(out, 'error', 'Could not load Instagram posts. ' + explain(err), loadInstagramComments);
+    });
+  }
+
+  function loadMediaComments(mediaId, holder, mine, token) {
+    var out = el('div', { 'class': 'msg', role: 'status' });
+    clear(holder);
+    holder.appendChild(out);
+    say(out, 'wait', 'Loading comments…');
+    api('/' + mediaId + '/comments', { fields: 'id,text,username,timestamp,replies{id,text,username,timestamp}', limit: 25 }, token).then(function (res) {
+      if (mine !== turn.ig) return;
+      var comments = res.data || [];
+      say(out, comments.length ? '' : 'info', comments.length ? '' : 'Meta returned no comments for this post.');
+      comments.forEach(function (comment) {
+        var block = commentBlock('@' + (comment.username || 'unknown'), when(comment.timestamp), comment.text);
+        var replies = el('div', { 'class': 'replies' });
+        ((comment.replies && comment.replies.data) || []).forEach(function (reply) {
+          replies.appendChild(commentBlock('@' + (reply.username || 'unknown'), when(reply.timestamp), reply.text));
+        });
+        block.appendChild(replies);
+        block.appendChild(replyForm(comment.id, 'Reply to @' + (comment.username || 'this comment'), function (text) {
+          return api('/' + comment.id + '/replies', { message: text }, token, 'post');
+        }, function (text) {
+          replies.appendChild(commentBlock('You', 'just now', text));
+        }));
+        holder.appendChild(block);
+      });
+    }, function (err) {
+      if (mine !== turn.ig) return;
+      say(out, 'error', 'Could not load comments. ' + explain(err), function () { loadMediaComments(mediaId, holder, mine, token); });
+    });
+  }
+
+  function loadPageComments() {
+    var mine = ++turn.fb;
+    var target = $('fb-posts');
+    var out = $('fb-status');
+    var page = state.page;
+    clear(target);
+    say(out, 'wait', 'Loading Page comments…');
+    api('/' + page.id + '/posts', {
+      fields: 'id,message,created_time,permalink_url,comments.filter(toplevel).limit(25){id,message,created_time,from,can_comment,comments.limit(10){id,message,from,created_time}}',
+      limit: 10
+    }, page.access_token).then(function (res) {
+      if (mine !== turn.fb) return;
+      var posts = (res.data || []).filter(function (p) { return p.comments && p.comments.data && p.comments.data.length; });
+      if (!posts.length) {
+        say(out, 'info', 'No comments on recent Page posts. Comment from a second account, then press “Refresh”.');
+        return;
+      }
+      say(out);
+      posts.forEach(function (post) {
+        var card = postCard(post.message, when(post.created_time), post.permalink_url);
+        post.comments.data.forEach(function (comment) {
+          var name = (comment.from && comment.from.name) || 'Facebook user';
+          var block = commentBlock(name, when(comment.created_time), comment.message);
+          var replies = el('div', { 'class': 'replies' });
+          ((comment.comments && comment.comments.data) || []).forEach(function (reply) {
+            replies.appendChild(commentBlock((reply.from && reply.from.name) || 'Facebook user', when(reply.created_time), reply.message));
+          });
+          block.appendChild(replies);
+          if (comment.can_comment === false) {
+            block.appendChild(el('p', { 'class': 'small' }, 'Facebook does not allow a reply to this comment.'));
+          } else {
+            block.appendChild(replyForm(comment.id, 'Reply to ' + name, function (text) {
+              return api('/' + comment.id + '/comments', { message: text }, page.access_token, 'post');
+            }, function (text) {
+              replies.appendChild(commentBlock('You', 'just now', text));
+            }));
+          }
+          card.appendChild(block);
+        });
+        target.appendChild(card);
+      });
+    }, function (err) {
+      if (mine !== turn.fb) return;
+      say(out, 'error', 'Could not load Page comments. ' + explain(err), loadPageComments);
+    });
+  }
+
+  /* Wiring and SDK */
+
+  $('login').addEventListener('click', function () { login(false); });
+  $('reallow').addEventListener('click', function () { login(true); });
+  $('logout').addEventListener('click', signOut);
+  $('refresh-pages').addEventListener('click', loadPages);
+  $('refresh-messages').addEventListener('click', loadConversations);
+  $('refresh-ig').addEventListener('click', loadInstagramComments);
+  $('refresh-fb').addEventListener('click', loadPageComments);
+  $('p-instagram').addEventListener('click', function () { setPlatform('instagram'); });
+  $('p-messenger').addEventListener('click', function () { setPlatform('messenger'); });
+
+  function loadSdk() {
+    var setup = $('setup-status');
+    var ready = false;
+    var script = el('script', { src: SDK_URL, async: 'async', crossorigin: 'anonymous' });
+
+    function failed() {
+      if (ready) return;
+      clearTimeout(timer);
+      say(setup, 'error', 'Facebook’s sign-in software did not load. Check your connection or content blocker.', function () {
+        script.remove();
+        loadSdk();
+      });
+    }
+
+    var timer = setTimeout(failed, 15000);
+    window.fbAsyncInit = function () {
+      ready = true;
+      clearTimeout(timer);
+      window.FB.init({ appId: APP_ID, version: API_VERSION, cookie: false, localStorage: false, status: false, xfbml: false });
+      say(setup);
+      $('login').disabled = false;
+    };
+    script.addEventListener('error', failed);
+    say(setup, 'wait', 'Loading Facebook sign-in…');
+    document.head.appendChild(script);
+  }
+
+  if (!/^\d+$/.test(CONFIG_ID)) {
+    say($('setup-status'), 'error', 'Sign-in is not set up yet: the configuration ID [CONFIG_ID] is not filled in.');
+  } else {
+    loadSdk();
+  }
+})();
+</script>
+</body>
+</html>
