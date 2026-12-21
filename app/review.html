@@ -92,7 +92,7 @@
 
   var APP_ID = '2035194800523532';
   /* Paste the Facebook Login for Business configuration ID between the quotes. Digits only. */
-  var CONFIG_ID = '[CONFIG_ID]';
+  var CONFIG_ID = '1498653565575876';
   var API_VERSION = 'v27.0';
   var SDK_URL = 'https://connect.facebook.net/en_US/sdk.js';
   var PERMISSIONS = [
@@ -630,7 +630,7 @@
   }
 
   if (!/^\d+$/.test(CONFIG_ID)) {
-    say($('setup-status'), 'error', 'Sign-in is not set up yet: the configuration ID [CONFIG_ID] is not filled in.');
+    say($('setup-status'), 'error', 'Sign-in is not set up yet: the configuration ID 1498653565575876 is not filled in.');
   } else {
     loadSdk();
   }
