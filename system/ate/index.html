@@ -526,7 +526,7 @@ async function start() {
   const wait = $('#wait');
   wait.replaceChildren(p('Reading the desk’s numbers.'));
   try {
-    const r = await fetch('data.json');
+    const r = await fetch('https://raw.githubusercontent.com/hardlypythonnmr/naos-site/live/data.json').then(x => x.ok ? x : Promise.reject()).catch(() => fetch('data.json'));
     if (!r.ok) throw Error(r.status);
     data = await r.json();
   } catch {
