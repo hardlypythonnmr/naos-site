@@ -1,69 +1,547 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agentic Trading Enterprise · n system</title>
-<meta name="description" content="The Agentic Trading Enterprise: one agent trading one book on a demo account. Simulated dollars. Not financial advice. DYOR. Goal and status.">
+<title>Agentic Trading Enterprise, n system</title>
+<meta name="description" content="Every trade of the Agentic Trading Enterprise, open and closed, and how it works. Demo account, simulated dollars. Not financial advice. DYOR.">
 <link rel="canonical" href="https://hardlypythonnmr.github.io/naos-site/system/ate/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agentic Trading Enterprise · n system">
-<meta property="og:description" content="The Agentic Trading Enterprise: one agent trading one book on a demo account. Simulated dollars. Not financial advice. DYOR. Goal and status.">
+<meta property="og:title" content="Agentic Trading Enterprise">
+<meta property="og:description" content="Every trade of the Agentic Trading Enterprise, open and closed, and how it works. Demo account, simulated dollars. Not financial advice. DYOR.">
 <meta property="og:url" content="https://hardlypythonnmr.github.io/naos-site/system/ate/">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../app/style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- build.py writes the words of #finding and #asof. Everything else on this page is written by hand and reads data.json. -->
+<style>
+/* the widget's colors: paper, ink, and one red that only marks a loss or a stop */
+:root{color-scheme:light dark;
+  --paper:light-dark(#FAF8F3,#151412);--ink:light-dark(#1A1917,#EEEBE4);--gray:light-dark(#1A1917AD,#EEEBE4AD);--mid:light-dark(#1A191780,#EEEBE480);--pale:light-dark(#1A191742,#EEEBE44D);
+  --hair:light-dark(#1A191726,#EEEBE430);--red:light-dark(#B4332A,#FF7B6E);--blush:light-dark(#B4332A1F,#FF7B6E2B);
+  --serif:ui-serif,"New York","Iowan Old Style",Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,8.9vw,54px);line-height:1.06}
+h2{font-size:clamp(27px,7vw,34px);line-height:1.12}
+h3{font-size:21px;line-height:1.25;margin-top:48px}
+p,ul,dl,figure{margin:0;padding:0}
+ul{list-style:none}
+p{text-wrap:pretty;max-width:66ch}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--mid)}
+button,select,input{font:inherit;color:inherit;background:none;border:0;border-radius:0;margin:0;padding:0}
+button,select,summary{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+[hidden]{display:none!important}
+.gray,.src{color:var(--gray)}
+.src{font-size:13px;margin-top:20px}
+.lose{color:var(--red)}
+.num,.name{font-family:var(--serif);font-weight:600}
+.num{font-variant-numeric:tabular-nums lining-nums;white-space:nowrap;flex:none}
+.name{font-size:19px;line-height:1.3;overflow-wrap:break-word}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* top */
+.top{padding-top:28px}
+.lead{margin-top:14px}
+.lead+.lead{margin-top:8px}
+#figures{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px;margin-top:24px}
+#figures dt{font-size:14px;color:var(--gray)}
+#figures dd{margin:0}
+#figures .num{font-size:clamp(20px,5.9vw,28px);line-height:1.25}
+#figures dd+dd{font-size:13px;color:var(--gray)}
+#day{margin-top:20px}
+#day svg{display:block;width:100%;height:286px;touch-action:pan-y;overflow:visible}
+svg text{font-size:13px;fill:var(--gray);font-variant-numeric:tabular-nums}
+svg .strong{fill:var(--ink)}
+#day figcaption{margin-top:14px;color:var(--gray);font-size:15px;max-width:66ch;text-wrap:pretty}
+nav{display:flex;gap:22px;overflow-x:auto;margin:14px -20px 0;padding-inline:20px;scrollbar-width:none}
+nav a{flex:none;padding-block:11px}
+
+/* sections: one column on a phone, the words beside the work on a wide screen */
+section{padding-top:68px}
+.say p{margin-top:12px}
+.show{margin-top:22px}
+.show>p:not(.src){margin-top:12px}
+.show>h3+p:not(.src){margin-top:8px}
+footer{height:72px}
+@media(min-width:960px){
+  .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto 1fr;column-gap:72px;padding-top:56px}
+  #day{grid-column:2;grid-row:1/span 3;margin-top:6px}
+  #day svg{height:360px}
+  #figures{align-self:start}
+  .top nav{grid-column:1/-1;margin:36px 0 0;padding:0}
+  section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:72px;padding-top:96px}
+  .show{margin-top:0}
+  .say{position:sticky;top:40px;align-self:start}
+}
+
+/* rows that open */
+summary{list-style:none;display:grid;column-gap:10px;padding-block:9px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+.chev{width:7px;height:7px;border:solid var(--mid);border-width:0 1.5px 1.5px 0;transform:translateY(-4px) rotate(45deg);justify-self:end;align-self:baseline;margin-right:2px;flex:none}
+details[open]>summary .chev{transform:translateY(1px) rotate(225deg)}
+@media(prefers-reduced-motion:no-preference){.chev{transition:transform .15s ease-out}}
+@media(hover:hover){summary:hover .chev{border-color:var(--ink)}summary:hover .name{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--mid)}}
+.more{padding:4px 0 24px}
+.more p{margin-top:10px}
+.more b{font-weight:600;margin-right:.35em}
+
+/* trades */
+.words{display:flex;flex-wrap:wrap;gap:0 20px}
+.words button{min-height:44px;color:var(--gray)}
+.words button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1.5px}
+.picks{display:flex;flex-wrap:wrap;gap:0 22px}
+.pick{position:relative;display:block}
+.pick select{appearance:none;-webkit-appearance:none;field-sizing:content;min-height:44px;padding-right:18px;font-size:16px;max-width:100%}
+.pick select option{color:#1A1917;background:#FAF8F3}
+.pick::after{content:"";position:absolute;right:3px;top:17px;width:6px;height:6px;border:solid var(--mid);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);pointer-events:none}
+.count{color:var(--gray);font-size:14px;margin:6px 0 8px;font-variant-numeric:tabular-nums}
+.trade summary{grid-template-columns:42px minmax(0,1fr) minmax(48px,25%) var(--sum,84px)}
+.side{font-size:14px;color:var(--gray)}
+.trade .num{font-size:17px;text-align:right}
+.sub{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:var(--gray)}
+.held{display:flex;align-items:baseline;gap:10px;flex:none;font-variant-numeric:tabular-nums}
+.bar{position:relative;height:22px;align-self:center}
+.bar::before{content:"";position:absolute;left:var(--z);top:0;bottom:0;width:1px;background:var(--mid)}
+.bar i{position:absolute;top:6px;height:10px;background:var(--ink);border-radius:0 3px 3px 0}
+.bar i.neg{background:var(--red);border-radius:3px 0 0 3px}
+.group{display:flex;justify-content:space-between;gap:12px;padding:24px 0 4px;font-size:15px}
+.group:first-child{padding-top:8px}
+.group b{font-weight:600}
+.all{min-height:44px;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;text-decoration-color:var(--mid)}
+
+/* the rule: a line with a stop at one end and a dot for where things stand. Trades, luck and limits all use it */
+.rule{position:relative;height:22px;margin-top:6px}
+.rule::before{content:"";position:absolute;inset:10px 0 auto;height:2px;background:var(--pale)}
+.rule i{position:absolute;top:7px;height:8px;background:var(--pale);border-radius:4px}
+.rule b{position:absolute;top:4px;width:2px;height:14px;margin:0 0 0 -1px;background:var(--ink)}
+.rule b.stop{background:var(--red)}
+.rule u{position:absolute;top:5px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.rule u.bad{background:var(--red)}
+.four{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 8px;font-size:13px;color:var(--gray);margin-top:4px}
+.four dd{margin:0}
+.four .num{color:var(--ink);font-size:16px}
+
+/* a name, a number, and a line under them */
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:baseline;margin-top:18px}
+.pair .num{font-size:19px;text-align:right}
+.pair p{grid-column:1/-1;color:var(--gray);font-size:15px;margin-top:2px}
+.pair .gray{font-size:14px}
+
+/* what a fast trade is up against */
+.toll{display:grid;gap:14px}
+.toll div>span{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.toll div div{position:relative;height:12px;margin-top:4px}
+.toll i,.toll em{position:absolute;top:0;left:0;height:12px;border-radius:0 4px 4px 0;background:var(--ink)}
+.toll em{background:var(--pale)}
+.toll .bad i{background:var(--red)}
+.toll .bad em{background:var(--blush)}
+#swarm{display:block;width:100%;height:262px;margin-top:18px;overflow:visible}
+
+/* a day of the fast ones */
+.hours{margin-top:16px;font-size:14px;line-height:1.25}
+.hours>div{display:grid;grid-template-columns:minmax(0,128px) minmax(0,1fr);column-gap:14px;align-items:center;min-height:34px}
+.track{position:relative;align-self:stretch}
+.track s{position:absolute;top:0;bottom:0;width:1px;background:var(--hair)}
+.track i{position:absolute;top:50%;height:10px;margin-top:-5px;background:var(--ink);border-radius:2px}
+.track i.paper{background:var(--mid)}
+.track i.any{height:2px;margin-top:-1px;left:0;right:0;background:var(--mid)}
+.track small{position:absolute;inset:0 auto 0 4px;display:flex;align-items:center;font-size:13px;color:var(--gray);padding-inline:4px;background:var(--paper)}
+.track u{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--red)}
+.hours .head{min-height:22px;color:var(--gray);font-size:13px}
+.hours .head .track span{position:absolute;white-space:nowrap}
+
+/* strategies */
+.cols,.strat summary{display:grid;grid-template-columns:minmax(0,1fr) var(--demo,76px) var(--paid,84px) 9px;column-gap:10px}
+.cols{font-size:14px;color:var(--gray);margin-top:18px}
+.cols span,.cell{text-align:right}
+.cell{font-size:14px;color:var(--gray)}
+.cell.num{font-size:16px;color:var(--ink)}
+.cell.lose{color:var(--red)}
+.what{grid-column:1/-1;color:var(--gray);font-size:15px;line-height:1.45;margin-top:1px}
+.strat .plainly,.new summary,.fold summary{grid-template-columns:minmax(0,1fr) auto 9px}
+
+/* how many ideas */
+.heap{margin-top:32px}
+.heap:first-child{margin-top:0}
+.heap div{display:flex;align-items:baseline;gap:10px}
+.heap .num{font-size:30px;line-height:1.1}
+.heap svg{display:block;width:100%;margin-top:10px}
+.heap p{color:var(--gray);font-size:15px;margin-top:8px}
+.find{display:block;width:100%;min-height:44px;margin:4px 0 10px;font-size:16px;border-bottom:1px solid var(--mid)}
+.find::placeholder{color:var(--gray);opacity:1}
+.find:focus-visible{outline:0;border-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
+.why summary{grid-template-columns:minmax(0,1fr) auto 9px;row-gap:5px}
+.why summary .num{font-size:19px}
+.why summary i{grid-column:1/-1;height:8px;background:var(--mid);border-radius:0 3px 3px 0}
+.idea{padding-block:9px}
+.idea .name{font-size:18px}
+.idea p{font-size:15px;color:var(--gray);margin-top:0}
+.idea p b{font-weight:400;color:var(--ink)}
+.fold summary{min-height:44px;align-content:center}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{font-weight:400;color:var(--gray);text-align:right;padding:4px 0 4px 12px;vertical-align:bottom}
+td{text-align:right;padding:5px 0 5px 12px;vertical-align:baseline}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+
+/* limits and sources */
+.limit{margin-top:24px}
+.limit:first-child{margin-top:0}
+.limit div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.limit p{color:var(--gray);font-size:15px;margin-top:2px}
+.plain li{margin-top:12px;max-width:66ch}
+.show>.plain li:first-child{margin-top:8px}
+.files li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:baseline;margin-top:12px;font-size:15px;overflow-wrap:anywhere}
+.files span+span{color:var(--gray);font-size:13px;text-align:right}
+.files small{grid-column:1/-1;font-size:14px;color:var(--gray)}
+.show>h3:first-child,.show>:first-child>h3:first-child{margin-top:0}
+#wait{padding-block:56px;min-height:40vh}
+#wait button{margin-top:12px}
+@media(min-width:600px){
+  .trade summary{grid-template-columns:52px minmax(0,1fr) minmax(120px,38%) max(96px,var(--sum,84px))}
+  .cols,.strat summary{grid-template-columns:minmax(0,1fr) max(96px,var(--demo,76px)) max(108px,var(--paid,84px)) 9px}
+  .hours>div{grid-template-columns:minmax(0,196px) minmax(0,1fr)}
+}
+
+.home{display:flex;gap:14px;max-width:none}
+.home>*,footer a{padding-block:11px}
+.home span{color:var(--gray)}
+.notice{margin-top:14px;font-weight:600}
+.how{display:grid;gap:22px}
+.how dd{margin:4px 0 0;max-width:62ch}
+.how+p{margin-top:28px}
+footer{display:flex;flex-wrap:wrap;gap:4px 22px;height:auto;padding-block:48px 40px}
+</style>
 </head>
 <body>
-<main class="wrap wide project-page">
-<header><a href="../">n system</a></header>
-<h1>Agentic Trading Enterprise</h1>
-<p class="lead">The ATE is one agent that trades one book on a demo account.</p>
-<p class="notice">Demo account, simulated dollars. Not financial advice. DYOR.</p>
-
-<section class="project" aria-labelledby="goal">
-  <div>
-    <h2 id="goal">Goal</h2>
-  </div>
-  <div>
-    <p>Make money on most days, on the demo account.</p>
-  </div>
-</section>
-
-<section class="project" aria-labelledby="where">
-  <div>
-    <h2 id="where">Where to see it</h2>
-  </div>
-  <div>
-    <p>It has no account of its own. Its biggest wins and losses, and a recap of each day, will be shown on <a href="../ha/">Hallucinated Alpha</a> when that channel returns.</p>
-  </div>
-</section>
-
-<section class="project" aria-labelledby="how">
-  <div>
-    <h2 id="how">How it works</h2>
-  </div>
-  <div>
-    <p>The book is its own pool of simulated dollars. The agent trades at several speeds, with trades that last minutes, hours, days or weeks.</p>
-    <p>If the book loses 20%, everything stops.</p>
-  </div>
-</section>
-
-<section class="project" aria-labelledby="now">
-  <div>
-    <h2 id="now">Where it stands</h2>
-    <p class="state"><time datetime="2026-12-21">21&nbsp;Dec&nbsp;2026</time></p>
-  </div>
-  <div>
-    <p>It started on <time datetime="2026-12-21">21&nbsp;Dec&nbsp;2026</time> and has no results yet.</p>
-  </div>
-</section>
-
-<footer>
-  <a href="../">Back to n system</a>
-  <a href="../../app/privacy.html">Privacy policy</a>
-  <a href="../../app/terms.html">Terms</a>
-  <a href="../../app/privacy.html#delete">Delete your data</a>
-</footer>
+<header class="wrap top">
+  <p class="home"><a href="../">n system</a><span>Agentic Trading Enterprise</span></p>
+  <h1 id="finding">Down $1,101 after 2 days, with 32 trades open</h1>
+  <div><p class="lead" id="asof">Practice money on OKX’s demo account, as of 23 Dec, 13:22 UTC.</p><p class="lead gray">Results on the past come from the same history that the rules were chosen on, so expect less from the future.</p></div>
+  <p class="notice">Demo account, simulated dollars. Not financial advice. DYOR.</p>
+  <dl id="figures" hidden></dl>
+  <figure id="day" hidden><svg role="img"></svg><figcaption></figcaption></figure>
+  <nav aria-label="On this page" hidden><a href="#how">How it works</a><a href="#open">Open</a><a href="#closed">Closed</a><a href="#scalping">Scalping</a><a href="#strategies">Strategies</a><a href="#tried">Ideas tried</a><a href="#new">New ideas</a><a href="#limits">Limits</a></nav>
+</header>
+<main class="wrap">
+  <div id="wait" role="status"><p>Reading the desk’s numbers.</p></div>
+  <section id="how"><div class="say"><h2>How it works</h2><p>The Agentic Trading Enterprise is software that trades one practice account on OKX, day and night. The prices are real and the dollars are simulated.</p></div>
+  <div class="show"><dl class="how">
+    <div><dt class="name">It looks for somebody who has to trade</dt><dd>A fund that must sell before a date, a large order that anyone can see, a crowd that pays to stay in its bet. Each idea has to name who pays for it.</dd></div>
+    <div><dt class="name">It tests the idea on past prices</dt><dd>Every test takes out the cost of going in and out, and sets the idea beside trades picked at random. Most ideas end here, and <a href="#tried">the page keeps them</a> with the reason.</dd></div>
+    <div><dt class="name">It tries the idea on paper</dt><dd>The rule follows live prices and sends no order. Then it gets small trades on the demo account.</dd></div>
+    <div><dt class="name">It trades with a way out</dt><dd>The exchange itself holds a stop for every trade. <a href="#limits">Limits</a> cap what one trade, one day and the whole account may lose.</dd></div>
+    <div><dt class="name">It goes back over its losses</dt><dd>Each closed trade is compared with 5,000 random ones, to tell a bad idea from bad luck. A strategy that keeps losing gets smaller or stops.</dd></div>
+  </dl><p>Claude, an AI model, writes the code, studies the results and proposes new ideas. What each strategy does is <a href="#strategies">in this list</a>.</p></div></section>
+  <section id="open" hidden><div class="say"></div><div class="show"></div></section>
+  <section id="closed" hidden><div class="say"></div><div class="show"></div></section>
+  <section id="scalping" hidden><div class="say"></div><div class="show"></div></section>
+  <section id="tried" hidden><div class="say"></div><div class="show"></div></section>
+  <section id="new" hidden><div class="say"></div><div class="show"></div></section>
+  <section id="limits" hidden><div class="say"></div><div class="show"></div></section>
 </main>
+<footer class="wrap"><a href="../">Back to n system</a><a href="../../app/privacy.html">Privacy policy</a><a href="../../app/terms.html">Terms</a></footer>
+<script>
+{
+// ---- making things: every value from data.json goes in as text, never as markup ----
+const $ = (q, from = document) => from.querySelector(q);
+const make = (e, props, kids) => {
+  for (const [k, v] of Object.entries(props || {})) if (v != null && v !== false) typeof v === 'function' ? e.addEventListener(k, v) : e.setAttribute(k, v);
+  e.append(...kids.flat(9).filter(k => k != null && k !== false && k !== ''));
+  return e;
+};
+const h = (tag, props, ...kids) => make(document.createElement(tag), props, kids);
+const s = (tag, props, ...kids) => make(document.createElementNS('http://www.w3.org/2000/svg', tag), props, kids);
+const p = (...kids) => h('p', {}, ...kids);
+const chev = () => h('span', {class: 'chev', 'aria-hidden': 'true'});
+
+// ---- numbers and times ----
+const figure = (v, d) => Math.abs(v).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+const sign = v => v > 0 ? '+' : v < 0 ? '−' : '';
+const gain = (v, d = 2) => { const r = +(+v).toFixed(d); return sign(r) + '$' + figure(r, d); };
+const usd = (v, d = 0) => (v < 0 ? '−$' : '$') + figure(v, d);
+const pct = (v, d = 2) => { const r = +(+v).toFixed(d); return sign(r) + figure(r, d) + '%'; };
+const price = v => '$' + (v >= 1e4 ? figure(v, 0) : v >= 1e3 ? figure(v, 1) : v >= 10 ? figure(v, 2) : v >= .1 ? figure(v, 4) : String(+v.toPrecision(4)));
+const count = n => n.toLocaleString('en-US');
+const many = (n, one, more = one + 's') => `${count(n)} ${n === 1 ? one : more}`, word = n => n === 1 ? 'One' : count(n);
+const keep = t => t.replace(/ /g, '\u00a0');                               // words that stay on one line
+const money = (v, tag = 'span', cls = '') => h(tag, {class: `num ${cls} ${+(+v).toFixed(2) < 0 ? 'lose' : ''}`}, gain(v));
+const cap = t => t[0].toUpperCase() + t.slice(1).toLowerCase();
+const T = new Intl.DateTimeFormat('en-US', {hour: 'numeric', minute: '2-digit'}), D = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'short'});
+const moment = t => new Date(String(t).replace('<', '')), early = t => String(t)[0] === '<' ? 'by ' : '';      // "<" in front of a time: then or earlier
+const time = t => T.format(typeof t === 'string' ? moment(t) : t).replace(/\s/g, '\u00a0'), date = t => early(t) + D.format(typeof t === 'string' ? moment(t) : t).replace(/\s/g, '\u00a0'), stamp = t => early(t) ? date(t) : `${date(t)}, ${time(t)}`;
+const say = t => String(t || '').replace(/\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?Z/g, stamp).replace(/\b(\d\d:\d\d)Z\b/g, (_, c) => time(`${data.at.slice(0, 10)}T${c}:00Z`));      // a sentence, with its UTC times in the reader's own
+const span = min => {
+  const m = Math.round(min);
+  return min < 1.5 ? `${Math.round(min * 60)} s` : m < 60 ? `${m} m` : m < 1440 ? `${Math.floor(m / 60)} h ${m % 60} m` : `${Math.floor(m / 1440)} d ${Math.floor(m % 1440 / 60)} h`;
+};
+const sum = (v, f = x => x) => v.reduce((t, x) => t + f(x), 0);
+const pnl = x => x.pnl;
+const list = v => v.length < 2 ? v.join('') : v.slice(0, -1).join(', ') + ' and ' + v.at(-1);
+
+const CLASS = {stock: 'Stocks', index: 'Index funds', crypto: 'Crypto', commodity: 'Commodities', bond: 'Bonds'};
+const LEVEL = [
+  ['Not tested', 'No test stands behind these trades. The desk opens them from what it reads in the news, and keeps them small.'],
+  ['On trial', 'The rule looked good on paper, but not on enough past data yet. These trades are its trial, with practice money.'],
+  ['Light test', 'The rule made money in one test on past data, after costs. One test can still be luck.'],
+  ['Proven', 'The rule made money after costs on past data that it had never seen. That is the strongest proof here.']];
+const title = x => x.sym.length > 7 ? x.name || cap(x.sym) : x.sym;       // a long ticker shows its name
+const other = x => title(x) === x.sym ? x.name : '';
+let data;
+const from = () => null;
+
+// ---- the rule: lo and hi are its two ends, the rest are places on it ----
+const rule = (lo, hi, {stop, ticks = [], band, dot, bad}) => {
+  const at = v => `${Math.min(100, Math.max(0, (v - lo) / (hi - lo) * 100)).toFixed(2)}%`;
+  return h('div', {class: 'rule', 'aria-hidden': 'true'}, band && h('i', {style: `left:${at(band[0])};right:calc(100% - ${at(band[1])})`}), ticks.map(v => h('b', {style: `left:${at(v)}`})), stop != null && h('b', {class: 'stop', style: `left:${at(stop)}`}), h('u', {class: bad && 'bad', style: `left:clamp(6px,${at(dot)},100% - 6px)`}));
+};
+
+// ---- a trade: one line, and its whole story behind it ----
+const chart = inst => h('a', {href: 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent('OKX:' + inst.replace(/-(USDT?)-SWAP$/, '$1') + '.P'), target: '_blank', rel: 'noopener'}, 'Its chart on TradingView');
+const told = (head, text) => text && p(h('b', {}, head), say(text));
+function story(x, kind) {
+  const v = [];
+  if (kind === 'open' && x.stop && x.now) {
+    const u = q => x.side * (q / x.entry - 1) * 100, stop = u(x.stop), now = u(x.now), aim = x.aim || 0;
+    v.push(rule(Math.min(stop, now), Math.max(aim, now) + .2, {stop, ticks: aim ? [0, aim] : [0], dot: now, bad: now < 0}),
+      h('dl', {class: 'four'}, [['Stop', x.stop, stop], ['In at', x.entry], ['Now', x.now, now], aim && ['Aims for', x.entry * (1 + x.side * aim / 100), aim]].filter(Boolean).map(([a, q, c]) => h('div', {}, h('dt', {}, a), h('dd', {class: 'num'}, price(q)), c != null && h('dd', {}, pct(c, Math.abs(c) < 1 ? 2 : 1))))),
+      p(`${usd(x.size)} in it since ${stamp(x.opened)}. ${x.risk ? `If the stop fires, it loses about ${usd(-x.risk)}.` : ''}`));
+  } else v.push(p(`${usd(x.size)}, in at ${price(x.entry)} and out at ${price(x.exit)}, from ${stamp(x.opened)} to ${date(x.opened) === date(x.closed) ? time(x.closed) : stamp(x.closed)}. That is ${pct(x.pct)}.`));
+  v.push(told('Why', x.why), told('Who pays', x.pays), kind === 'open' ? told('How it ends', x.end) : told('Why it closed', x.how));
+  if (x.luck) {
+    const {low, mid, high, beat, n} = x.luck, pad = (high - low) * .25;
+    v.push(p(h('b', {}, 'Was it luck'), `It beat ${beat}% of ${count(n)} random entries at the same hours. Eight in ten of those made between ${pct(low)} and ${pct(high)}, the gray band here.`),
+      rule(Math.min(low, x.pct) - pad, Math.max(high, x.pct) + pad, {band: [low, high], ticks: [mid], dot: x.pct, bad: x.pct < 0}));
+  }
+  if (x.proof != null) v.push(p(h('b', {}, LEVEL[x.proof][0]), LEVEL[x.proof][1]));
+  if (kind === 'paper' && !x.here) v.push(p('The demo account may not trade this contract, so it can only be followed on paper.'));
+  return h('div', {class: 'more'}, v, p(chart(x.inst)));
+}
+const row = (x, kind, most) => {
+  const w = Math.abs(x.pnl) / most * 100, held = kind === 'open' ? (new Date(data.at) - new Date(x.opened)) / 6e4 : x.held;
+  return h('li', {class: 'trade'}, h('details', {toggle: e => e.target.open && e.target.children.length < 2 && e.target.append(story(x, kind))}, h('summary', {},
+    h('span', {class: 'side'}, x.side > 0 ? 'Long' : 'Short'), h('span', {class: 'name'}, title(x)),
+    h('span', {class: most && 'bar', 'aria-hidden': 'true'}, most && h('i', {class: x.pnl < 0 && 'neg', style: x.pnl < 0 ? `right:calc(100% - var(--z));width:${w}%` : `left:var(--z);width:${w}%`})), money(x.pnl),
+    h('span', {class: 'sub'}, h('span', {}, [other(x), x.by].filter(Boolean).join(', ')), h('span', {class: 'held'}, span(held), chev())))));
+};
+
+// ---- a list of trades with its sort words and filters. A second tap on a word turns the order around ----
+const SORTS = {
+  New: [['newest first', 'oldest first'], (a, b) => a.t === b.t ? 0 : a.t > b.t ? -1 : 1],
+  Name: [['A to Z', 'Z to A'], (a, b) => title(a).localeCompare(title(b), 'en', {sensitivity: 'base'})],
+  Profit: [['best first', 'worst first'], (a, b) => b.pnl - a.pnl],
+  'Long/Short': [['long first', 'short first'], (a, b) => b.side - a.side, x => x.side > 0 ? 'Long' : 'Short'],
+  Class: [['stocks first', 'stocks last'], (a, b) => Object.keys(CLASS).indexOf(a.cls) - Object.keys(CLASS).indexOf(b.cls), x => CLASS[x.cls]]};
+function book(id, trades, kind, first = 0) {
+  const lo = Math.min(0, ...trades.map(pnl)), wide = Math.max(0, ...trades.map(pnl)) - lo || 1;
+  const all = trades.map(x => ({...x, t: x.closed || x.opened, node: row(x, kind, trades.length > 1 && wide)})), ul = h('ul', {id, style: `--z:${-lo / wide * 100}%`});
+  const now = {sort: 'New', turned: 0, result: '', side: '', cls: '', open: !first}, status = h('p', {class: 'count', role: 'status'}), more = h('button', {class: 'all', type: 'button', click: () => { now.open = !now.open; draw(); }});
+  const words = Object.keys(SORTS).map(k => h('button', {type: 'button', click: () => { now.turned = now.sort === k ? 1 - now.turned : 0; now.sort = k; draw(); }}, k));
+  const pick = (key, label, options) => h('label', {class: 'pick'}, h('span', {class: 'sr'}, label), h('select', {id: `${id}-${key}`, change: e => { now[key] = e.target.value; draw(); }}, options.map(([v, t]) => h('option', {value: v}, t))));
+  const picks = [pick('result', 'Result', [['', 'Any result'], ['1', 'Winning'], ['-1', 'Losing']]), pick('side', 'Side', [['', 'Both sides'], ['1', 'Long'], ['-1', 'Short']]), pick('cls', 'Asset class', [['', 'Every class'], ...Object.entries(CLASS).filter(([k]) => trades.some(x => x.cls === k))])];
+  function draw() {
+    const [[a, b], by, group] = SORTS[now.sort], turn = now.turned ? -1 : 1, out = [];
+    const v = all.filter(x => (!now.result || Math.sign(x.pnl) === +now.result) && (!now.side || x.side === +now.side) && (!now.cls || x.cls === now.cls)).sort((x, y) => turn * by(x, y) || y.pnl - x.pnl);
+    let last;
+    for (const x of now.open ? v : v.slice(0, first)) {
+      const g = group && group(x);
+      if (g && g !== last) { const q = v.filter(y => group(y) === g); out.push(h('li', {class: 'group'}, h('span', {}, h('b', {}, last = g), ` ${q.length}`), money(sum(q, pnl)))); }
+      out.push(x.node);
+    }
+    ul.replaceChildren(...out);
+    words.forEach(w => w.setAttribute('aria-pressed', w.textContent === now.sort));
+    status.textContent = v.length ? `${v.length < all.length ? `${v.length} of ${all.length}` : v.length} trades, ${now.turned ? b : a}, ${gain(sum(v, pnl))} together` : 'No trade fits these filters.';
+    more.hidden = !first || v.length <= first;
+    more.textContent = now.open ? `Show the first ${first}` : `Show all ${v.length}`;
+  }
+  draw();
+  addEventListener('claude:export', e => e.detail?.setRows?.('#' + id, all.map(x => ({Side: x.side > 0 ? 'Long' : 'Short', Asset: x.sym, Name: x.name, Class: CLASS[x.cls], Strategy: x.by, Opened: stamp(x.opened), Closed: x.closed ? stamp(x.closed) : '', Size: usd(x.size), 'In at': price(x.entry), 'Out at or now': price(x.exit || x.now), Result: gain(x.pnl), Why: say(x.why), End: say(x.how || x.end)}))));
+  return [trades.length > 3 && h('div', {}, h('div', {class: 'words', role: 'group', 'aria-label': 'Sort the trades'}, words), h('div', {class: 'picks'}, picks), status), ul, more];
+}
+
+// ---- small pieces that more than one part uses ----
+const fold = (t, ...kids) => h('details', {class: 'fold'}, h('summary', {}, h('span', {}, t), h('span'), chev()), h('div', {class: 'more'}, kids));
+const fill = (id, head, words, ...work) => {
+  $(`#${id} .say`).replaceChildren(h('h2', {}, head), ...words.filter(Boolean).map(w => typeof w === 'string' ? p(w) : w));
+  $(`#${id} .show`).replaceChildren(...work.flat(9).filter(Boolean));
+  $('#' + id).hidden = false;
+};
+const watch = (svg, draw) => new ResizeObserver(() => svg.clientWidth && draw(svg.clientWidth, svg.clientHeight)).observe(svg);      // a drawing is made at the size it really has
+
+// a column of money is as wide as its longest sum in the letters of this device: serifs differ a lot from phone to phone
+const widest = (name, size, least, sums) => {
+  const q = h('span', {class: 'num', style: `position:absolute;visibility:hidden;font-size:${size}px`}, sums.map(v => gain(v)).reduce((a, b) => b.length > a.length ? b : a, ''));
+  document.body.append(q);
+  document.documentElement.style.setProperty(name, Math.max(least, Math.ceil(q.getBoundingClientRect().width) + 1) + 'px');
+  q.remove();
+};
+
+// ---- the parts of the page, in order ----
+const PARTS = {
+  top(d) {
+    const a = d.account, day = date(d.at), today = d.closed.filter(x => date(x.closed) === day), up = Math.round(a.honest), hours = (Date.now() - new Date(d.at)) / 36e5;
+    $('#finding').textContent = d.finding;
+    $('#asof').textContent = `Practice money on OKX’s demo account, as of ${stamp(d.at)}${hours > 3 ? `, ${hours < 48 ? `${Math.round(hours)} hours` : `${Math.round(hours / 24)} days`} ago` : ''}.${a.stopped ? ` The desk is stopped: ${say(a.stopped)}.` : ''}`;
+    $('#figures').replaceChildren(...[['Open trades', d.open.length ? money(sum(d.open, pnl), 'dd') : h('dd', {class: 'num'}, 'None'), d.open.length ? `${d.open.filter(x => x.pnl > 0).length} of ${d.open.length} winning` : 'right now'], [day === date(Date.now()) ? 'Closed today' : `Closed on ${day}`, today.length ? money(sum(today, pnl), 'dd') : h('dd', {class: 'num'}, 'None'), today.length ? many(today.length, 'trade') : 'yet'], ['The account', h('dd', {class: 'num'}, usd(a.equity)), `from ${usd(a.start)}`]].map(([k, v, t]) => h('div', {}, h('dt', {}, k), v, h('dd', {}, t))));
+    $('#day figcaption').textContent = [`The account itself shows ${gain(a.shown, 0)}. The desk counts each fill at the worse of two prices, the demo’s and the live market’s, and that makes it ${gain(up, 0)}.`, a.odd.length && `${a.odd.length > 1 ? `${a.odd.length} lone readings` : 'One lone reading'} of ${list(a.odd.map(o => `${usd(o[1])} at ${time(o[0])}`))} ${a.odd.length > 1 ? 'are' : 'is'} left out: the ones just before and after were normal.`].filter(Boolean).join(' ');
+    for (const q of ['#figures', '#day', 'nav']) $(q).hidden = false;
+    const svg = $('#day svg'), pts = a.line.map(([t, v]) => [+new Date(t), v]), end = pts.at(-1);
+    svg.setAttribute('aria-label', `The account from ${usd(a.start)} at the start to ${usd(end[1])} at ${time(end[0])}`);
+    watch(svg, (W, H) => {
+      const foot = 26, head = 28, v = [a.start, ...pts.map(q => q[1])], top = Math.max(...v), low = Math.min(...v), reach = Math.max(top - low, a.start * .0016) * 1.06, mid = (top + low) / 2;      // never a mountain out of a few dollars
+      const t0 = pts[0][0], t1 = end[0], X = t => (t - t0) / (t1 - t0) * (W - 6), Y = q => head + (mid + reach / 2 - q) / reach * (H - foot - head), base = Y(a.start), bottom = H - foot;
+      const path = pts.map(([t, q], i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)} ${Y(q).toFixed(1)}`).join(''), area = `${path}L${X(t1)} ${base}L0 ${base}Z`;
+      const step = [1, 2, 3, 4, 6, 12, 24].find(n => (t1 - t0) / 36e5 / n < W / 84) || 24, marks = [], noon = new Date(t0).setHours(0, 0, 0, 0);
+      for (let q = noon; q <= t1; q += step * 36e5) if (q >= t0 && X(q) > 18 && X(q) < W - 18) marks.push(q);
+      const spot = s('g', {visibility: 'hidden'}, s('line', {y1: head - 8, y2: bottom, stroke: 'var(--mid)'}), s('circle', {r: 5, fill: 'var(--ink)', stroke: 'var(--paper)', 'stroke-width': 2}), s('text', {class: 'strong', y: 13, 'text-anchor': 'middle'}));
+      const rest = [s('text', {class: 'strong', x: 0, y: 13}, a.days > 1 ? `Thin line: ${usd(a.start)} at the start` : `${usd(a.start)} at the start`), s('text', {class: 'strong', x: W, y: 13, 'text-anchor': 'end'}, `${usd(end[1])} at ${time(end[0])}`)];
+      svg.replaceChildren(s('clipPath', {id: 'under'}, s('rect', {x: 0, y: base, width: W, height: H})), s('clipPath', {id: 'over'}, s('rect', {x: 0, y: 0, width: W, height: Math.max(0, base)})),
+        s('path', {d: area, fill: 'var(--blush)', 'clip-path': 'url(#under)'}), s('path', {d: area, fill: 'var(--hair)', 'clip-path': 'url(#over)'}), s('line', {x1: 0, x2: W, y1: base, y2: base, stroke: 'var(--mid)'}),
+        ...marks.map(q => s('g', {}, s('line', {x1: X(q), x2: X(q), y1: bottom, y2: bottom + 5, stroke: 'var(--mid)'}), s('text', {x: X(q), y: H - 5, 'text-anchor': 'middle'}, time(q).replace(':00', '')))),
+        s('path', {d: path, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2, 'stroke-linejoin': 'round'}), s('circle', {cx: X(t1), cy: Y(end[1]), r: 5.5, fill: end[1] < a.start ? 'var(--red)' : 'var(--ink)', stroke: 'var(--paper)', 'stroke-width': 2}), ...rest, spot);
+      const show = on => { spot.setAttribute('visibility', on ? 'visible' : 'hidden'); rest.forEach(r => r.setAttribute('visibility', on ? 'hidden' : 'visible')); };
+      svg.onpointermove = svg.onpointerdown = e => {
+        const x = e.clientX - svg.getBoundingClientRect().left, q = pts.reduce((m, o) => Math.abs(X(o[0]) - x) < Math.abs(X(m[0]) - x) ? o : m), gx = X(q[0]), [line, dot, words] = spot.children;
+        line.setAttribute('x1', gx); line.setAttribute('x2', gx); dot.setAttribute('cx', gx); dot.setAttribute('cy', Y(q[1]));
+        words.textContent = `${time(q[0])}, ${usd(q[1])}, ${gain(q[1] - a.start, 0)}`; words.setAttribute('x', Math.min(W - 92, Math.max(92, gx)));
+        show(true);
+      };
+      svg.onpointerleave = svg.onpointercancel = () => show(false);
+    });
+  },
+
+  open(d) {
+    const won = d.open.filter(x => x.pnl > 0).length, w = d.waiting;
+    fill('open', d.open.length > 1 ? `${won || 'None'} of ${d.open.length} open trades ${won > 1 ? 'are' : 'is'} winning` : d.open.length ? `The one open trade is ${won ? 'winning' : 'losing'}` : 'No trade is open', [
+      d.open.length > 0 && `Tap ${d.open.length > 1 ? 'one' : 'it'} for its whole story: why it is on, who pays for it, and where it gets out.${d.open.length > 1 ? ' The bars share one scale.' : ''}`,
+      w.length > 0 && `${w.length > 1 ? `${w.length} more orders are waiting for their price` : 'One more order is waiting for its price'}: ${list(w.map(x => `${x.side > 0 ? 'long' : 'short'} ${x.name || x.sym} at ${price(x.price)} until ${time(x.until)}`))}.`],
+    book('open-list', d.open, 'open'), from('ESTADO.json'));
+  },
+
+  closed(d) {
+    const v = d.closed, q = d.paper, won = q.trades.filter(x => x.pnl > 0).length;
+    const level = LEVEL.map(([name, text], i) => { const o = d.open.filter(x => x.proof === i), c = v.filter(x => x.proof === i); return {name, text, o: o.length, c: c.length, sum: sum([...o, ...c], pnl)}; }).reverse();
+    fill('closed', v.length === 1 ? `One trade has closed, ${v[0].pnl < 0 ? 'down' : 'up'} ${usd(Math.abs(v[0].pnl), 2)}` : v.length ? `${v.filter(x => x.pnl > 0).length} of ${v.length} closed trades won` : 'No trade has closed yet', [v.length > 0 && 'On the demo account, after fees.'],
+      v.length > 0 && book('closed-list', v, 'closed', 12),
+      h('h3', {}, `${won} of ${q.trades.length} closed paper trades won`), p(`Paper follows live prices, sends no order and is never added to the account. New rules start there${d.assets ? `, and so do ${d.assets.live} contracts that the demo does not have` : ''}.`),
+      p(`These ${q.trades.length} made ${gain(sum(q.trades, pnl), 0)} together. ${q.open} more are still open, at ${gain(q.openPnl, 0)}.${q.left ? ` ${q.left} are left out, because an error closed them too early.` : ''}`), book('paper-list', q.trades, 'paper', 8),
+      h('h3', {}, 'How much proof stands behind the money'), level.map(l => h('div', {class: 'pair'}, h('span', {class: 'name'}, l.name), l.o + l.c ? money(l.sum) : h('span', {class: 'gray'}, 'none yet'), p(l.o + l.c ? `${list([l.o && `${l.o} open`, l.c && `${l.c} closed`].filter(Boolean))}. ` : '', l.text))), from('ESTADO.json'));
+    const only = $('#closed-list details');
+    if (v.length === 1 && only) only.open = true;
+  },
+
+  scalping(d) {
+    const c = d.scalp, f = d.fast, a = c.arena, live = f.filter(x => x.where === 'demo' && x.demo.closed), keys = f.map(x => x.key), slow = d.strategies.filter(x => !keys.includes(x.key)), busy = x => x.demo.open + x.demo.closed + x.paper.open + x.paper.closed > 0, top = .6;
+    const bar = (name, lo, hi, cls) => h('div', {class: cls}, h('span', {}, h('span', {}, name), h('span', {class: 'num'}, lo === hi ? pct(hi) : `${lo.toFixed(2)} to ${hi.toFixed(2)}%`)), h('div', {'aria-hidden': 'true'}, h('em', {style: `width:${hi / top * 100}%`}), h('i', {style: `width:${lo / top * 100}%`})));
+    const cell = r => r.open + r.closed ? money(r.pnl + r.openPnl, 'span', 'cell') : h('span', {class: 'cell'}, 'none');
+    const tally = x => [['Demo', x.demo], ['Paper', x.paper]].filter(([, r]) => r.open + r.closed).map(([where, r]) => keep(`${where}: ${[r.closed && `${r.closed} closed`, r.open && `${r.open} open`].filter(Boolean).join(', ')}.`)).join(' ');
+    const both = (r, where) => `${where}: ${r.open + r.closed ? [r.closed && (r.closed > 1 ? `${r.won} of ${r.closed} closed trades won, ${gain(r.pnl)}` : `one closed trade ${r.won ? 'won' : 'lost'}, ${gain(r.pnl)}`), r.open && `${r.open} open at ${gain(r.openPnl)}`].filter(Boolean).join('; ') : 'no trade yet'}.`;
+    const strat = plainly => x => {
+      const facts = [x.how, x.pays, x.past, x.against, x.more].filter(Boolean), arena = x.key === 'LAB arena';
+      return h('li', {class: 'strat'}, h('details', {}, h('summary', {class: plainly && 'plainly'}, h('span', {class: 'name'}, x.name), plainly ? h('span', {class: 'cell'}, x.where) : arena ? [h('span', {class: 'cell'}, 'none'), h('span', {class: 'cell'}, many(d.arena.ideas, 'idea'))] : [cell(x.demo), cell(x.paper)], chev(), h('span', {class: 'what'}, x.what, busy(x) && ` ${tally(x)}`)),
+        h('div', {class: 'more'}, told('How', x.how?.t), told('Who pays', x.pays?.t), told('On the past', x.past?.t), told('Against it', x.against?.t), x.more && p(say(x.more.t)), arena ? p(h('b', {}, 'So far'), `${d.arena.taken || 'None'} of its ${d.arena.places} places on the demo ${d.arena.taken === 1 ? 'is' : 'are'} taken.`) : (busy(x) || !plainly) && p(h('b', {}, 'So far'), `${both(x.demo, 'Demo')} ${both(x.paper, 'Paper')}`, x.verdict && (x.verdict > 0 ? ' It beats random entries.' : ' It does worse than random entries.')),
+          (x.now || x.also) && p([x.also && `Also called ${list(x.also)}.`, x.now && `At ${time(d.at)} it was ${x.now === 'asleep' ? 'asleep' : `awake: ${x.now[0].toLowerCase() + x.now.slice(1)}`}.`].filter(Boolean).join(' ')), facts.length > 0 && h('p', {class: 'src'}, `From ${list([...new Set(facts.map(q => q.src.split('/').pop()))])}, ${date(facts.map(q => q.at).sort((a, b) => moment(a) - moment(b)).at(-1))}`))));
+    };
+    const cols = () => h('div', {class: 'cols', 'aria-hidden': 'true'}, h('span'), h('span', {}, 'Demo'), h('span', {}, 'Paper'));
+    const off = -new Date(d.at).getTimezoneOffset(), here = m => ((m + off) % 1440 + 1440) % 1440, clock = new Date(), mark = `left:${(clock.getHours() * 60 + clock.getMinutes()) / 14.4}%`, quarters = () => [0, 25, 50, 75, 100].map(q => h('s', {style: `left:${q}%`}));
+    const pieces = ([lo, hi]) => { if (hi - lo >= 1440) return [[0, 1440]]; const x = here(lo), y = here(hi); return x < y ? [[x, y]] : [[x, 1440], [0, y]].filter(q => q[1] > q[0]); };
+    const day = [...f].sort((x, y) => !!x.when - !!y.when).map(x => h('div', {}, h('span', {}, x.name), h('span', {class: 'track'}, quarters(), x.when ? h('small', {}, x.when) : x.hours ? x.hours.flatMap(pieces).map(([lo, hi]) => h('i', {class: x.where === 'paper' && 'paper', style: `left:${lo / 14.4}%;width:${(hi - lo) / 14.4}%`})) : h('i', {class: 'any'}), !x.when && h('u', {style: mark}))));
+    const traded = slow.filter(x => busy(x)), idle = slow.filter(x => !busy(x)), once = f.filter(x => x.where === 'paper' && x.demo.closed);
+    fill('scalping', c.move ? `A fast trade starts ${((c.cost[0] + c.cost[1]) / 2).toFixed(2)}% behind` : 'What scalping means here', [
+      'Scalping here means in and out fast, most of the time within an hour.',
+      c.move && `In one to five minutes a price usually moves ${c.usual[0].toFixed(2)}% to ${c.usual[1].toFixed(2)}%. Going in and out costs ${c.cost[0].toFixed(2)}% to ${c.cost[1].toFixed(2)}%. So whoever chases small moves loses, even when most trades win.`, c.pays?.t, c.exam && h('p', {class: 'gray'}, c.exam.t), from('ate/LEDGER.md', 'LEEME.md')],
+      h('div', {class: 'toll'}, c.move && [bar('Usual move in 1 to 5 minutes', ...c.usual), bar('Cost of going in and out', ...c.cost, 'bad')], c.net && bar('Night net on the past, each trade after costs', c.net, c.net), c.late && bar('The same when it arrives late, as on the demo', c.late, c.late)),
+      a && [h('h3', {}, `${a.ideas} fast ideas tested, ${a.both || 'none'} passed`), p(`One dot is one idea that holds for an hour or less, on past prices, after costs. The middle one ${a.net < 0 ? 'lost' : 'made'} ${figure(a.net, 2)}% a trade, and the cost alone is ${figure(a.cost, 2)}%.${a.ideas > a.judged ? ` ${word(a.ideas - a.judged)} more found no trade at all.` : ''}`), s('svg', {id: 'swarm', role: 'img', 'aria-label': `${a.judged} fast ideas by their result on a trade: ${a.judged - a.above} below zero, ${a.above} above`}), p(`An earlier lab tried ${c.old.ideas} more on ${c.old.names} contracts, and 1 of its ${c.old.cells} results made money.`), from('scalps.json', 'INFORME.md')],
+      h('h3', {}, 'When the fast ones are awake'), p('A usual weekday, in your time. The strong bars may trade on the demo, the gray ones are on paper only. A thin line can wake at any hour. Red is now.'), h('div', {class: 'hours'}, h('div', {class: 'head', 'aria-hidden': 'true'}, h('span'), h('span', {class: 'track'}, ['12 AM', '6 AM', 'Noon', '6 PM'].map((t, i) => h('span', {style: `left:${i * 25}%`}, t)))), day),
+      h('h3', {id: 'strategies'}, 'Fast, and may trade on the demo'), p(live.length ? `${list(live.map(x => x.name))} ${live.length > 1 ? 'have' : 'has'} closed demo trades so far. ` : 'None of these has closed a demo trade yet. ', `The desk judges a strategy after ${d.funnel.needs} of them.`), cols(), h('ul', {}, f.filter(x => x.where === 'demo').map(strat())),
+      h('h3', {}, 'Fast, on paper only'), once.length > 0 && p(`${list(once.map(x => x.name))} traded on the demo before ${once.length > 1 ? 'they' : 'it'} went back to paper.`), cols(), h('ul', {}, f.filter(x => x.where === 'paper').map(strat())),
+      h('h3', {}, `The ${traded.length} slower ones that have traded`), p('Held for hours, days or weeks.'), cols(), h('ul', {}, traded.map(strat())),
+      idle.length > 0 && [h('h3', {}, `${idle.length} more wait for their first trade`), h('ul', {}, idle.map(strat(true)))], from('ESTADO.json', 'mesa.py', 'lanes.json'));
+    if (a) watch($('#swarm'), (W, H) => {
+      const foot = 42, head = 24, bin = .05, lo = Math.floor(a.nets[0] / bin), hi = Math.ceil(a.nets.at(-1) / bin), step = W / (hi - lo), X = v => (v / bin - lo) * step, heap = {}, bottom = H - foot;
+      for (const v of a.nets) (heap[Math.floor(v / bin)] ||= []).push(v);
+      const tall = Math.max(...Object.values(heap).map(q => q.length)), size = Math.min(step, (bottom - head) / tall), dots = (up, color) => s('path', {d: Object.entries(heap).filter(([k]) => k >= 0 === up).flatMap(([k, q]) => q.map((_, i) => `M${X((+k + .5) * bin).toFixed(1)} ${(bottom - size * (i + .5)).toFixed(1)}h.01`)).join(''), stroke: color, 'stroke-width': size * .8, 'stroke-linecap': 'round', fill: 'none'});
+      const word = (x, y, t, anchor = 'middle', cls = 'strong') => s('text', {class: cls, x, y, 'text-anchor': anchor}, t);
+      $('#swarm').replaceChildren(dots(false, 'var(--mid)'), dots(true, 'var(--ink)'), s('line', {x1: 0, x2: W, y1: bottom + .5, y2: bottom + .5, stroke: 'var(--pale)'}), s('line', {x1: X(0), x2: X(0), y1: 0, y2: bottom + 7, stroke: 'var(--ink)'}), word(X(0) - 9, 13, `${a.judged - a.above} lost`, 'end'), word(X(0) + 9, 13, `${a.above} made money`, 'start'),
+        ...[-.8, -.4, .4].filter(v => X(v) > 18 && X(v) < W - 18).map(v => word(X(v), bottom + 21, pct(v, 1), 'middle', '')), word(X(0), bottom + 21, 'even'));
+    });
+  },
+
+  tried(d) {
+    const f = d.funnel, a = d.arena, k = d.factory, one = d.ruled.filter(x => !x.round), trial = sum(Object.values(f.trial)), out = sum(Object.values(f.out));
+    const heap = (n, name, color, ...words) => {
+      const svg = n > 0 && s('svg', {'aria-hidden': 'true'});
+      if (svg) watch(svg, W => { const step = 6, cols = Math.floor(W / step); svg.style.height = Math.ceil(n / cols) * step + 'px'; svg.replaceChildren(s('path', {d: Array.from({length: n}, (_, i) => `M${i % cols * step + 3} ${Math.floor(i / cols) * step + 3}h.01`).join(''), stroke: color, 'stroke-width': 4.4, 'stroke-linecap': 'round', fill: 'none'})); });
+      return h('div', {class: 'heap'}, h('div', {}, h('span', {class: 'num'}, count(n)), h('span', {}, name)), svg, words.length > 0 && p(...words));
+    };
+    const item = x => h('li', {class: 'idea'}, h('span', {class: 'name'}, x.name), p(x.what, x.why && [' ', h('b', {}, say(x.why))]));
+    const groups = h('div', {class: 'why'}), input = h('input', {class: 'find', id: 'find', type: 'search', placeholder: 'Search them', 'aria-label': 'Search the ruled-out ideas', autocomplete: 'off', input: () => draw()});
+    const modes = [['By reason', x => d.why[x.group]], ['By subject', x => x.topic]], words = modes.map(([t], i) => h('button', {type: 'button', click: () => { mode = i; input.value = ''; draw(); }}, t));
+    let mode = 0;
+    function draw() {
+      const q = input.value.trim().toLowerCase(), by = {};
+      words.forEach((b, i) => b.setAttribute('aria-pressed', !q && i === mode));
+      if (q) { const hit = one.filter(x => [x.name, x.what, x.why, x.topic].join(' ').toLowerCase().includes(q)); return groups.replaceChildren(h('p', {class: 'count', role: 'status'}, hit.length ? `${many(hit.length, 'idea')} with “${q}”` : `No ruled-out idea says “${q}”.`), h('ul', {}, hit.map(item))); }
+      for (const x of one) (by[modes[mode][1](x)] ||= []).push(x);
+      const v = Object.entries(by).sort((x, y) => y[1].length - x[1].length);
+      groups.replaceChildren(...v.map(([name, w]) => h('details', {}, h('summary', {}, h('span', {}, name), h('span', {class: 'num'}, w.length), chev(), h('i', {'aria-hidden': 'true', style: `width:${w.length / v[0][1].length * 100}%`})), h('ul', {class: 'more'}, w.map(item)))));
+    }
+    draw();
+    const table = (head, body) => h('table', {}, h('thead', {}, h('tr', {}, head.map(t => h('th', {scope: 'col'}, t)))), h('tbody', {}, body.map(r => h('tr', {}, r.map(t => h('td', {}, t))))));
+    fill('tried', `${count(f.all)} ideas tried, ${f.proven ? `${f.proven} proven live so far` : 'none proven live yet'}`, ['One dot is one idea. A few were counted by two desks, so read it as about that many.', from('ruled_out.md', 'log.csv', 'LIGA.md')],
+      heap(out, 'ruled out', 'var(--pale)', `${f.out.named} were looked at one by one. The idea factory tried ${f.out.factory} more by itself on 17 years of US shares, where a rule must pass three separate stretches of years: ${k.two || 'none'} passed two, ${k.last || 'none'} the third.`),
+      heap(trial, 'on trial', 'var(--mid)', `${f.trial.arena} small rules trade on paper in the arena, all at the same time. ${f.trial.ideas} are new ideas, and ${f.trial.steady} are nets of the steady desk.`),
+      heap(f.paper, 'finished strategies, on paper only', 'var(--gray)'), heap(f.demo, 'finished strategies that may trade on the demo', 'var(--ink)'),
+      heap(f.proven, 'proven with live trades', 'var(--ink)', `That takes ${f.needs} closed demo trades of one strategy. The desk has closed ${d.closed.length} in all.`),
+      h('h3', {}, `Why ${one.length} ideas were ruled out`), p('Some name their luck: how far the result stands from pure chance. Under 2 it can still be chance, and under 0 it lost.'), h('div', {class: 'words', role: 'group', 'aria-label': 'Group the ideas'}, words), input, groups,
+      d.ruled.length > one.length && fold(`The factory’s ${count(f.out.factory)} more, in ${d.ruled.length - one.length} rounds`, h('ul', {}, d.ruled.filter(x => x.round).map(item))),
+      h('h3', {}, 'What is on trial'), p(`The arena has closed ${count(a.closed)} paper trades${a.since ? ` since ${stamp(a.since)}` : ''}, and ${count(a.open)} are open. ${a.ten} of its rules have ten trades or more. ${a.up} of those are above zero after costs, and luck alone would give about ${a.luck}.`),
+      p(`On past prices ${a.both} of ${a.judged} passed both of its tests. ${a.monkeys} random players run beside them, to show what luck looks like.`),
+      a.best.length > 0 && fold(a.best.length < a.ten ? `The arena’s best ${a.best.length} of the ${a.ten} with ten trades or more` : `The arena’s ${a.best.length} with ten trades or more`, table(['Rule', 'Trades', 'Each trade', 'Random twin'], a.best.map(x => [`${x.name}, ${x.where}`, x.trades, pct(x.net), pct(x.twin)]))),
+      fold('What kinds of rules the arena tries', table(['Kind', 'Rules', 'Passed one', 'Passed both'], [...a.kinds].sort((x, y) => y.judged - x.judged).map(x => [x.name, x.judged, x.first, x.both]))),
+      d.steady.length > 0 && fold(`The ${d.steady.length} nets of the steady desk`, h('ul', {}, d.steady.map(item))), from('LIGA.md', 'LEEME.md', 'BOARD.md'));
+  },
+
+  new(d) {
+    const v = d.ideas, on = v.filter(x => x.state === 'testing'), wait = v.filter(x => x.state !== 'testing'), l = d.lighter;
+    const idea = x => h('li', {class: 'new'}, h('details', {}, h('summary', {}, h('span', {class: 'name'}, x.name), h('span'), chev(), h('span', {class: 'what'}, x.what)), h('div', {class: 'more'}, told('Known so far', x.known || 'Nothing yet.'), told('Against it', x.against), told('Next test', x.next), h('p', {class: 'src'}, `On the list since ${stamp(x.since)}`))));
+    fill('new', on.length ? `${on.length} of ${many(v.length, 'new idea')} ${on.length > 1 ? 'are' : 'is'} being tested now` : v.length ? `${many(v.length, 'new idea')} ${v.length > 1 ? 'wait' : 'waits'} for a test` : 'No new idea is on the list', [v.length > 0 && 'Tap one for what is known, what speaks against it and what comes next.', l && l.rules > 0 && `${l.rules} rules of the lab also run on paper on an exchange without fees. ${l.closed ? `${many(l.closed, 'trade')} closed there, ${gain(l.usd)}.` : 'They have closed no trade yet.'}`, from('ideas.json', 'lighter_paper.json')],
+      on.length > 0 && h('div', {}, h('h3', {}, 'Being tested'), h('ul', {}, on.map(idea))), wait.length > 0 && h('div', {}, h('h3', {}, 'Waiting for their turn'), h('ul', {}, wait.map(idea))));
+  },
+
+  limits(d) {
+    const r = d.risk, all = r.limits.find(x => x.usd), e = r.expect, show = (v, u) => figure(v, v % 1 && v < 10 ? 2 : 0) + u;
+    fill('limits', all ? `If every stop fired now, it would lose ${usd(all.usd)}` : 'What stops it from losing too much', ['The dot is where it stands now. At the red end the desk’s own code says no.', d.assets && `It may trade ${d.assets.open} assets on the demo. ${d.assets.ready} of them had a good enough price ${date(d.assets.at) === date(d.at) ? `at ${time(d.assets.at)}` : `on ${stamp(d.assets.at)}`}.`, from('RISK.md', 'ACTIVOS.md')],
+      r.limits.filter(x => x.max).map(x => h('div', {class: 'limit'}, h('div', {}, h('span', {class: 'name'}, x.name), h('span', {class: 'num'}, `${show(x.now, x.unit)} of ${show(x.max, x.unit)}`)), rule(0, x.max, {stop: x.max, dot: x.now}), p(say(x.rule), x.who && ` Now it is ${x.who}.`, x.money && ` That is at ${usd(x.money[0])}.`))),
+      h('h3', {}, 'And these rules'), h('ul', {class: 'plain'}, r.rules.map(x => h('li', {}, say(x.t)))),
+      e && [h('h3', {}, `On the past, this size made ${gain(e.day, 0)} a day`), p(`That is ${e.period}, all strategies together, and ${gain(e.since, 0)} a day since September. ${e.green}% of the days were green. The worst day lost ${usd(-e.worst)}, ${e.worstPct}% of the account, and the deepest fall was ${usd(-e.fall)}, ${e.fallPct}%.`), p('The rules were chosen on that same history, so the desk itself plans with half.')]);
+  }
+};
+
+async function start() {
+  const wait = $('#wait');
+  wait.replaceChildren(p('Reading the desk’s numbers.'));
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw Error(r.status);
+    data = await r.json();
+  } catch {
+    return wait.replaceChildren(p('The desk’s numbers did not load.'), h('button', {class: 'all', type: 'button', click: start}, 'Try again'));
+  }
+  const did = r => r.pnl + r.openPnl;
+  widest('--sum', 17, 84, [...data.open, ...data.closed, ...data.paper.trades].map(pnl));
+  widest('--demo', 16, 76, data.strategies.map(x => did(x.demo)));
+  widest('--paid', 16, 84, data.strategies.map(x => did(x.paper)));
+  for (const [name, part] of Object.entries(PARTS)) try { part(data); } catch (e) { console.error(name, e); }      // one broken part leaves the others standing
+  wait.remove();
+  if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+start();
+}
+</script>
 </body>
 </html>
