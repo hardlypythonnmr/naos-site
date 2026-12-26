@@ -294,7 +294,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;height:auto;padding-block:48px 4
 <header class="wrap top">
   <p class="home"><a href="../">n system</a><span>Agentic Trading Enterprise</span></p>
   <h1 id="finding">Down $964 after 3 days, with 14 trades open</h1>
-  <div><p class="lead" id="asof">Practice money on OKX’s demo account, as of 24 Dec, 13:27 UTC.</p><p class="lead gray">Results on the past come from the same history that the rules were chosen on, so expect less from the future.</p></div>
+  <div><p class="lead" id="asof">Practice money on OKX’s demo account, as of 24 Dec, 13:27 UTC.</p><p class="lead gray">Results on the past come from the same history that the rules were chosen on, so expect less from the future. Every trade starts at 100 on this page: 98 means that its price has fallen 2% since.</p></div>
   <p class="notice">Demo account, simulated dollars. Not financial advice. DYOR.</p>
   <dl id="figures" hidden></dl>
   <figure id="day" hidden><svg role="img"></svg><figcaption></figcaption></figure>
@@ -339,7 +339,8 @@ const sign = v => v > 0 ? '+' : v < 0 ? '−' : '';
 const gain = (v, d = 2) => { const r = +(+v).toFixed(d); return sign(r) + '$' + figure(r, d); };
 const usd = (v, d = 0) => (v < 0 ? '−$' : '$') + figure(v, d);
 const pct = (v, d = 2) => { const r = +(+v).toFixed(d); return sign(r) + figure(r, d) + '%'; };
-const price = v => '$' + (v >= 1e4 ? figure(v, 0) : v >= 1e3 ? figure(v, 1) : v >= 10 ? figure(v, 2) : v >= .1 ? figure(v, 4) : String(+v.toPrecision(4)));
+const from100 = d => { for (const x of [...d.open, ...d.closed, ...(d.paper?.trades ?? [])]) if (x.entry) { for (const k of ['now', 'stop', 'exit']) if (x[k]) x[k] = x[k] / x.entry * 100; x.entry = 100; } return d; };
+const price = v => figure(v, 2);
 const count = n => n.toLocaleString('en-US');
 const many = (n, one, more = one + 's') => `${count(n)} ${n === 1 ? one : more}`, word = n => n === 1 ? 'One' : count(n);
 const keep = t => t.replace(/ /g, '\u00a0');                               // words that stay on one line
@@ -596,7 +597,7 @@ const PARTS = {
     const won = d.open.filter(x => x.pnl > 0).length, w = d.waiting;
     fill('open', d.open.length > 1 ? `${won || 'None'} of ${d.open.length} open trades ${won > 1 ? 'are' : 'is'} winning` : d.open.length ? `The one open trade is ${won ? 'winning' : 'losing'}` : 'No trade is open', [
       d.open.length > 0 && `Tap ${d.open.length > 1 ? 'one' : 'it'} for its whole story: why it is on, who pays for it, and where it gets out.${d.open.length > 1 ? ' The bars share one scale.' : ''}`,
-      w.length > 0 && `${w.length > 1 ? `${w.length} more orders are waiting for their price` : 'One more order is waiting for its price'}: ${list(w.map(x => `${x.side > 0 ? 'long' : 'short'} ${x.name || x.sym} at ${price(x.price)} until ${time(x.until)}`))}.`],
+      w.length > 0 && `${w.length > 1 ? `${w.length} more orders are waiting for their price` : 'One more order is waiting for its price'}: ${list(w.map(x => `${x.side > 0 ? 'long' : 'short'} ${x.name || x.sym} until ${time(x.until)}`))}.`],
     book('open-list', d.open, 'open'), from('ESTADO.json'));
   },
 
@@ -706,7 +707,7 @@ async function start() {
   try {
     const r = await fetch('https://raw.githubusercontent.com/hardlypythonnmr/naos-site/live/data.json').then(x => x.ok ? x : Promise.reject()).catch(() => fetch('data.json'));
     if (!r.ok) throw Error(r.status);
-    data = await r.json();
+    data = from100(await r.json());
   } catch {
     return wait.replaceChildren(p('The desk’s numbers did not load.'), h('button', {class: 'all', type: 'button', click: start}, 'Try again'));
   }
